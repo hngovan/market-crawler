@@ -1029,7 +1029,7 @@
       "https://img2.joongna.com/media/original/2026/09/04/1788494268302M36_IzhY3.jpg",
       "https://img2.joongna.com/media/original/2026/09/04/1788494268354sTG_0sFV6.jpg"
     ],
-    "postedAt": "2026-11-25T02:39:16.000Z",
+    "postedAt": "2026-11-30T14:44:43.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1155,7 +1155,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/09/30/1790768038162bdG_Xn4Lb.jpg"
     ],
-    "postedAt": "2026-10-07T01:05:44.000Z",
+    "postedAt": "2026-11-30T12:28:47.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1163,7 +1163,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "리얼포스"
+      "리얼포스",
+      "realforce"
     ],
     "crawledAt": "2026-11-11T12:17:15.448Z"
   },
@@ -1223,7 +1224,7 @@
       "https://img2.joongna.com/media/original/2026/07/16/1784192702514I8l_UXkPr.jpg",
       "https://img2.joongna.com/media/original/2026/07/16/1784192729115syw_RJjN2.jpg"
     ],
-    "postedAt": "2026-10-05T23:19:02.000Z",
+    "postedAt": "2026-11-30T05:50:33.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1231,7 +1232,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "리얼포스"
+      "리얼포스",
+      "realforce"
     ],
     "crawledAt": "2026-11-11T12:17:15.448Z"
   },
@@ -1707,7 +1709,7 @@
       "https://img2.joongna.com/media/original/2026/11/15/17947228968518RM_NoOkL.jpg",
       "https://img2.joongna.com/media/original/2026/11/15/1794722896899ZOl_Rjvj2.jpg"
     ],
-    "postedAt": "2026-11-21T01:03:17.000Z",
+    "postedAt": "2026-11-30T14:44:24.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -2840,7 +2842,7 @@
       "https://img2.joongna.com/media/original/2026/11/04/1793802871542kgx_F6U01.jpg",
       "https://img2.joongna.com/media/original/2026/11/04/1793802871658oGF_KEFnE.jpg"
     ],
-    "postedAt": "2026-11-26T05:15:40.000Z",
+    "postedAt": "2026-11-30T06:01:36.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3103,7 +3105,7 @@
       "https://img2.joongna.com/media/original/2026/11/24/1795511227479mwp_H6eiU.jpg",
       "https://img2.joongna.com/media/original/2026/11/24/1795511227600pa8_1L2VV.jpg"
     ],
-    "postedAt": "2026-11-29T11:43:33.000Z",
+    "postedAt": "2026-11-30T12:07:13.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3149,7 +3151,7 @@
       "https://img2.joongna.com/media/original/2026/11/26/1795694534098yUs_Ow95t.jpg",
       "https://img2.joongna.com/media/original/2026/11/26/1795694534243KpX_0Nmh5.jpg"
     ],
-    "postedAt": "2026-11-29T11:43:40.000Z",
+    "postedAt": "2026-11-30T12:07:23.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3275,14 +3277,14 @@
   },
   {
     "name": "리얼포스 GX1 Plus 30g 8k 키보드 팝니다.",
-    "price": 300000,
+    "price": 280000,
     "url": "https://web.joongna.com/product/234435645",
     "image": "https://img2.joongna.com/media/original/2026/11/28/1795864042225MQq_qAelS.jpg?impolicy=thumb&size=150",
     "images": [
       "https://img2.joongna.com/media/original/2026/11/28/1795864042225MQq_qAelS.jpg",
       "https://img2.joongna.com/media/original/2026/11/28/179586408005077Z_ChkYb.jpg"
     ],
-    "postedAt": "2026-11-29T12:20:11.000Z",
+    "postedAt": "2026-11-30T05:05:25.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3350,7 +3352,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/29/1795920191650nnQ_nP3QJ.jpg"
     ],
-    "postedAt": "2026-11-30T03:47:22.000Z",
+    "postedAt": "2026-11-30T12:28:13.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3450,5 +3452,49 @@
       "리얼포스"
     ],
     "crawledAt": "2026-11-30T03:50:44.174Z"
+  },
+  {
+    "name": "리얼포스 R4 TKL BT 블랙 저소음 APC 영문 45g 균등",
+    "price": 300000,
+    "url": "https://web.joongna.com/product/234493474",
+    "image": "https://img2.joongna.com/media/original/2026/11/30/1796049421897AJ2_cWCqG.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/11/30/1796049421897AJ2_cWCqG.jpg"
+    ],
+    "postedAt": "2026-11-30T14:37:02.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-11-30T16:23:10.910Z"
+  },
+  {
+    "name": "리얼포스 r4 그레이투톤 풀배열 45g 팝니다",
+    "price": 310000,
+    "url": "https://web.joongna.com/product/234492144",
+    "image": "https://img2.joongna.com/media/original/2026/11/30/1796046094776ji0_fU5ce.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/11/30/1796046094776ji0_fU5ce.jpg",
+      "https://img2.joongna.com/media/original/2026/11/30/1796046094891t4q_2UmPQ.jpg",
+      "https://img2.joongna.com/media/original/2026/11/30/1796046094958DPP_p5P5S.jpg"
+    ],
+    "postedAt": "2026-11-30T13:41:35.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-11-30T16:23:10.910Z"
   }
 ]
