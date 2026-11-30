@@ -612,7 +612,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/10/17942730303824qY_SnUBj.jpg"
     ],
-    "postedAt": "2026-11-28T08:32:14.000Z",
+    "postedAt": "2026-11-30T02:36:27.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -2532,7 +2532,7 @@
       "https://img2.joongna.com/media/original/2026/11/17/1794893216629KdK_vEDLD.jpg",
       "https://img2.joongna.com/media/original/2026/11/17/1794893216817CA6_v70jk.jpg"
     ],
-    "postedAt": "2026-11-26T09:52:28.000Z",
+    "postedAt": "2026-11-30T03:22:06.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3170,7 +3170,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/27/1795750444778M8V_2suBA.jpg"
     ],
-    "postedAt": "2026-11-29T04:21:22.000Z",
+    "postedAt": "2026-11-30T03:33:12.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3350,7 +3350,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/29/1795920191650nnQ_nP3QJ.jpg"
     ],
-    "postedAt": "2026-11-29T12:23:24.000Z",
+    "postedAt": "2026-11-30T03:47:22.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3383,5 +3383,72 @@
       "리얼포스"
     ],
     "crawledAt": "2026-11-29T03:22:53.079Z"
+  },
+  {
+    "name": "(미개봉) 리얼포스 R3TL 블투 apc 30g",
+    "price": 300000,
+    "url": "https://web.joongna.com/product/234475031",
+    "image": "https://img2.joongna.com/media/original/2026/11/30/1796009675222OCn_IyGZ4.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/11/30/1796009675222OCn_IyGZ4.jpg"
+    ],
+    "postedAt": "2026-11-30T03:34:35.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-11-30T03:50:44.174Z"
+  },
+  {
+    "name": "리얼포스 108us 화이트 표준 30g 균등 토프레 무접점키보드",
+    "price": 130000,
+    "url": "https://web.joongna.com/product/229890527",
+    "image": "https://img2.joongna.com/media/original/2026/06/22/1782100159339IIx_46bJq.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/06/22/1782100159339IIx_46bJq.jpg",
+      "https://img2.joongna.com/media/original/2026/06/22/1782100159426Vq7_BFxEN.jpg",
+      "https://img2.joongna.com/media/original/2026/06/22/1782100159479myw_bSIoy.jpg"
+    ],
+    "postedAt": "2026-11-29T22:45:45.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-11-30T03:50:44.174Z"
+  },
+  {
+    "name": "리얼포스 R2 TKL 화이트그린 저소음45g 균등 토프레 무접점키보드",
+    "price": 170000,
+    "url": "https://web.joongna.com/product/228165735",
+    "image": "https://img2.joongna.com/media/original/2026/05/02/17777005078264ya_wD03y.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/05/02/17777005078264ya_wD03y.jpg",
+      "https://img2.joongna.com/media/original/2026/05/02/1777700507899KRF_7X4O3.jpg",
+      "https://img2.joongna.com/media/original/2026/05/02/1777700507978eIX_ffbOU.jpg"
+    ],
+    "postedAt": "2026-11-29T22:45:41.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-11-30T03:50:44.174Z"
   }
 ]
