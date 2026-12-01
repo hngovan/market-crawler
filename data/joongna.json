@@ -1155,7 +1155,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/09/30/1790768038162bdG_Xn4Lb.jpg"
     ],
-    "postedAt": "2026-11-30T12:28:47.000Z",
+    "postedAt": "2026-12-01T07:56:35.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3172,7 +3172,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/27/1795750444778M8V_2suBA.jpg"
     ],
-    "postedAt": "2026-11-30T03:33:12.000Z",
+    "postedAt": "2026-12-01T11:15:42.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3262,7 +3262,7 @@
       "https://img2.joongna.com/media/original/2026/11/28/1795872212018XI4_aThpn.jpg",
       "https://img2.joongna.com/media/original/2026/11/28/1795872212083i8E_OHYy3.jpg"
     ],
-    "postedAt": "2026-11-28T13:23:32.000Z",
+    "postedAt": "2026-12-01T09:29:18.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3277,14 +3277,14 @@
   },
   {
     "name": "리얼포스 GX1 Plus 30g 8k 키보드 팝니다.",
-    "price": 280000,
+    "price": 270000,
     "url": "https://web.joongna.com/product/234435645",
     "image": "https://img2.joongna.com/media/original/2026/11/28/1795864042225MQq_qAelS.jpg?impolicy=thumb&size=150",
     "images": [
       "https://img2.joongna.com/media/original/2026/11/28/1795864042225MQq_qAelS.jpg",
       "https://img2.joongna.com/media/original/2026/11/28/179586408005077Z_ChkYb.jpg"
     ],
-    "postedAt": "2026-11-30T05:05:25.000Z",
+    "postedAt": "2026-12-01T05:43:05.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3299,7 +3299,7 @@
   },
   {
     "name": "리얼포스 R4 텐키리스 30g 팝니다.",
-    "price": 300000,
+    "price": 290000,
     "url": "https://web.joongna.com/product/234435096",
     "image": "https://img2.joongna.com/media/original/2026/11/28/17958625479890eY_LoZLO.jpg?impolicy=thumb&size=150",
     "images": [
@@ -3352,7 +3352,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/29/1795920191650nnQ_nP3QJ.jpg"
     ],
-    "postedAt": "2026-11-30T12:28:13.000Z",
+    "postedAt": "2026-12-01T00:32:08.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3394,7 +3394,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/30/1796009675222OCn_IyGZ4.jpg"
     ],
-    "postedAt": "2026-11-30T03:34:35.000Z",
+    "postedAt": "2026-12-01T11:15:26.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3461,7 +3461,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/30/1796049421897AJ2_cWCqG.jpg"
     ],
-    "postedAt": "2026-11-30T14:37:02.000Z",
+    "postedAt": "2026-12-01T01:54:45.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3484,7 +3484,7 @@
       "https://img2.joongna.com/media/original/2026/11/30/1796046094891t4q_2UmPQ.jpg",
       "https://img2.joongna.com/media/original/2026/11/30/1796046094958DPP_p5P5S.jpg"
     ],
-    "postedAt": "2026-11-30T13:41:35.000Z",
+    "postedAt": "2026-12-01T01:41:15.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3496,5 +3496,53 @@
       "리얼포스"
     ],
     "crawledAt": "2026-11-30T16:23:10.910Z"
+  },
+  {
+    "name": "리얼포스 R3 무선 맥용",
+    "price": 240000,
+    "url": "https://web.joongna.com/product/234501238",
+    "image": "https://img2.joongna.com/media/original/2026/12/01/1796091128735aiu_UoldT.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/01/1796091128735aiu_UoldT.jpg",
+      "https://img2.joongna.com/media/original/2026/12/01/1796091128863JGz_l5AoE.jpg"
+    ],
+    "postedAt": "2026-12-01T08:12:56.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-01T11:20:39.873Z"
+  },
+  {
+    "name": "REALFORCE 키보윤활 / 리얼포스 R3 BT 풀배열 무접점 블랙, 영문, 45g",
+    "price": 250000,
+    "url": "https://web.joongna.com/product/234498177",
+    "image": "https://img2.joongna.com/media/original/2026/12/01/1796082093730Xuj_Aly3u.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/01/1796082093730Xuj_Aly3u.jpg",
+      "https://img2.joongna.com/media/original/2026/12/01/1796082093728L3D_IPX7T.jpg",
+      "https://img2.joongna.com/media/original/2026/12/01/1796082093730T5o_GCnb3.jpg",
+      "https://img2.joongna.com/media/original/2026/12/01/1796082093731j98_E5hdA.jpg",
+      "https://img2.joongna.com/media/original/2026/12/01/17960821770959PA_7sIH3.PNG",
+      "https://img2.joongna.com/media/original/2026/12/01/1796082093728s7k_5uylH.jpg"
+    ],
+    "postedAt": "2026-11-30T23:56:42.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-01T11:20:39.873Z"
   }
 ]

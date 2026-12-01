@@ -7,7 +7,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 151,
+    "count": 153,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
@@ -25,7 +25,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-11-30T16:23:10.910Z"
+      "crawledAt": "2026-12-01T11:20:39.873Z"
     }
   },
   {
@@ -36,7 +36,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 305,
+    "count": 306,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
@@ -58,7 +58,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-11-30T16:23:10.910Z"
+      "crawledAt": "2026-12-01T11:20:39.873Z"
     }
   },
   {
@@ -69,8 +69,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 209,
-    "error": "리얼포스: Navigation timeout of 60000 ms exceeded",
+    "count": 234,
+    "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
       "keyword": "realforce",
@@ -84,7 +84,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-11-30T16:23:10.910Z"
+      "crawledAt": "2026-12-01T11:20:39.873Z"
     }
   },
   {
@@ -95,7 +95,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 400,
+    "count": 405,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
@@ -108,7 +108,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-11-30T16:23:10.910Z"
+      "crawledAt": "2026-12-01T11:20:39.873Z"
     }
   },
   {
@@ -130,7 +130,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-11-30T16:23:10.910Z"
+      "crawledAt": "2026-12-01T11:20:39.873Z"
     }
   },
   {
@@ -152,7 +152,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-11-30T16:30:10.141Z"
+      "crawledAt": "2026-12-01T11:26:46.957Z"
     }
   }
 ]
