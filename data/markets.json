@@ -11,12 +11,12 @@
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "kn03bt",
       "keywords": [
+        "kn03bt",
         "realforce",
         "리얼포스",
         "realforce r4",
-        "kn03bt",
         "앱코 무접점키보드",
         "GK888B",
         "Sony NEWS NWP-411a",
@@ -25,7 +25,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-01T11:20:39.873Z"
+      "crawledAt": "2026-12-02T03:14:36.470Z"
     }
   },
   {
@@ -36,17 +36,17 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 306,
+    "count": 330,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "kn03bt",
       "keywords": [
-        "realforce",
-        "리얼포스",
-        "realforce r4",
-        "ABKO KN03BT",
         "kn03bt",
+        "realforce",
+        "realforce r4",
+        "리얼포스",
+        "ABKO KN03BT",
         "ABKO KN35BT",
         "kn35bt",
         "앱코 무접점키보드",
@@ -58,7 +58,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-01T11:20:39.873Z"
+      "crawledAt": "2026-12-02T03:14:36.470Z"
     }
   },
   {
@@ -73,18 +73,18 @@
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "kn03bt",
       "keywords": [
+        "kn03bt",
         "realforce",
         "리얼포스",
         "realforce r4",
-        "kn03bt",
         "GK888B",
         "kn01bt"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-01T11:20:39.873Z"
+      "crawledAt": "2026-12-02T03:14:36.470Z"
     }
   },
   {
