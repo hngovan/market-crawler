@@ -7,16 +7,17 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 153,
+    "count": 158,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "kn03bt",
+      "keyword": "KN35BT",
       "keywords": [
-        "kn03bt",
+        "KN35BT",
         "realforce",
         "리얼포스",
         "realforce r4",
+        "kn03bt",
         "앱코 무접점키보드",
         "GK888B",
         "Sony NEWS NWP-411a",
@@ -25,7 +26,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-02T03:14:36.470Z"
+      "crawledAt": "2026-12-02T09:41:01.910Z"
     }
   },
   {
@@ -36,17 +37,18 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 330,
+    "count": 355,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "kn03bt",
+      "keyword": "KN35BT",
       "keywords": [
-        "kn03bt",
+        "KN35BT",
         "realforce",
         "realforce r4",
         "리얼포스",
         "ABKO KN03BT",
+        "kn03bt",
         "ABKO KN35BT",
         "kn35bt",
         "앱코 무접점키보드",
@@ -58,7 +60,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-02T03:14:36.470Z"
+      "crawledAt": "2026-12-02T09:41:01.910Z"
     }
   },
   {
@@ -69,22 +71,23 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 234,
+    "count": 270,
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "kn03bt",
+      "keyword": "KN35BT",
       "keywords": [
-        "kn03bt",
+        "KN35BT",
         "realforce",
         "리얼포스",
         "realforce r4",
+        "kn03bt",
         "GK888B",
         "kn01bt"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-02T03:14:36.470Z"
+      "crawledAt": "2026-12-02T09:41:01.910Z"
     }
   },
   {
@@ -94,21 +97,21 @@
     "regionName": "Nhật Bản",
     "regionFlag": "🇯🇵",
     "currency": "JPY",
-    "status": "success",
+    "status": "skipped",
     "count": 405,
-    "error": "",
+    "error": "KN35BT: Waiting failed: 75000ms exceeded",
     "dataFile": "data/mercari.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "KN35BT",
       "keywords": [
+        "KN35BT",
         "realforce",
-        "리얼포스",
         "realforce r4",
         "EDIUSV4KB"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-01T11:20:39.873Z"
+      "crawledAt": "2026-12-02T09:41:01.910Z"
     }
   },
   {
@@ -119,18 +122,17 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 100,
+    "count": 50,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "KN35BT",
       "keywords": [
-        "realforce",
-        "리얼포스"
+        "KN35BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-01T11:20:39.873Z"
+      "crawledAt": "2026-12-02T09:41:01.910Z"
     }
   },
   {

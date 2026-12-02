@@ -4584,10 +4584,10 @@
     "price": 15000,
     "url": "https://m.bunjang.co.kr/products/448774554",
     "image": "https://media.bunjang.co.kr/product/448774554_1_1794645299_w160.jpg",
-    "postedAt": "2026-11-14T16:41:39.015Z",
-    "postedAtText": "2일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/448774554_1_1794645299_w480.jpg"
+      "https://media.bunjang.co.kr/product/448774554_1_1794645299_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -4596,7 +4596,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn35bt"
+      "kn35bt",
+      "KN35BT"
     ],
     "crawledAt": "2026-11-16T16:40:47.067Z"
   },
@@ -4670,10 +4671,10 @@
     "price": 15500,
     "url": "https://m.bunjang.co.kr/products/447893858",
     "image": "https://media.bunjang.co.kr/product/447893858_1_1794448280_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-11-12T09:41:43.531Z",
+    "postedAtText": "20일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/447893858_1_1794448280_w160.jpg"
+      "https://media.bunjang.co.kr/product/447893858_1_1794448280_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -4682,7 +4683,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn35bt"
+      "kn35bt",
+      "KN35BT"
     ],
     "crawledAt": "2026-11-16T16:40:47.067Z"
   },
@@ -6820,15 +6822,15 @@
     "price": 55000,
     "url": "https://m.bunjang.co.kr/products/441894915",
     "image": "https://media.bunjang.co.kr/product/441894915_1_1792569564_w160.jpg",
-    "postedAt": "2026-11-24T03:15:07.019Z",
-    "postedAtText": "8일 전",
+    "postedAt": "2026-11-23T09:41:33.118Z",
+    "postedAtText": "9일 전",
     "images": [
       "https://media.bunjang.co.kr/product/441894915_1_1792569564_w480.jpg",
-      "https://media.bunjang.co.kr/product/441894915_2_1792569564_w900.jpg",
-      "https://media.bunjang.co.kr/product/441894915_3_1792569564_w900.jpg",
-      "https://media.bunjang.co.kr/product/441894915_4_1792569564_w900.jpg",
-      "https://media.bunjang.co.kr/product/441894915_5_1792569564_w900.jpg",
-      "https://media.bunjang.co.kr/product/441894915_6_1792569564_w900.jpg"
+      "https://media.bunjang.co.kr/product/441894915_2_1792569564_w480.jpg",
+      "https://media.bunjang.co.kr/product/441894915_3_1792569564_w480.jpg",
+      "https://media.bunjang.co.kr/product/441894915_4_1792569564_w480.jpg",
+      "https://media.bunjang.co.kr/product/441894915_5_1792569564_w480.jpg",
+      "https://media.bunjang.co.kr/product/441894915_6_1792569564_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6837,7 +6839,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn03bt"
+      "kn03bt",
+      "KN35BT"
     ],
     "crawledAt": "2026-12-02T03:14:36.470Z"
   },
@@ -6846,11 +6849,10 @@
     "price": 50000,
     "url": "https://m.bunjang.co.kr/products/445535918",
     "image": "https://media.bunjang.co.kr/product/445535918_1_1793708227_w160.jpg",
-    "postedAt": "2026-11-25T03:15:07.459Z",
-    "postedAtText": "7일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/445535918_1_1793708227_w480.jpg",
-      "https://media.bunjang.co.kr/product/445535918_2_1793708227_w480.jpg"
+      "https://media.bunjang.co.kr/product/445535918_1_1793708227_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6859,7 +6861,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn03bt"
+      "kn03bt",
+      "KN35BT"
     ],
     "crawledAt": "2026-12-02T03:14:36.470Z"
   },
@@ -6880,7 +6883,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn03bt"
+      "kn03bt",
+      "KN35BT"
     ],
     "crawledAt": "2026-12-02T03:14:36.470Z"
   },
@@ -6910,10 +6914,11 @@
     "price": 25000,
     "url": "https://m.bunjang.co.kr/products/445698771",
     "image": "https://media.bunjang.co.kr/product/445698771_1_1793769659_w160.jpg",
-    "postedAt": "2026-11-14T03:15:09.588Z",
+    "postedAt": "2026-11-14T09:41:36.286Z",
     "postedAtText": "18일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/445698771_1_1793769659_w900.jpg"
+      "https://media.bunjang.co.kr/product/445698771_1_1793769659_w480.jpg",
+      "https://media.bunjang.co.kr/product/445698771_2_1793769659_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6922,7 +6927,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn03bt"
+      "kn03bt",
+      "KN35BT"
     ],
     "crawledAt": "2026-12-02T03:14:36.470Z"
   },
@@ -7324,5 +7330,573 @@
       "kn03bt"
     ],
     "crawledAt": "2026-12-02T03:14:36.470Z"
+  },
+  {
+    "name": "<미개봉>앱코 kn35bt 베른 무소음 유무선 키보드",
+    "price": 100000,
+    "url": "https://m.bunjang.co.kr/products/386470991",
+    "image": "https://media.bunjang.co.kr/product/386470991_1_1769997191_w160.jpg",
+    "postedAt": "2026-11-25T09:41:31.135Z",
+    "postedAtText": "7일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/386470991_1_1769997191_w480.jpg",
+      "https://media.bunjang.co.kr/product/386470991_2_1769997191_w900.jpg",
+      "https://media.bunjang.co.kr/product/386470991_3_1769997191_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "로지텍 k375s 풀박스 1+1",
+    "price": 40000,
+    "url": "https://m.bunjang.co.kr/products/455624851",
+    "image": "https://media.bunjang.co.kr/product/455624851_1_1796046611_w160.jpg",
+    "postedAt": "2026-12-01T09:41:31.031Z",
+    "postedAtText": "1일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/455624851_1_1796046611_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "inote X-KEY 38BT 블루투스 키보드 블랙",
+    "price": 10000,
+    "url": "https://m.bunjang.co.kr/products/449970333",
+    "image": "https://media.bunjang.co.kr/product/449970333_1_1795793925_w160.jpg",
+    "postedAt": "2026-11-22T09:41:32.023Z",
+    "postedAtText": "10일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/449970333_1_1795793925_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "큐센 멤브레인 dt35 68키보드",
+    "price": 6000,
+    "url": "https://m.bunjang.co.kr/products/444794311",
+    "image": "https://media.bunjang.co.kr/product/444794311_1_1795963017_w160.jpg",
+    "postedAt": "2026-12-02T04:41:34.136Z",
+    "postedAtText": "5시간 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/444794311_1_1795963017_w480.jpg",
+      "https://media.bunjang.co.kr/product/444794311_2_1795963017_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "KBDfans KBD67 R3Lite",
+    "price": 90000,
+    "url": "https://m.bunjang.co.kr/products/452174906",
+    "image": "https://media.bunjang.co.kr/product/452174906_1_1795608317_w160.jpg",
+    "postedAt": "2026-11-26T09:41:35.141Z",
+    "postedAtText": "6일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/452174906_1_1795608317_w480.jpg",
+      "https://media.bunjang.co.kr/product/452174906_2_1795608317_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "엑토 QKBD10 버터아이보리 판매 (키스킨O)",
+    "price": 50000,
+    "url": "https://m.bunjang.co.kr/products/450202835",
+    "image": "https://media.bunjang.co.kr/product/450202835_1_1796053379_w160.jpg",
+    "postedAt": "2026-12-01T09:41:37.911Z",
+    "postedAtText": "1일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/450202835_1_1796053379_w480.jpg",
+      "https://media.bunjang.co.kr/product/450202835_2_1796053379_w480.jpg",
+      "https://media.bunjang.co.kr/product/450202835_3_1796053379_w480.jpg",
+      "https://media.bunjang.co.kr/product/450202835_4_1796053379_w480.jpg",
+      "https://media.bunjang.co.kr/product/450202835_5_1796053379_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "아이노트 K608RB 트리플 모드 무선 키보드 화이트 미개봉",
+    "price": 20000,
+    "url": "https://m.bunjang.co.kr/products/441115904",
+    "image": "https://media.bunjang.co.kr/product/441115904_1_1792313297_w160.jpg",
+    "postedAt": "2026-11-27T09:41:38.465Z",
+    "postedAtText": "5일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/441115904_1_1792313297_w480.jpg",
+      "https://media.bunjang.co.kr/product/441115904_2_1792313297_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "로이체 KT5 PRO 블루투스 키보드",
+    "price": 9000,
+    "url": "https://m.bunjang.co.kr/products/444612306",
+    "image": "https://media.bunjang.co.kr/product/444612306_1_1793435400_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/444612306_1_1793435400_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "Keysight 33500B Waveform Generator",
+    "price": 1500000,
+    "url": "https://m.bunjang.co.kr/products/443670335",
+    "image": "https://media.bunjang.co.kr/product/443670335_1_1793106366_w160.jpg",
+    "postedAt": "2026-11-22T09:41:40.584Z",
+    "postedAtText": "10일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/443670335_1_1793106366_w480.jpg",
+      "https://media.bunjang.co.kr/product/443670335_2_1793106366_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "코시 COSY 유선 기계식 키보드 KB4064",
+    "price": 8000,
+    "url": "https://m.bunjang.co.kr/products/450746195",
+    "image": "https://media.bunjang.co.kr/product/450746195_1_1795156832_w160.jpg",
+    "postedAt": "2026-11-20T09:41:40.458Z",
+    "postedAtText": "12일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/450746195_1_1795156832_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "Keychron K2 블루투스 키보드",
+    "price": 30000,
+    "url": "https://m.bunjang.co.kr/products/443688148",
+    "image": "https://media.bunjang.co.kr/product/443688148_1_1793109753_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/443688148_1_1793109753_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "한성컴퓨터 BK300 블루투스 키보드 민트",
+    "price": 5000,
+    "url": "https://m.bunjang.co.kr/products/451805537",
+    "image": "https://media.bunjang.co.kr/product/451805537_1_1795589959_w160.jpg",
+    "postedAt": "2026-12-02T06:41:41.583Z",
+    "postedAtText": "3시간 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/451805537_1_1795589959_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "블루투스 키보드 Bk3001",
+    "price": 4500,
+    "url": "https://m.bunjang.co.kr/products/442482565",
+    "image": "https://media.bunjang.co.kr/product/442482565_1_1792992365_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/442482565_1_1792992365_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "# 한성 BK330 블루투스 키보드 / 패드거치형 무선 키보드 급처",
+    "price": 12900,
+    "url": "https://m.bunjang.co.kr/products/447337765",
+    "image": "https://media.bunjang.co.kr/product/447337765_1_1794267191_w160.jpg",
+    "postedAt": "2026-11-10T09:41:45.775Z",
+    "postedAtText": "22일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/447337765_1_1794267191_w480.jpg",
+      "https://media.bunjang.co.kr/product/447337765_2_1794267191_w480.jpg",
+      "https://media.bunjang.co.kr/product/447337765_3_1794267191_w480.jpg",
+      "https://media.bunjang.co.kr/product/447337765_4_1794267191_w480.jpg",
+      "https://media.bunjang.co.kr/product/447337765_5_1794267191_w480.jpg",
+      "https://media.bunjang.co.kr/product/447337765_6_1794267191_w480.jpg",
+      "https://media.bunjang.co.kr/product/447337765_7_1794267191_w480.jpg",
+      "https://media.bunjang.co.kr/product/447337765_8_1794267191_w480.jpg",
+      "https://media.bunjang.co.kr/product/447337765_9_1794267191_w480.jpg",
+      "https://media.bunjang.co.kr/product/447337765_10_1794267191_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "machenike kt68",
+    "price": 40000,
+    "url": "https://m.bunjang.co.kr/products/451352588",
+    "image": "https://media.bunjang.co.kr/product/451352588_1_1795347063_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/451352588_1_1795347063_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "MACHENIKS KT68 투명 키보드",
+    "price": 200000,
+    "url": "https://m.bunjang.co.kr/products/444134641",
+    "image": "https://media.bunjang.co.kr/product/444134641_1_1796053352_w160.jpg",
+    "postedAt": "2026-12-01T09:41:46.521Z",
+    "postedAtText": "1일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/444134641_1_1796053352_w480.jpg",
+      "https://media.bunjang.co.kr/product/444134641_2_1796053352_w480.jpg",
+      "https://media.bunjang.co.kr/product/444134641_3_1796053352_w480.jpg",
+      "https://media.bunjang.co.kr/product/444134641_4_1796053352_w480.jpg",
+      "https://media.bunjang.co.kr/product/444134641_5_1796053352_w480.jpg",
+      "https://media.bunjang.co.kr/product/444134641_6_1796053352_w480.jpg",
+      "https://media.bunjang.co.kr/product/444134641_7_1796053352_w480.jpg",
+      "https://media.bunjang.co.kr/product/444134641_8_1796053352_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "[키보드 미개봉] Keychron Q8 Knob + 원목 팜레스트 세트",
+    "price": 270000,
+    "url": "https://m.bunjang.co.kr/products/441837143",
+    "image": "https://media.bunjang.co.kr/product/441837143_1_1792554577_w160.jpg",
+    "postedAt": "2026-11-21T09:41:47.729Z",
+    "postedAtText": "11일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/441837143_1_1792554577_w480.jpg",
+      "https://media.bunjang.co.kr/product/441837143_2_1792554577_w480.jpg",
+      "https://media.bunjang.co.kr/product/441837143_3_1792554577_w480.jpg",
+      "https://media.bunjang.co.kr/product/441837143_4_1792554577_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "(331만원)택채미사용새상품 톰브라운 암밴드 나일론 금장 셔츠형 자켓",
+    "price": 900000,
+    "url": "https://m.bunjang.co.kr/products/451559132",
+    "image": "https://media.bunjang.co.kr/product/451559132_1_1795417372_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/451559132_1_1795417372_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "ASUS TUF 게이밍 노트북 RTX 4060 판매합니다",
+    "price": 1450000,
+    "url": "https://m.bunjang.co.kr/products/454421460",
+    "image": "https://media.bunjang.co.kr/product/454421460_1_1795889541_w160.jpg",
+    "postedAt": "2026-12-01T11:41:49.514Z",
+    "postedAtText": "22시간 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/454421460_1_1795889541_w480.jpg",
+      "https://media.bunjang.co.kr/product/454421460_2_1795889541_w480.jpg",
+      "https://media.bunjang.co.kr/product/454421460_3_1795889541_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "인디언 모터사이클 자수 폴로 셔츠",
+    "price": 40000,
+    "url": "https://m.bunjang.co.kr/products/452724356",
+    "image": "https://media.bunjang.co.kr/product/452724356_1_1795702692_w160.jpg",
+    "postedAt": "2026-11-27T09:41:49.733Z",
+    "postedAtText": "5일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/452724356_1_1795702692_w480.jpg",
+      "https://media.bunjang.co.kr/product/452724356_2_1795702692_w480.jpg",
+      "https://media.bunjang.co.kr/product/452724356_3_1795702692_w480.jpg",
+      "https://media.bunjang.co.kr/product/452724356_4_1795702692_w480.jpg",
+      "https://media.bunjang.co.kr/product/452724356_5_1795702692_w480.jpg",
+      "https://media.bunjang.co.kr/product/452724356_6_1795702692_w480.jpg",
+      "https://media.bunjang.co.kr/product/452724356_7_1795702692_w480.jpg",
+      "https://media.bunjang.co.kr/product/452724356_8_1795702692_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "Drake's 드레익스/MTO Suit/Dark Navy",
+    "price": 2500000,
+    "url": "https://m.bunjang.co.kr/products/450381985",
+    "image": "https://media.bunjang.co.kr/product/450381985_1_1796103687_w160.jpg",
+    "postedAt": "2026-11-27T09:41:50.422Z",
+    "postedAtText": "5일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/450381985_1_1796103687_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "[소니용] 시그마 16mm f1.4 광각렌즈 팝니다.",
+    "price": 395000,
+    "url": "https://m.bunjang.co.kr/products/383223852",
+    "image": "https://media.bunjang.co.kr/product/383223852_1_1768726514_w160.jpg",
+    "postedAt": "2026-12-02T09:11:51.575Z",
+    "postedAtText": "30분 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/383223852_1_1768726514_w480.jpg",
+      "https://media.bunjang.co.kr/product/383223852_2_1768726514_w480.jpg",
+      "https://media.bunjang.co.kr/product/383223852_3_1768726514_w480.jpg",
+      "https://media.bunjang.co.kr/product/383223852_4_1768726514_w480.jpg",
+      "https://media.bunjang.co.kr/product/383223852_5_1768726514_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "[미개봉]짱구 제일복권 c상 짱구가족 빅타올",
+    "price": 22000,
+    "url": "https://m.bunjang.co.kr/products/453659570",
+    "image": "https://media.bunjang.co.kr/product/453659570_1_1795841153_w160.jpg",
+    "postedAt": "2026-12-01T09:41:52.643Z",
+    "postedAtText": "1일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/453659570_1_1795841153_w480.jpg",
+      "https://media.bunjang.co.kr/product/453659570_2_1795841153_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "[4] 만우절버전 폴리테루X노메뉴얼 미개봉 캐피탈리스트 4사이즈 팝니다!",
+    "price": 99000,
+    "url": "https://m.bunjang.co.kr/products/326082977",
+    "image": "https://media.bunjang.co.kr/product/326082977_1_1796024600_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/326082977_1_1796024600_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
+  },
+  {
+    "name": "XL) 몽벨 플라즈마 1000 경량패딩",
+    "price": 290000,
+    "url": "https://m.bunjang.co.kr/products/452027794",
+    "image": "https://media.bunjang.co.kr/product/452027794_1_1795573193_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/452027794_1_1795573193_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN35BT"
+    ],
+    "crawledAt": "2026-12-02T09:41:01.910Z"
   }
 ]
