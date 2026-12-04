@@ -127,7 +127,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/08/25/1787624189352ELl_bY5qh.jpg"
     ],
-    "postedAt": "2026-12-04T05:50:06.000Z",
+    "postedAt": "2026-12-04T18:57:51.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1153,7 +1153,7 @@
     "url": "https://web.joongna.com/product/232842248",
     "image": "https://img2.joongna.com/media/original/2026/09/30/1790768038162bdG_Xn4Lb.jpg?impolicy=thumb&size=150",
     "images": [
-      "https://img2.joongna.com/media/original/2026/09/30/1790768038162bdG_Xn4Lb.jpg"
+      "https://img2.joongna.com/media/original/2026/09/30/1790768038162bdG_Xn4Lb.jpg?impolicy=thumb&size=150"
     ],
     "postedAt": "2026-12-04T10:05:08.000Z",
     "market": "joongna",
@@ -3105,7 +3105,7 @@
       "https://img2.joongna.com/media/original/2026/11/24/1795511227479mwp_H6eiU.jpg",
       "https://img2.joongna.com/media/original/2026/11/24/1795511227600pa8_1L2VV.jpg"
     ],
-    "postedAt": "2026-12-04T10:17:37.000Z",
+    "postedAt": "2026-12-04T11:54:32.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3151,7 +3151,7 @@
       "https://img2.joongna.com/media/original/2026/11/26/1795694534098yUs_Ow95t.jpg",
       "https://img2.joongna.com/media/original/2026/11/26/1795694534243KpX_0Nmh5.jpg"
     ],
-    "postedAt": "2026-12-04T10:17:42.000Z",
+    "postedAt": "2026-12-04T11:54:28.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -3743,5 +3743,31 @@
       "리얼포스"
     ],
     "crawledAt": "2026-12-04T11:21:37.463Z"
+  },
+  {
+    "name": "리얼포스 R4 그레이 블루 저소음 APC 45g 균등 한글 (풀사이즈)-R4HBK1 국내정발",
+    "price": 320000,
+    "url": "https://web.joongna.com/product/234604717",
+    "image": "https://img2.joongna.com/media/original/2026/12/05/1796400786078Lng_ofoX7.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/05/1796400786078Lng_ofoX7.jpg",
+      "https://img2.joongna.com/media/original/2026/12/05/1796400786079W9A_GHBN2.jpg",
+      "https://img2.joongna.com/media/original/2026/12/05/1796400786079Yhj_qUsQs.jpg",
+      "https://img2.joongna.com/media/original/2026/12/05/1796400786080RQJ_Uz2KJ.jpg",
+      "https://img2.joongna.com/media/original/2026/12/05/1796400786081Skj_cGnem.jpg",
+      "https://img2.joongna.com/media/original/2026/12/05/1796400786082qJj_tpwHO.png"
+    ],
+    "postedAt": "2026-12-04T16:15:28.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-04T20:03:36.119Z"
   }
 ]
