@@ -11,8 +11,9 @@
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "KN35BT",
       "keywords": [
+        "KN35BT",
         "realforce",
         "리얼포스",
         "realforce r4",
@@ -21,12 +22,11 @@
         "GK888B",
         "Sony NEWS NWP-411a",
         "KN01C",
-        "kn35bt",
-        "KN35BT"
+        "kn35bt"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T03:36:44.439Z"
+      "crawledAt": "2026-12-06T13:45:35.445Z"
     }
   },
   {
@@ -37,15 +37,16 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 364,
+    "count": 379,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "KN35BT",
       "keywords": [
+        "KN35BT",
         "realforce",
-        "리얼포스",
         "realforce r4",
+        "리얼포스",
         "ABKO KN03BT",
         "kn03bt",
         "ABKO KN35BT",
@@ -55,12 +56,11 @@
         "Sony NEWS NWP-411a",
         "EDIUSV4KB",
         "GK888B",
-        "KN01C",
-        "KN35BT"
+        "KN01C"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T03:36:44.439Z"
+      "crawledAt": "2026-12-06T13:45:35.445Z"
     }
   },
   {
@@ -75,19 +75,19 @@
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "KN35BT",
       "keywords": [
+        "KN35BT",
         "realforce",
         "리얼포스",
         "realforce r4",
         "kn03bt",
         "GK888B",
-        "kn01bt",
-        "KN35BT"
+        "kn01bt"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T03:36:44.439Z"
+      "crawledAt": "2026-12-06T13:45:35.445Z"
     }
   },
   {
@@ -97,21 +97,21 @@
     "regionName": "Nhật Bản",
     "regionFlag": "🇯🇵",
     "currency": "JPY",
-    "status": "success",
+    "status": "skipped",
     "count": 486,
-    "error": "",
+    "error": "KN35BT: Waiting failed: 75000ms exceeded",
     "dataFile": "data/mercari.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "KN35BT",
       "keywords": [
+        "KN35BT",
         "realforce",
-        "리얼포스",
         "realforce r4",
         "EDIUSV4KB"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T03:36:44.439Z"
+      "crawledAt": "2026-12-06T13:45:35.445Z"
     }
   },
   {
