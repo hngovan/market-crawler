@@ -7,7 +7,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 170,
+    "count": 71,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
@@ -15,18 +15,11 @@
       "keywords": [
         "realforce",
         "리얼포스",
-        "realforce r4",
-        "kn03bt",
-        "앱코 무접점키보드",
-        "GK888B",
-        "Sony NEWS NWP-411a",
-        "KN01C",
-        "kn35bt",
         "KN35BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T14:04:08.442Z"
+      "crawledAt": "2026-12-07T03:53:17.903Z"
     }
   },
   {
@@ -37,7 +30,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 381,
+    "count": 146,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
@@ -45,22 +38,12 @@
       "keywords": [
         "realforce",
         "리얼포스",
-        "realforce r4",
-        "ABKO KN03BT",
         "kn03bt",
-        "ABKO KN35BT",
-        "kn35bt",
-        "앱코 무접점키보드",
-        "kn01bt",
-        "Sony NEWS NWP-411a",
-        "EDIUSV4KB",
-        "GK888B",
-        "KN01C",
         "KN35BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T14:04:08.442Z"
+      "crawledAt": "2026-12-07T03:53:17.903Z"
     }
   },
   {
@@ -71,7 +54,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 295,
+    "count": 133,
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
@@ -79,15 +62,11 @@
       "keywords": [
         "realforce",
         "리얼포스",
-        "realforce r4",
-        "kn03bt",
-        "GK888B",
-        "kn01bt",
         "KN35BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T14:04:08.442Z"
+      "crawledAt": "2026-12-07T03:53:17.903Z"
     }
   },
   {
@@ -98,20 +77,18 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 512,
+    "count": 299,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
       "keyword": "realforce",
       "keywords": [
         "realforce",
-        "리얼포스",
-        "realforce r4",
-        "EDIUSV4KB"
+        "리얼포스"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T14:04:08.442Z"
+      "crawledAt": "2026-12-07T03:53:17.903Z"
     }
   },
   {
@@ -133,7 +110,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T14:04:08.442Z"
+      "crawledAt": "2026-12-07T03:53:17.903Z"
     }
   },
   {
@@ -155,7 +132,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-06T14:10:28.202Z"
+      "crawledAt": "2026-12-07T04:00:07.598Z"
     }
   }
 ]
