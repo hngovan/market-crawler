@@ -35,7 +35,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/23/1795368549495Dbw_ZIJRY.jpg"
     ],
-    "postedAt": "2026-12-05T12:47:34.000Z",
+    "postedAt": "2026-12-07T13:14:39.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -408,7 +408,7 @@
       "https://img2.joongna.com/media/original/2026/11/26/1795694534098yUs_Ow95t.jpg",
       "https://img2.joongna.com/media/original/2026/11/26/1795694534243KpX_0Nmh5.jpg"
     ],
-    "postedAt": "2026-12-06T13:07:43.000Z",
+    "postedAt": "2026-12-07T11:47:58.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -429,7 +429,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/27/1795750444778M8V_2suBA.jpg"
     ],
-    "postedAt": "2026-12-06T08:20:02.000Z",
+    "postedAt": "2026-12-07T05:21:55.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -609,7 +609,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/29/1795920191650nnQ_nP3QJ.jpg"
     ],
-    "postedAt": "2026-12-06T10:40:12.000Z",
+    "postedAt": "2026-12-07T09:43:56.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -651,7 +651,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/30/1796009675222OCn_IyGZ4.jpg"
     ],
-    "postedAt": "2026-12-06T08:20:29.000Z",
+    "postedAt": "2026-12-07T05:21:08.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -763,7 +763,7 @@
       "https://img2.joongna.com/media/original/2026/12/01/1796091128735aiu_UoldT.jpg",
       "https://img2.joongna.com/media/original/2026/12/01/1796091128863JGz_l5AoE.jpg"
     ],
-    "postedAt": "2026-12-03T13:32:16.000Z",
+    "postedAt": "2026-12-07T08:33:19.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -778,7 +778,7 @@
   },
   {
     "name": "REALFORCE 키보윤활 / 리얼포스 R3 BT 풀배열 무접점 블랙, 영문, 45g",
-    "price": 250000,
+    "price": 200000,
     "url": "https://web.joongna.com/product/234498177",
     "image": "https://img2.joongna.com/media/original/2026/12/01/1796082093730Xuj_Aly3u.jpg?impolicy=thumb&size=150",
     "images": [
@@ -789,7 +789,7 @@
       "https://img2.joongna.com/media/original/2026/12/01/17960821770959PA_7sIH3.PNG",
       "https://img2.joongna.com/media/original/2026/12/01/1796082093728s7k_5uylH.jpg"
     ],
-    "postedAt": "2026-11-30T23:56:42.000Z",
+    "postedAt": "2026-12-07T04:13:11.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1038,7 +1038,7 @@
       "https://img2.joongna.com/media/original/2026/12/05/1796461839431YmF_O16rL.jpg",
       "https://img2.joongna.com/media/original/2026/12/05/1796461839511Ws8_RPPxm.jpg"
     ],
-    "postedAt": "2026-12-06T13:07:46.000Z",
+    "postedAt": "2026-12-07T11:48:03.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1075,7 +1075,7 @@
     "crawledAt": "2026-12-05T13:55:19.290Z"
   },
   {
-    "name": "리얼포스 R4 TKL BT 먹각 판매합니다.",
+    "name": "리얼포스 R4 TKL BT 먹각 45g 판매합니다.",
     "price": 250000,
     "url": "https://web.joongna.com/product/234651632",
     "image": "https://img2.joongna.com/media/original/2026/12/06/1796561862309O9u_87wny.jpg?impolicy=thumb&size=150",
@@ -1267,7 +1267,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/12/1794468649993ope_nPRBS.jpg"
     ],
-    "postedAt": "2026-12-05T06:07:09.000Z",
+    "postedAt": "2026-12-07T08:11:13.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1313,7 +1313,8 @@
     "url": "https://web.joongna.com/product/232842248",
     "image": "https://img2.joongna.com/media/original/2026/09/30/1790768038162bdG_Xn4Lb.jpg?impolicy=thumb&size=150",
     "images": [
-      "https://img2.joongna.com/media/original/2026/09/30/1790768038162bdG_Xn4Lb.jpg"
+      "https://img2.joongna.com/media/original/2026/09/30/1790768038162bdG_Xn4Lb.jpg",
+      "https://img2.joongna.com/media/original/2026/12/08/1796657442363aaB_sneOz.jpg"
     ],
     "postedAt": "2026-12-04T23:34:26.000Z",
     "market": "joongna",
@@ -1464,7 +1465,7 @@
       "https://img2.joongna.com/media/original/2026/11/17/1794894644679Qmd_Cx8U5.jpg",
       "https://img2.joongna.com/media/original/2026/11/17/17948946446790Jm_RVfIa.jpg"
     ],
-    "postedAt": "2026-12-01T11:47:08.000Z",
+    "postedAt": "2026-12-07T06:34:08.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1639,5 +1640,27 @@
       "리얼포스"
     ],
     "crawledAt": "2026-12-07T03:53:17.903Z"
+  },
+  {
+    "name": "리얼포스 토프레 106키 먹각 차등 일반 팝니다.",
+    "price": 40000,
+    "url": "https://web.joongna.com/product/234681475",
+    "image": "https://img2.joongna.com/media/original/2026/12/08/1796657442363aaB_sneOz.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/08/1796657442363aaB_sneOz.jpg",
+      "https://img2.joongna.com/media/original/2026/09/30/1790768038162bdG_Xn4Lb.jpg"
+    ],
+    "postedAt": "2026-12-07T15:30:42.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-07T16:30:18.437Z"
   }
 ]
