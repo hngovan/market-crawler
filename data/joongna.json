@@ -453,7 +453,7 @@
       "https://img2.joongna.com/media/original/2026/11/27/17957318993518e6_HQbWB.jpg",
       "https://img2.joongna.com/media/original/2026/11/27/1795731899405NX5_pA28S.jpg"
     ],
-    "postedAt": "2026-11-26T22:24:59.000Z",
+    "postedAt": "2026-12-07T21:14:55.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -610,7 +610,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/29/1795920191650nnQ_nP3QJ.jpg"
     ],
-    "postedAt": "2026-12-07T09:43:56.000Z",
+    "postedAt": "2026-12-08T00:52:21.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -991,7 +991,7 @@
       "https://img2.joongna.com/media/original/2026/12/04/1796344456026qzP_txS8X.jpg",
       "https://img2.joongna.com/media/original/2026/12/04/17963444561602QR_Oo2hs.jpg"
     ],
-    "postedAt": "2026-12-07T00:36:49.000Z",
+    "postedAt": "2026-12-08T06:41:48.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1134,7 +1134,7 @@
       "https://img2.joongna.com/media/original/2026/10/31/17934213893103FM_DXWQy.jpg",
       "https://img2.joongna.com/media/original/2026/10/31/1793421389386zIu_eh5pt.jpg"
     ],
-    "postedAt": "2026-12-06T10:19:49.000Z",
+    "postedAt": "2026-12-08T02:34:03.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1779,5 +1779,69 @@
       "realforce r4"
     ],
     "crawledAt": "2026-12-08T06:53:37.520Z"
+  },
+  {
+    "name": "리얼포스 editing ver",
+    "price": 1000000,
+    "url": "https://web.joongna.com/product/232232461",
+    "image": "https://img2.joongna.com/media/original/2026/09/07/1788790284069WSU_fiahV.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/09/07/1788790284069WSU_fiahV.jpg"
+    ],
+    "postedAt": "2026-11-24T12:34:42.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-08T07:57:30.357Z"
+  },
+  {
+    "name": "리얼포스 84u&89u 가격수정",
+    "price": 3000000,
+    "url": "https://web.joongna.com/product/229412818",
+    "image": "https://img2.joongna.com/media/original/2026/06/07/1780839412372t83_UQwmZ.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/06/07/1780839412372t83_UQwmZ.jpg",
+      "https://img2.joongna.com/media/original/2026/06/07/1780839412559414_WQGtp.jpg"
+    ],
+    "postedAt": "2026-11-24T12:34:33.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-08T07:57:30.357Z"
+  },
+  {
+    "name": "리얼포스 84u & 23u 저스트시스탬 가격수정",
+    "price": 3000000,
+    "url": "https://web.joongna.com/product/229417564",
+    "image": "https://img2.joongna.com/media/original/2026/06/08/1780860984760w5s_fadvl.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/06/08/1780860984760w5s_fadvl.jpg"
+    ],
+    "postedAt": "2026-11-24T12:34:30.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-08T07:57:30.357Z"
   }
 ]
