@@ -7,19 +7,20 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 72,
+    "count": 77,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "realforce r4",
       "keywords": [
+        "realforce r4",
         "realforce",
         "리얼포스",
         "KN35BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-07T16:30:18.437Z"
+      "crawledAt": "2026-12-08T06:53:37.520Z"
     }
   },
   {
@@ -30,12 +31,13 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 146,
+    "count": 154,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "realforce r4",
       "keywords": [
+        "realforce r4",
         "realforce",
         "리얼포스",
         "kn03bt",
@@ -43,7 +45,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-07T16:30:18.437Z"
+      "crawledAt": "2026-12-08T06:53:37.520Z"
     }
   },
   {
@@ -54,19 +56,20 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 133,
+    "count": 134,
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "realforce r4",
       "keywords": [
-        "realforce",
+        "realforce r4",
         "리얼포스",
+        "realforce",
         "KN35BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-07T16:30:18.437Z"
+      "crawledAt": "2026-12-08T06:53:37.520Z"
     }
   },
   {
@@ -77,18 +80,18 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 311,
+    "count": 324,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "realforce r4",
       "keywords": [
-        "realforce",
-        "리얼포스"
+        "realforce r4",
+        "realforce"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-07T16:30:18.437Z"
+      "crawledAt": "2026-12-08T06:53:37.520Z"
     }
   },
   {
@@ -99,18 +102,17 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 100,
+    "count": 5,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "realforce r4",
       "keywords": [
-        "realforce",
-        "리얼포스"
+        "realforce r4"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-07T16:30:18.437Z"
+      "crawledAt": "2026-12-08T06:53:37.520Z"
     }
   },
   {
