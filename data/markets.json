@@ -7,12 +7,13 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 80,
+    "count": 92,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "pbs",
       "keywords": [
+        "pbs",
         "realforce",
         "리얼포스",
         "realforce r4",
@@ -20,7 +21,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T07:57:30.357Z"
+      "crawledAt": "2026-12-08T08:06:58.537Z"
     }
   },
   {
@@ -31,12 +32,13 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 154,
+    "count": 200,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "pbs",
       "keywords": [
+        "pbs",
         "realforce",
         "리얼포스",
         "realforce r4",
@@ -45,7 +47,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T07:57:30.357Z"
+      "crawledAt": "2026-12-08T08:06:58.537Z"
     }
   },
   {
@@ -56,20 +58,21 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 134,
+    "count": 170,
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "pbs",
       "keywords": [
-        "realforce",
+        "pbs",
         "리얼포스",
+        "realforce",
         "KN35BT",
         "realforce r4"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T07:57:30.357Z"
+      "crawledAt": "2026-12-08T08:06:58.537Z"
     }
   },
   {
@@ -80,19 +83,19 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 331,
+    "count": 381,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "pbs",
       "keywords": [
+        "pbs",
         "realforce",
-        "리얼포스",
         "realforce r4"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T07:57:30.357Z"
+      "crawledAt": "2026-12-08T08:06:58.537Z"
     }
   },
   {
@@ -103,18 +106,17 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 100,
+    "count": 50,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "pbs",
       "keywords": [
-        "realforce",
-        "리얼포스"
+        "pbs"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T07:57:30.357Z"
+      "crawledAt": "2026-12-08T08:06:58.537Z"
     }
   },
   {
