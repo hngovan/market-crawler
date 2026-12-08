@@ -10,9 +10,10 @@ export function buildJoongnaSearchUrl(keyword, sort, page = 1) {
   return url.href;
 }
 
-export function buildMercariSearchUrl(keyword, sort) {
+export function buildMercariSearchUrl(keyword, sort, categoryId = "") {
   const url = new URL("/search", "https://jp.mercari.com");
   url.searchParams.set("keyword", keyword);
+  if (categoryId) url.searchParams.set("category_id", categoryId);
   url.searchParams.set("status", "on_sale");
   url.searchParams.set("sort", sort === "newest" ? "created_time" : "price");
   url.searchParams.set("order", sort === "price-desc" || sort === "newest" ? "desc" : "asc");

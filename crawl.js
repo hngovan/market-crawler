@@ -14,8 +14,8 @@ import { crawlBunjang, bunjangMarket } from "./src/markets/bunjang.js";
 import { crawlGuheyo, guheyoMarket } from "./src/markets/guheyo.js";
 import { crawlJoongna, joongnaMarket } from "./src/markets/joongna.js";
 import { crawlMercari, mercariMarket } from "./src/markets/mercari.js";
-import { crawlGoofish, goofishMarket } from "./src/markets/goofish.js";
 import { crawlYahooAuctions, yahooAuctionsMarket } from "./src/markets/yahoo-auctions.js";
+import { planKeywordSearches } from "./src/keyword-aliases.js";
 import { parseOptions } from "./src/options.js";
 import { formatProductLog } from "./src/products.js";
 
@@ -29,7 +29,6 @@ const adapters = {
     crawl: crawlYahooAuctions,
     retainExisting: false,
   },
-  goofish: { market: goofishMarket, crawl: crawlGoofish },
 };
 
 async function writeJson(filePath, data) {
@@ -82,19 +81,19 @@ async function crawl() {
     let products = [];
     let successfulCrawls = 0;
     const errors = [];
-    for (const keyword of options.keywords) {
+    for (const { query, keywords } of planKeywordSearches(options.keywords, adapter.market.region)) {
       try {
         const keywordProducts = addMarketMetadata(
-          await adapter.crawl({ ...options, keyword }),
+          await adapter.crawl({ ...options, keyword: query }),
           adapter.market,
-          keyword,
+          keywords,
           crawledAt,
         );
         products.push(...keywordProducts);
         successfulCrawls += 1;
       } catch (crawlError) {
-        errors.push(`${keyword}: ${crawlError.message}`);
-        console.warn(`${adapter.market.name} keyword "${keyword}" skipped: ${crawlError.message}`);
+        errors.push(`${query}: ${crawlError.message}`);
+        console.warn(`${adapter.market.name} keyword "${query}" skipped: ${crawlError.message}`);
       }
     }
 

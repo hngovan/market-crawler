@@ -11,7 +11,6 @@
     "crawl:guheyo": "node crawl.js --markets=guheyo",
     "crawl:mercari": "node crawl.js --markets=mercari",
     "crawl:yahoo-auctions": "node crawl.js --markets=yahoo-auctions",
-    "crawl:goofish": "node --env-file-if-exists=.env crawl.js --markets=goofish",
     "cleanup:data": "node scripts/cleanup-old-data.js --retention-days=14",
     "clear:data": "node scripts/clear-data.js",
     "build": "node scripts/build-static.js",

@@ -44,16 +44,6 @@ const initial = await page.evaluate(() => {
     visibleMarketIds: [...document.querySelectorAll(".market:not([hidden])")].map(
       (market) => market.dataset.market,
     ),
-    goofishFilterVisible: Boolean(document.querySelector('#filters option[value="goofish"]')),
-    goofishRegionVisible: Boolean(document.querySelector('#region-filters option[value="china"]')),
-    goofishCrawlOption: (() => {
-      const input = document.querySelector('[name="crawl-market"][value="goofish"]');
-      return {
-        hidden: input.closest(".crawl-market-option").hidden,
-        disabled: input.disabled,
-        checked: input.checked,
-      };
-    })(),
     cardBorder: cardStyle.borderTopWidth,
     contentDisplay: contentStyle.display,
     linkBottomGap: Math.round(
@@ -151,12 +141,6 @@ if (
   !initial.headerText.toLowerCase().includes("sắp xếp:") ||
   !initial.crawledAtText.toLowerCase().includes("crawl thành công lần cuối:") ||
   initial.filterCount !== initial.visibleMarkets + 1 ||
-  initial.visibleMarketIds.includes("goofish") ||
-  initial.goofishFilterVisible ||
-  initial.goofishRegionVisible ||
-  !initial.goofishCrawlOption.hidden ||
-  !initial.goofishCrawlOption.disabled ||
-  initial.goofishCrawlOption.checked ||
   initial.contentDisplay !== "flex" ||
   initial.linkBottomGap > 20 ||
   initial.nameClamp !== "3" ||

@@ -10,6 +10,9 @@ import { marketDefinitions } from "./registry.js";
 
 export const mercariMarket = marketDefinitions.mercari;
 
+// Japan-only: restrict searches to this Mercari category (keyboards).
+const MERCARI_CATEGORY_ID = "3710";
+
 const mercariProductSelector =
   'a[data-testid="thumbnail-link"][href*="/item/"], [data-testid="item-cell"] a[href*="/item/"]';
 
@@ -202,7 +205,7 @@ export async function crawlMercari({ keyword, limit, sort }) {
     await new Promise((resolve) => setTimeout(resolve, 1500));
     const uniqueProducts = new Map();
     let searchWasEmpty = false;
-    let searchUrl = buildMercariSearchUrl(keyword, sort);
+    let searchUrl = buildMercariSearchUrl(keyword, sort, MERCARI_CATEGORY_ID);
     let pageNumber = 1;
     while (uniqueProducts.size < limit && searchUrl) {
       const previousCount = uniqueProducts.size;

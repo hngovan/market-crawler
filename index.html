@@ -1788,10 +1788,6 @@
                   ><input name="crawl-market" type="checkbox" value="yahoo-auctions" checked /> 🇯🇵
                   Yahoo! Auctions</label
                 >
-                <label class="crawl-market-option"
-                  ><input name="crawl-market" type="checkbox" value="goofish" checked /> 🇨🇳
-                  Goofish</label
-                >
               </div>
             </fieldset>
             <button id="crawl-submit" class="crawl-submit" type="submit">Chạy crawl</button>
@@ -1890,13 +1886,6 @@
       const headerSort = document.querySelector("#header-sort");
       const headerCrawledAt = document.querySelector("#header-crawled-at");
       const crawlSessionKey = "market-crawl-active-job";
-      const hiddenMarketIds = new Set(["goofish"]);
-      document.querySelectorAll('[name="crawl-market"]').forEach((input) => {
-        if (!hiddenMarketIds.has(input.value)) return;
-        input.checked = false;
-        input.disabled = true;
-        input.closest(".crawl-market-option").hidden = true;
-      });
       const marketState = new Map();
       const filterState = {
         market: "all",
@@ -2448,7 +2437,7 @@
           return response.json();
         })
         .then(async (allMarkets) => {
-          const markets = allMarkets.filter((market) => !hiddenMarketIds.has(market.id));
+          const markets = allMarkets;
           const rawProductLists = await Promise.all(
             markets.map((market) =>
               fetch(`./${market.dataFile}`, { cache: "no-store" }).then((response) =>

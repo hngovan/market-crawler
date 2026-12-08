@@ -53,7 +53,7 @@ test("Vercel crawl API dispatches the entered keyword without a separate China k
       headers: { "x-crawl-secret": "test-secret" },
       body: {
         keywords: ["三亩s58m", "MetaKeebs"],
-        markets: ["goofish"],
+        markets: ["mercari"],
         limit: 50,
       },
     },
@@ -69,7 +69,7 @@ test("Vercel crawl API dispatches the entered keyword without a separate China k
       keyword: "三亩s58m",
       keywords: "三亩s58m,MetaKeebs",
       limit: "50",
-      markets: "goofish",
+      markets: "mercari",
       sort: "newest",
     },
   });

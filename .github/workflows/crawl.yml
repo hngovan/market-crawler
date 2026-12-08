@@ -23,11 +23,11 @@ on:
       keywords:
         description: Comma-separated search keywords for Korea and Japan markets
         required: false
-        default: realforce,리얼포스
+        default: realforce,fc660c,kn35bt,kb03bt,리얼포스
       markets:
         description: Comma-separated markets
         required: true
-        default: joongna,bunjang,guheyo,mercari,yahoo-auctions,goofish
+        default: joongna,bunjang,guheyo,mercari,yahoo-auctions
       sort:
         description: Sort order
         required: true
@@ -56,13 +56,11 @@ jobs:
     runs-on: ubuntu-latest
     env:
       KEYWORD: ${{ inputs.keyword || 'realforce' }}
-      KEYWORDS: ${{ inputs.keywords || inputs.keyword || 'realforce,리얼포스' }}
-      MARKETS: ${{ inputs.markets || 'joongna,bunjang,guheyo,mercari,yahoo-auctions,goofish' }}
+      KEYWORDS: ${{ inputs.keywords || inputs.keyword || 'realforce,fc660c,kn35bt,kb03bt,리얼포스' }}
+      MARKETS: ${{ inputs.markets || 'joongna,bunjang,guheyo,mercari,yahoo-auctions' }}
       SORT: ${{ inputs.sort || 'newest' }}
       LIMIT: ${{ inputs.limit || '50' }}
       PUPPETEER_EXECUTABLE_PATH: /usr/bin/google-chrome
-      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-      APIFY_GOOFISH_ACTOR: zen-studio/goofish-xianyu-search-scraper
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -75,28 +73,7 @@ jobs:
       - name: Crawl products
         if: ${{ inputs.operation != 'clear' }}
         shell: bash
-        run: |
-          IFS=',' read -r -a selected_markets <<< "$MARKETS"
-          non_china_markets=""
-          run_goofish=false
-
-          for market in "${selected_markets[@]}"; do
-            if [[ "$market" == "goofish" ]]; then
-              run_goofish=true
-            elif [[ -n "$market" ]]; then
-              non_china_markets+="${non_china_markets:+,}${market}"
-            fi
-          done
-
-          if [[ -n "$non_china_markets" ]]; then
-            node crawl.js --keywords="$KEYWORDS" --markets="$non_china_markets" --sort="$SORT" --limit="$LIMIT"
-          fi
-
-          if [[ "$run_goofish" == true ]]; then
-            if ! node crawl.js --keywords="$KEYWORDS" --markets="goofish" --sort="$SORT" --limit="$LIMIT"; then
-              echo "::warning::Goofish crawl failed; keeping the previous data and manifest error."
-            fi
-          fi
+        run: node crawl.js --keywords="$KEYWORDS" --markets="$MARKETS" --sort="$SORT" --limit="$LIMIT"
       - name: Clear product data
         if: ${{ inputs.operation == 'clear' }}
         run: node scripts/clear-data.js

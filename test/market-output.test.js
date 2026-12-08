@@ -250,9 +250,9 @@ test("extracts unique product keywords for crawl metadata", () => {
 });
 
 test("preserves keyword errors when retained products exist", () => {
-  const error = summarizeKeywordErrors(["三亩S80: Apify returned no valid Goofish products"]);
+  const error = summarizeKeywordErrors(["三亩S80: no valid Mercari products"]);
   const status = createMarketStatus(
-    { id: "goofish", name: "Goofish", currency: "CNY" },
+    { id: "mercari", name: "Mercari", currency: "JPY" },
     [{ name: "Existing product" }],
     error,
   );

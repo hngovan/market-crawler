@@ -36,6 +36,13 @@ test("builds sorted Mercari search URL", () => {
   );
 });
 
+test("adds the category filter to Mercari search URLs only when given", () => {
+  assert.equal(
+    buildMercariSearchUrl("リアルフォース", "newest", "3710"),
+    "https://jp.mercari.com/search?keyword=%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9&category_id=3710&status=on_sale&sort=created_time&order=desc",
+  );
+});
+
 test("builds newest Joongna and Mercari URLs", () => {
   assert.equal(
     buildJoongnaSearchUrl("realforce", "newest", 1),

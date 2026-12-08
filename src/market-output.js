@@ -7,7 +7,7 @@ export function addMarketMetadata(products, market, keyword = "", crawledAt = ""
     regionName: market.regionName ?? "",
     regionFlag: market.regionFlag ?? "",
     currency: market.currency,
-    keywords: [...new Set([...(product.keywords ?? []), keyword].filter(Boolean))],
+    keywords: [...new Set([...(product.keywords ?? []), ...[keyword].flat()].filter(Boolean))],
     ...(crawledAt ? { crawledAt } : {}),
   }));
 }
