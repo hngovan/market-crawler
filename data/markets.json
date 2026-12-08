@@ -7,14 +7,16 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 92,
+    "count": 108,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "pbs granite",
+      "keyword": "realforce",
       "keywords": [
-        "pbs granite",
         "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
         "리얼포스",
         "realforce r4",
         "KN35BT",
@@ -22,7 +24,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T08:30:07.400Z"
+      "crawledAt": "2026-12-08T22:47:41.110Z"
     }
   },
   {
@@ -33,25 +35,28 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 275,
+    "count": 346,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "pbs granite",
+      "keyword": "realforce",
       "keywords": [
-        "pbs granite",
         "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
         "리얼포스",
         "realforce r4",
         "kn03bt",
         "KN35BT",
         "pbs",
         "keyrative",
-        "pbs blank"
+        "pbs blank",
+        "pbs granite"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T08:30:07.400Z"
+      "crawledAt": "2026-12-08T22:47:41.110Z"
     }
   },
   {
@@ -61,16 +66,18 @@
     "regionName": "Hàn Quốc",
     "regionFlag": "🇰🇷",
     "currency": "KRW",
-    "status": "skipped",
-    "count": 175,
-    "error": "pbs granite: Waiting for selector `a[href*=\"/offer/\"]` failed",
+    "status": "success",
+    "count": 222,
+    "error": "kb03bt: Waiting for selector `a[href*=\"/offer/\"]` failed",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "pbs granite",
+      "keyword": "realforce",
       "keywords": [
-        "pbs granite",
-        "리얼포스",
         "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
+        "리얼포스",
         "KN35BT",
         "realforce r4",
         "pbs",
@@ -79,7 +86,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T08:30:07.400Z"
+      "crawledAt": "2026-12-08T22:47:41.110Z"
     }
   },
   {
@@ -90,20 +97,23 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 381,
+    "count": 388,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
-      "keyword": "pbs granite",
+      "keyword": "realforce",
       "keywords": [
-        "pbs granite",
         "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
+        "리얼포스",
         "realforce r4",
         "pbs"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T08:30:07.400Z"
+      "crawledAt": "2026-12-08T22:47:41.110Z"
     }
   },
   {
@@ -114,17 +124,21 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 50,
+    "count": 221,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
-      "keyword": "pbs granite",
+      "keyword": "realforce",
       "keywords": [
-        "pbs granite"
+        "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
+        "리얼포스"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T08:30:07.400Z"
+      "crawledAt": "2026-12-08T22:47:41.110Z"
     }
   }
 ]
