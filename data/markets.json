@@ -11,17 +11,18 @@
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "pbs",
+      "keyword": "keyrative",
       "keywords": [
-        "pbs",
+        "keyrative",
         "realforce",
         "리얼포스",
         "realforce r4",
-        "KN35BT"
+        "KN35BT",
+        "pbs"
       ],
       "sort": "newest",
-      "limit": 50,
-      "crawledAt": "2026-12-08T08:06:58.537Z"
+      "limit": 15,
+      "crawledAt": "2026-12-08T08:13:44.230Z"
     }
   },
   {
@@ -32,22 +33,23 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 200,
+    "count": 215,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "pbs",
+      "keyword": "keyrative",
       "keywords": [
-        "pbs",
+        "keyrative",
         "realforce",
         "리얼포스",
         "realforce r4",
         "kn03bt",
-        "KN35BT"
+        "KN35BT",
+        "pbs"
       ],
       "sort": "newest",
-      "limit": 50,
-      "crawledAt": "2026-12-08T08:06:58.537Z"
+      "limit": 15,
+      "crawledAt": "2026-12-08T08:13:44.230Z"
     }
   },
   {
@@ -58,21 +60,22 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 170,
+    "count": 172,
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "pbs",
+      "keyword": "keyrative",
       "keywords": [
-        "pbs",
+        "keyrative",
         "리얼포스",
         "realforce",
         "KN35BT",
-        "realforce r4"
+        "realforce r4",
+        "pbs"
       ],
       "sort": "newest",
-      "limit": 50,
-      "crawledAt": "2026-12-08T08:06:58.537Z"
+      "limit": 15,
+      "crawledAt": "2026-12-08T08:13:44.230Z"
     }
   },
   {
@@ -87,15 +90,16 @@
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
-      "keyword": "pbs",
+      "keyword": "keyrative",
       "keywords": [
-        "pbs",
+        "keyrative",
         "realforce",
-        "realforce r4"
+        "realforce r4",
+        "pbs"
       ],
       "sort": "newest",
-      "limit": 50,
-      "crawledAt": "2026-12-08T08:06:58.537Z"
+      "limit": 15,
+      "crawledAt": "2026-12-08T08:13:44.230Z"
     }
   },
   {
@@ -106,17 +110,17 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 50,
+    "count": 15,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
-      "keyword": "pbs",
+      "keyword": "keyrative",
       "keywords": [
-        "pbs"
+        "keyrative"
       ],
       "sort": "newest",
-      "limit": 50,
-      "crawledAt": "2026-12-08T08:06:58.537Z"
+      "limit": 15,
+      "crawledAt": "2026-12-08T08:13:44.230Z"
     }
   },
   {
