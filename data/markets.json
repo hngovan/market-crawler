@@ -11,9 +11,9 @@
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "keyrative",
+      "keyword": "pbs blank",
       "keywords": [
-        "keyrative",
+        "pbs blank",
         "realforce",
         "리얼포스",
         "realforce r4",
@@ -21,8 +21,8 @@
         "pbs"
       ],
       "sort": "newest",
-      "limit": 15,
-      "crawledAt": "2026-12-08T08:13:44.230Z"
+      "limit": 50,
+      "crawledAt": "2026-12-08T08:27:18.520Z"
     }
   },
   {
@@ -33,23 +33,24 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 215,
+    "count": 245,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "keyrative",
+      "keyword": "pbs blank",
       "keywords": [
-        "keyrative",
+        "pbs blank",
         "realforce",
         "리얼포스",
         "realforce r4",
         "kn03bt",
         "KN35BT",
-        "pbs"
+        "pbs",
+        "keyrative"
       ],
       "sort": "newest",
-      "limit": 15,
-      "crawledAt": "2026-12-08T08:13:44.230Z"
+      "limit": 50,
+      "crawledAt": "2026-12-08T08:27:18.520Z"
     }
   },
   {
@@ -60,22 +61,23 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 172,
+    "count": 175,
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "keyrative",
+      "keyword": "pbs blank",
       "keywords": [
-        "keyrative",
+        "pbs blank",
         "리얼포스",
         "realforce",
         "KN35BT",
         "realforce r4",
-        "pbs"
+        "pbs",
+        "keyrative"
       ],
       "sort": "newest",
-      "limit": 15,
-      "crawledAt": "2026-12-08T08:13:44.230Z"
+      "limit": 50,
+      "crawledAt": "2026-12-08T08:27:18.520Z"
     }
   },
   {
@@ -90,16 +92,16 @@
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
-      "keyword": "keyrative",
+      "keyword": "pbs blank",
       "keywords": [
-        "keyrative",
+        "pbs blank",
         "realforce",
         "realforce r4",
         "pbs"
       ],
       "sort": "newest",
-      "limit": 15,
-      "crawledAt": "2026-12-08T08:13:44.230Z"
+      "limit": 50,
+      "crawledAt": "2026-12-08T08:27:18.520Z"
     }
   },
   {
@@ -109,40 +111,19 @@
     "regionName": "Nhật Bản",
     "regionFlag": "🇯🇵",
     "currency": "JPY",
-    "status": "success",
+    "status": "skipped",
     "count": 15,
-    "error": "",
+    "error": "pbs blank: Yahoo! Auctions parser could not parse any of 1 product cards on page 1",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
-      "keyword": "keyrative",
+      "keyword": "pbs blank",
       "keywords": [
+        "pbs blank",
         "keyrative"
       ],
       "sort": "newest",
-      "limit": 15,
-      "crawledAt": "2026-12-08T08:13:44.230Z"
-    }
-  },
-  {
-    "id": "goofish",
-    "name": "Goofish",
-    "region": "china",
-    "regionName": "Trung Quốc",
-    "regionFlag": "🇨🇳",
-    "currency": "CNY",
-    "status": "skipped",
-    "count": 0,
-    "error": "realforce: Apify Goofish run failed: HTTP 401 - {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n} | 리얼포스: Apify Goofish run failed: HTTP 401 - {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}",
-    "dataFile": "data/goofish.json",
-    "crawl": {
-      "keyword": "realforce",
-      "keywords": [
-        "realforce",
-        "리얼포스"
-      ],
-      "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-08T08:03:37.660Z"
+      "crawledAt": "2026-12-08T08:27:18.520Z"
     }
   }
 ]
