@@ -11,20 +11,20 @@
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "fc660c",
       "keywords": [
-        "realforce",
         "fc660c",
-        "kn35bt",
-        "kb03bt",
+        "realforce",
         "리얼포스",
         "realforce r4",
         "KN35BT",
-        "pbs"
+        "kn35bt",
+        "pbs",
+        "kb03bt"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-09T07:19:48.044Z"
+      "crawledAt": "2026-12-09T16:30:32.510Z"
     }
   },
   {
@@ -39,16 +39,16 @@
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "fc660c",
       "keywords": [
-        "realforce",
         "fc660c",
-        "kn35bt",
-        "kb03bt",
+        "realforce",
         "리얼포스",
         "realforce r4",
         "kn03bt",
         "KN35BT",
+        "kn35bt",
+        "kb03bt",
         "pbs",
         "keyrative",
         "pbs blank",
@@ -56,7 +56,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-09T07:19:48.044Z"
+      "crawledAt": "2026-12-09T16:30:32.510Z"
     }
   },
   {
@@ -68,17 +68,16 @@
     "currency": "KRW",
     "status": "success",
     "count": 222,
-    "error": "kb03bt: Waiting for selector `a[href*=\"/offer/\"]` failed",
+    "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "fc660c",
       "keywords": [
-        "realforce",
         "fc660c",
-        "kn35bt",
-        "kb03bt",
         "리얼포스",
+        "realforce",
         "KN35BT",
+        "kn35bt",
         "realforce r4",
         "pbs",
         "pbs blank",
@@ -86,7 +85,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-09T07:19:48.044Z"
+      "crawledAt": "2026-12-09T16:30:32.510Z"
     }
   },
   {
@@ -101,19 +100,17 @@
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "fc660c",
       "keywords": [
-        "realforce",
         "fc660c",
-        "kn35bt",
-        "kb03bt",
-        "리얼포스",
+        "realforce",
         "realforce r4",
+        "리얼포스",
         "pbs"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-09T07:19:48.044Z"
+      "crawledAt": "2026-12-09T16:30:32.510Z"
     }
   },
   {
@@ -124,21 +121,17 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 222,
+    "count": 36,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "fc660c",
       "keywords": [
-        "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
-        "리얼포스"
+        "fc660c"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-09T07:19:48.044Z"
+      "crawledAt": "2026-12-09T16:30:32.510Z"
     }
   }
 ]
