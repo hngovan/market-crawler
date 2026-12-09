@@ -113,14 +113,14 @@
     "crawledAt": "2026-11-23T03:21:30.955Z"
   },
   {
-    "name": "리얼포스 r2 그레이블루 키캡 판매",
-    "price": 55000,
+    "name": "리얼포스 r2 그레이블루 토프레 키캡",
+    "price": 50000,
     "url": "https://web.joongna.com/product/233911549",
     "image": "https://img2.joongna.com/media/original/2026/11/08/1794143055033FnG_xHKeU.jpg?impolicy=thumb&size=150",
     "images": [
       "https://img2.joongna.com/media/original/2026/11/08/1794143055033FnG_xHKeU.jpg"
     ],
-    "postedAt": "2026-12-06T08:41:37.000Z",
+    "postedAt": "2026-12-09T03:27:08.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -610,7 +610,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/29/1795920191650nnQ_nP3QJ.jpg"
     ],
-    "postedAt": "2026-12-08T10:06:57.000Z",
+    "postedAt": "2026-12-09T01:49:43.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -815,7 +815,7 @@
       "https://img2.joongna.com/media/original/2026/11/17/1794919470385f7e_nQBpK.jpg",
       "https://img2.joongna.com/media/original/2026/11/17/17949194704602WD_g9g7L.jpg"
     ],
-    "postedAt": "2026-12-07T00:25:34.000Z",
+    "postedAt": "2026-12-09T03:06:33.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -2194,13 +2194,15 @@
   },
   {
     "name": "리얼포스 하이프로 이치타로 그레이 판매합니다",
-    "price": 800000,
+    "price": 550000,
     "url": "https://web.joongna.com/product/234697346",
     "image": "https://img2.joongna.com/media/original/2026/12/08/1796718835792VDZ_dtnpC.jpg?impolicy=thumb&size=150",
     "images": [
-      "https://img2.joongna.com/media/original/2026/12/08/1796718835792VDZ_dtnpC.jpg?impolicy=thumb&size=150"
+      "https://img2.joongna.com/media/original/2026/12/08/1796718835792VDZ_dtnpC.jpg",
+      "https://img2.joongna.com/media/original/2026/12/08/1796718835965EXO_xUjYS.jpg",
+      "https://img2.joongna.com/media/original/2026/12/08/1796718836132cNP_4b6Sg.jpg"
     ],
-    "postedAt": "2026-12-08T08:33:56.000Z",
+    "postedAt": "2026-12-09T07:04:22.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -2544,5 +2546,27 @@
       "kb03bt"
     ],
     "crawledAt": "2026-12-08T22:47:41.110Z"
+  },
+  {
+    "name": "리얼포스 87U 먹각 팝니다. (해피해킹 타입2와 교환 가능)",
+    "price": 100000,
+    "url": "https://web.joongna.com/product/147690076",
+    "image": "https://img2.joongna.com/cafe-article-data/live/2023/12/24/1031516720/1703414631858_000_QEfg7_main.JPG?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/cafe-article-data/live/2023/12/24/1031516720/1703414631858_000_QEfg7_main.JPG",
+      "https://img2.joongna.com/cafe-article-data/live/2023/12/24/1031516720/1703414631859_001_6Ln8D.JPG"
+    ],
+    "postedAt": "2026-12-09T00:32:30.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-09T07:19:48.044Z"
   }
 ]
