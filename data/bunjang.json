@@ -53,10 +53,10 @@
     "price": 189800,
     "url": "https://m.bunjang.co.kr/products/357455192",
     "image": "https://media.bunjang.co.kr/product/357455192_1_1782744255_w160.jpg",
-    "postedAt": "2026-11-23T11:56:04.712Z",
-    "postedAtText": "18일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/357455192_1_1782744255_w900.jpg"
+      "https://media.bunjang.co.kr/product/357455192_1_1782744255_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -75,10 +75,10 @@
     "price": 192000,
     "url": "https://m.bunjang.co.kr/products/370046578",
     "image": "https://media.bunjang.co.kr/product/370046578_1_1786314822_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-11-23T04:50:40.660Z",
+    "postedAtText": "19일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/370046578_1_1786314822_w160.jpg"
+      "https://media.bunjang.co.kr/product/370046578_1_1786314822_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -87,7 +87,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "리얼포스"
+      "리얼포스",
+      "realforce"
     ],
     "crawledAt": "2026-11-23T03:21:30.955Z"
   },
@@ -96,12 +97,10 @@
     "price": 166000,
     "url": "https://m.bunjang.co.kr/products/421817326",
     "image": "https://media.bunjang.co.kr/product/421817326_1_1795269488_w160.jpg",
-    "postedAt": "2026-12-10T22:55:47.594Z",
-    "postedAtText": "13시간 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/421817326_1_1795269488_w480.jpg",
-      "https://media.bunjang.co.kr/product/421817326_2_1795269488_w480.jpg",
-      "https://media.bunjang.co.kr/product/421817326_3_1795269488_w480.jpg"
+      "https://media.bunjang.co.kr/product/421817326_1_1795269488_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -120,10 +119,10 @@
     "price": 300000,
     "url": "https://m.bunjang.co.kr/products/368527890",
     "image": "https://media.bunjang.co.kr/product/368527890_1_1794787100_w160.jpg",
-    "postedAt": "2026-12-10T11:55:49.542Z",
-    "postedAtText": "1일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/368527890_1_1794787100_w900.jpg"
+      "https://media.bunjang.co.kr/product/368527890_1_1794787100_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -142,10 +141,16 @@
     "price": 289800,
     "url": "https://m.bunjang.co.kr/products/381292755",
     "image": "https://media.bunjang.co.kr/product/381292755_1_1782741522_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-12T00:50:18.472Z",
+    "postedAtText": "4시간 전",
     "images": [
-      "https://media.bunjang.co.kr/product/381292755_1_1782741522_w160.jpg"
+      "https://media.bunjang.co.kr/product/381292755_1_1782741522_w480.jpg",
+      "https://media.bunjang.co.kr/product/381292755_2_1782741522_w480.jpg",
+      "https://media.bunjang.co.kr/product/381292755_3_1782741522_w480.jpg",
+      "https://media.bunjang.co.kr/product/381292755_4_1782741522_w900.jpg",
+      "https://media.bunjang.co.kr/product/381292755_5_1782741522_w900.jpg",
+      "https://media.bunjang.co.kr/product/381292755_6_1782741522_w900.jpg",
+      "https://media.bunjang.co.kr/product/381292755_7_1782741522_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -236,10 +241,10 @@
     "price": 185000,
     "url": "https://m.bunjang.co.kr/products/436674716",
     "image": "https://media.bunjang.co.kr/product/436674716_1_1795785202_w160.jpg",
-    "postedAt": "2026-12-01T11:55:59.543Z",
-    "postedAtText": "10일 전",
+    "postedAt": "2026-12-01T04:50:33.006Z",
+    "postedAtText": "11일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/436674716_1_1795785202_w900.jpg"
+      "https://media.bunjang.co.kr/product/436674716_1_1795785202_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -301,10 +306,10 @@
     "price": 370000,
     "url": "https://m.bunjang.co.kr/products/418008490",
     "image": "https://media.bunjang.co.kr/product/418008490_1_1791605274_w160.jpg",
-    "postedAt": "2026-12-11T09:55:44.196Z",
-    "postedAtText": "2시간 전",
+    "postedAt": "2026-12-11T09:50:20.545Z",
+    "postedAtText": "19시간 전",
     "images": [
-      "https://media.bunjang.co.kr/product/418008490_1_1791605274_w900.jpg"
+      "https://media.bunjang.co.kr/product/418008490_1_1791605274_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -323,10 +328,10 @@
     "price": 238900,
     "url": "https://m.bunjang.co.kr/products/383320920",
     "image": "https://media.bunjang.co.kr/product/383320920_1_1781716301_w160.jpg",
-    "postedAt": "2026-11-28T11:56:03.051Z",
-    "postedAtText": "13일 전",
+    "postedAt": "2026-11-28T04:50:37.950Z",
+    "postedAtText": "14일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/383320920_1_1781716301_w900.jpg"
+      "https://media.bunjang.co.kr/product/383320920_1_1781716301_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -345,10 +350,10 @@
     "price": 258900,
     "url": "https://m.bunjang.co.kr/products/381083933",
     "image": "https://media.bunjang.co.kr/product/381083933_1_1784158625_w160.jpg",
-    "postedAt": "2026-11-29T11:56:02.179Z",
-    "postedAtText": "12일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/381083933_1_1784158625_w900.jpg"
+      "https://media.bunjang.co.kr/product/381083933_1_1784158625_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -393,10 +398,10 @@
     "price": 245000,
     "url": "https://m.bunjang.co.kr/products/435771546",
     "image": "https://media.bunjang.co.kr/product/435771546_1_1790677427_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-07T04:50:27.732Z",
+    "postedAtText": "5일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/435771546_1_1790677427_w160.jpg"
+      "https://media.bunjang.co.kr/product/435771546_1_1790677427_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -415,10 +420,10 @@
     "price": 238900,
     "url": "https://m.bunjang.co.kr/products/428640866",
     "image": "https://media.bunjang.co.kr/product/428640866_1_1788494233_w160.jpg",
-    "postedAt": "2026-11-24T11:56:17.827Z",
-    "postedAtText": "17일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/428640866_1_1788494233_w900.jpg"
+      "https://media.bunjang.co.kr/product/428640866_1_1788494233_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -438,10 +443,10 @@
     "price": 90000,
     "url": "https://m.bunjang.co.kr/products/440112208",
     "image": "https://media.bunjang.co.kr/product/440112208_1_1794112507_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-11T12:50:19.404Z",
+    "postedAtText": "16시간 전",
     "images": [
-      "https://media.bunjang.co.kr/product/440112208_1_1794112507_w160.jpg"
+      "https://media.bunjang.co.kr/product/440112208_1_1794112507_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -460,10 +465,10 @@
     "price": 248900,
     "url": "https://m.bunjang.co.kr/products/357441061",
     "image": "https://media.bunjang.co.kr/product/357441061_1_1782741597_w160.jpg",
-    "postedAt": "2026-12-09T11:55:51.923Z",
-    "postedAtText": "2일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/357441061_1_1782741597_w900.jpg"
+      "https://media.bunjang.co.kr/product/357441061_1_1782741597_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -633,10 +638,10 @@
     "price": 175000,
     "url": "https://m.bunjang.co.kr/products/405347843",
     "image": "https://media.bunjang.co.kr/product/405347843_1_1777700482_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-11-30T04:50:34.166Z",
+    "postedAtText": "12일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/405347843_1_1777700482_w160.jpg"
+      "https://media.bunjang.co.kr/product/405347843_1_1777700482_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -791,17 +796,10 @@
     "price": 200000,
     "url": "https://m.bunjang.co.kr/products/451750244",
     "image": "https://media.bunjang.co.kr/product/451750244_1_1796175633_w160.jpg",
-    "postedAt": "2026-12-11T10:55:43.304Z",
-    "postedAtText": "1시간 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/451750244_1_1796175633_w480.jpg",
-      "https://media.bunjang.co.kr/product/451750244_2_1796175633_w900.jpg",
-      "https://media.bunjang.co.kr/product/451750244_3_1796175633_w900.jpg",
-      "https://media.bunjang.co.kr/product/451750244_4_1796175633_w900.jpg",
-      "https://media.bunjang.co.kr/product/451750244_5_1796175633_w900.jpg",
-      "https://media.bunjang.co.kr/product/451750244_6_1796175633_w900.jpg",
-      "https://media.bunjang.co.kr/product/451750244_7_1796175633_w900.jpg",
-      "https://media.bunjang.co.kr/product/451750244_8_1796175633_w900.jpg"
+      "https://media.bunjang.co.kr/product/451750244_1_1796175633_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -821,10 +819,10 @@
     "price": 268000,
     "url": "https://m.bunjang.co.kr/products/451759981",
     "image": "https://media.bunjang.co.kr/product/451759981_1_1796368361_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-11-24T04:50:38.681Z",
+    "postedAtText": "18일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/451759981_1_1796368361_w160.jpg"
+      "https://media.bunjang.co.kr/product/451759981_1_1796368361_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -866,10 +864,12 @@
     "price": 320000,
     "url": "https://m.bunjang.co.kr/products/452479760",
     "image": "https://media.bunjang.co.kr/product/452479760_1_1796346391_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-01T04:50:35.133Z",
+    "postedAtText": "11일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/452479760_1_1796346391_w160.jpg"
+      "https://media.bunjang.co.kr/product/452479760_1_1796346391_w480.jpg",
+      "https://media.bunjang.co.kr/product/452479760_2_1796346391_w900.jpg",
+      "https://media.bunjang.co.kr/product/452479760_3_1796346391_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -1020,10 +1020,10 @@
     "price": 555555,
     "url": "https://m.bunjang.co.kr/products/454226270",
     "image": "https://media.bunjang.co.kr/product/454226270_1_1795876158_w160.jpg",
-    "postedAt": "2026-11-29T11:56:02.872Z",
-    "postedAtText": "12일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/454226270_1_1795876158_w900.jpg"
+      "https://media.bunjang.co.kr/product/454226270_1_1795876158_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -1063,10 +1063,10 @@
     "price": 320000,
     "url": "https://m.bunjang.co.kr/products/455701421",
     "image": "https://media.bunjang.co.kr/product/455701421_1_1796346382_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-08T04:50:26.617Z",
+    "postedAtText": "4일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/455701421_1_1796346382_w160.jpg"
+      "https://media.bunjang.co.kr/product/455701421_1_1796346382_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -1113,10 +1113,10 @@
     "price": 50000,
     "url": "https://m.bunjang.co.kr/products/445535918",
     "image": "https://media.bunjang.co.kr/product/445535918_1_1793708227_w160.jpg",
-    "postedAt": "2026-11-25T11:56:39.690Z",
-    "postedAtText": "16일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/445535918_1_1793708227_w900.jpg"
+      "https://media.bunjang.co.kr/product/445535918_1_1793708227_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -1179,8 +1179,8 @@
     "price": 25000,
     "url": "https://m.bunjang.co.kr/products/445698771",
     "image": "https://media.bunjang.co.kr/product/445698771_1_1793769659_w160.jpg",
-    "postedAt": "2026-11-14T11:56:36.192Z",
-    "postedAtText": "27일 전",
+    "postedAt": "2026-11-14T04:51:10.031Z",
+    "postedAtText": "28일 전",
     "images": [
       "https://media.bunjang.co.kr/product/445698771_1_1793769659_w900.jpg"
     ],
@@ -1602,8 +1602,8 @@
     "price": 100000,
     "url": "https://m.bunjang.co.kr/products/386470991",
     "image": "https://media.bunjang.co.kr/product/386470991_1_1769997191_w160.jpg",
-    "postedAt": "2026-12-11T09:56:32.388Z",
-    "postedAtText": "2시간 전",
+    "postedAt": "2026-12-11T09:51:06.965Z",
+    "postedAtText": "19시간 전",
     "images": [
       "https://media.bunjang.co.kr/product/386470991_1_1769997191_w480.jpg",
       "https://media.bunjang.co.kr/product/386470991_2_1769997191_w900.jpg",
@@ -1647,10 +1647,10 @@
     "price": 10000,
     "url": "https://m.bunjang.co.kr/products/449970333",
     "image": "https://media.bunjang.co.kr/product/449970333_1_1795793925_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-11T04:51:08.172Z",
+    "postedAtText": "1일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/449970333_1_1795793925_w160.jpg"
+      "https://media.bunjang.co.kr/product/449970333_1_1795793925_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -1715,10 +1715,10 @@
     "price": 50000,
     "url": "https://m.bunjang.co.kr/products/450202835",
     "image": "https://media.bunjang.co.kr/product/450202835_1_1796053379_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-11T04:51:34.071Z",
+    "postedAtText": "1일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/450202835_1_1796053379_w160.jpg"
+      "https://media.bunjang.co.kr/product/450202835_1_1796053379_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2173,10 +2173,10 @@
     "price": 160000,
     "url": "https://m.bunjang.co.kr/products/456527402",
     "image": "https://media.bunjang.co.kr/product/456527402_1_1796280045_w160.jpg",
-    "postedAt": "2026-12-07T11:55:52.943Z",
-    "postedAtText": "4일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/456527402_1_1796280045_w900.jpg"
+      "https://media.bunjang.co.kr/product/456527402_1_1796280045_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2219,10 +2219,10 @@
     "price": 120000,
     "url": "https://m.bunjang.co.kr/products/456186881",
     "image": "https://media.bunjang.co.kr/product/456186881_1_1796886246_w160.jpg",
-    "postedAt": "2026-12-02T11:55:57.017Z",
-    "postedAtText": "9일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/456186881_1_1796886246_w900.jpg"
+      "https://media.bunjang.co.kr/product/456186881_1_1796886246_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2264,10 +2264,10 @@
     "price": 200000,
     "url": "https://m.bunjang.co.kr/products/456950429",
     "image": "https://media.bunjang.co.kr/product/456950429_1_1796372095_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-05T04:50:30.345Z",
+    "postedAtText": "7일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/456950429_1_1796372095_w160.jpg"
+      "https://media.bunjang.co.kr/product/456950429_1_1796372095_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2332,14 +2332,10 @@
     "price": 190000,
     "url": "https://m.bunjang.co.kr/products/457051688",
     "image": "https://media.bunjang.co.kr/product/457051688_1_1796388702_w160.jpg",
-    "postedAt": "2026-12-10T13:55:48.694Z",
-    "postedAtText": "22시간 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/457051688_1_1796388702_w480.jpg",
-      "https://media.bunjang.co.kr/product/457051688_2_1796388702_w900.jpg",
-      "https://media.bunjang.co.kr/product/457051688_3_1796388702_w900.jpg",
-      "https://media.bunjang.co.kr/product/457051688_4_1796388702_w900.jpg",
-      "https://media.bunjang.co.kr/product/457051688_5_1796388702_w900.jpg"
+      "https://media.bunjang.co.kr/product/457051688_1_1796388702_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2359,10 +2355,10 @@
     "price": 290000,
     "url": "https://m.bunjang.co.kr/products/457501704",
     "image": "https://media.bunjang.co.kr/product/457501704_1_1796978920_w160.jpg",
-    "postedAt": "2026-12-11T01:55:45.497Z",
-    "postedAtText": "10시간 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/457501704_1_1796978920_w900.jpg"
+      "https://media.bunjang.co.kr/product/457501704_1_1796978920_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2382,8 +2378,8 @@
     "price": 10000,
     "url": "https://m.bunjang.co.kr/products/446029943",
     "image": "https://media.bunjang.co.kr/product/446029943_1_1793872491_w160.jpg",
-    "postedAt": "2026-12-07T11:56:51.031Z",
-    "postedAtText": "4일 전",
+    "postedAt": "2026-11-22T04:51:26.581Z",
+    "postedAtText": "20일 전",
     "images": [
       "https://media.bunjang.co.kr/product/446029943_1_1793872491_w480.jpg"
     ],
@@ -2405,10 +2401,10 @@
     "price": 15000,
     "url": "https://m.bunjang.co.kr/products/457384708",
     "image": "https://media.bunjang.co.kr/product/457384708_1_1796455448_w160.jpg",
-    "postedAt": "2026-12-05T11:56:52.277Z",
-    "postedAtText": "6일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/457384708_1_1796455448_w900.jpg"
+      "https://media.bunjang.co.kr/product/457384708_1_1796455448_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2450,8 +2446,8 @@
     "price": 96000,
     "url": "https://m.bunjang.co.kr/products/457227132",
     "image": "https://media.bunjang.co.kr/product/457227132_1_1796433437_w160.jpg",
-    "postedAt": "2026-12-10T11:56:41.319Z",
-    "postedAtText": "1일 전",
+    "postedAt": "2026-12-12T04:23:15.781Z",
+    "postedAtText": "28분 전",
     "images": [
       "https://media.bunjang.co.kr/product/457227132_1_1796433437_w900.jpg"
     ],
@@ -2472,10 +2468,10 @@
     "price": 20000,
     "url": "https://m.bunjang.co.kr/products/456947228",
     "image": "https://media.bunjang.co.kr/product/456947228_1_1796371566_w160.jpg",
-    "postedAt": "2026-12-05T11:56:54.352Z",
-    "postedAtText": "6일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/456947228_1_1796371566_w900.jpg"
+      "https://media.bunjang.co.kr/product/456947228_1_1796371566_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2517,8 +2513,8 @@
     "price": 24000,
     "url": "https://m.bunjang.co.kr/products/456191457",
     "image": "https://media.bunjang.co.kr/product/456191457_1_1796603057_w160.jpg",
-    "postedAt": "2026-12-07T11:56:51.630Z",
-    "postedAtText": "4일 전",
+    "postedAt": "2026-12-11T23:51:27.167Z",
+    "postedAtText": "5시간 전",
     "images": [
       "https://media.bunjang.co.kr/product/456191457_1_1796603057_w480.jpg",
       "https://media.bunjang.co.kr/product/456191457_2_1796603057_w480.jpg"
@@ -2732,10 +2728,10 @@
     "price": 180000,
     "url": "https://m.bunjang.co.kr/products/457900936",
     "image": "https://media.bunjang.co.kr/product/457900936_1_1796548200_w160.jpg",
-    "postedAt": "2026-12-06T11:55:55.308Z",
-    "postedAtText": "5일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/457900936_1_1796548200_w900.jpg"
+      "https://media.bunjang.co.kr/product/457900936_1_1796548200_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2755,12 +2751,12 @@
     "price": 250000,
     "url": "https://m.bunjang.co.kr/products/442844562",
     "image": "https://media.bunjang.co.kr/product/442844562_1_1795649955_w160.jpg",
-    "postedAt": "2026-12-10T23:55:31.390Z",
-    "postedAtText": "12시간 전",
+    "postedAt": "2026-12-12T00:50:05.070Z",
+    "postedAtText": "4시간 전",
     "images": [
       "https://media.bunjang.co.kr/product/442844562_1_1795649955_w480.jpg",
-      "https://media.bunjang.co.kr/product/442844562_2_1795649955_w480.jpg",
-      "https://media.bunjang.co.kr/product/442844562_3_1795649955_w480.jpg"
+      "https://media.bunjang.co.kr/product/442844562_2_1795649955_w900.jpg",
+      "https://media.bunjang.co.kr/product/442844562_3_1795649955_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2802,8 +2798,8 @@
     "price": 95000,
     "url": "https://m.bunjang.co.kr/products/447969160",
     "image": "https://media.bunjang.co.kr/product/447969160_1_1794484283_w160.jpg",
-    "postedAt": "2026-12-10T11:55:50.188Z",
-    "postedAtText": "1일 전",
+    "postedAt": "2026-12-10T04:50:24.607Z",
+    "postedAtText": "2일 전",
     "images": [
       "https://media.bunjang.co.kr/product/447969160_1_1794484283_w900.jpg"
     ],
@@ -2824,8 +2820,8 @@
     "price": 260500,
     "url": "https://m.bunjang.co.kr/products/260726909",
     "image": "https://media.bunjang.co.kr/product/260726909_1_1758013816_w160.jpg",
-    "postedAt": "2026-11-29T11:56:02.013Z",
-    "postedAtText": "12일 전",
+    "postedAt": "2026-11-29T04:50:36.875Z",
+    "postedAtText": "13일 전",
     "images": [
       "https://media.bunjang.co.kr/product/260726909_1_1758013816_w900.jpg"
     ],
@@ -2846,10 +2842,10 @@
     "price": 270000,
     "url": "https://m.bunjang.co.kr/products/448975977",
     "image": "https://media.bunjang.co.kr/product/448975977_1_1794712548_w160.jpg",
-    "postedAt": "2026-11-24T11:55:33.528Z",
-    "postedAtText": "17일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/448975977_1_1794712548_w900.jpg"
+      "https://media.bunjang.co.kr/product/448975977_1_1794712548_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2891,10 +2887,10 @@
     "price": 220000,
     "url": "https://m.bunjang.co.kr/products/449482291",
     "image": "https://media.bunjang.co.kr/product/449482291_1_1794828611_w160.jpg",
-    "postedAt": "2026-11-16T11:55:34.796Z",
-    "postedAtText": "25일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/449482291_1_1794828611_w480.jpg"
+      "https://media.bunjang.co.kr/product/449482291_1_1794828611_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2917,7 +2913,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/441840905_1_1792556073_w900.jpg"
+      "https://media.bunjang.co.kr/product/441840905_1_1792556073_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2939,7 +2935,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/370283626_1_1790573232_w900.jpg"
+      "https://media.bunjang.co.kr/product/370283626_1_1790573232_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2962,7 +2958,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/394969644_1_1773974875_w160.jpg"
+      "https://media.bunjang.co.kr/product/394969644_1_1773974875_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2984,7 +2980,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/426876974_1_1793589590_w480.jpg"
+      "https://media.bunjang.co.kr/product/426876974_1_1793589590_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -3006,7 +3002,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/420901438_1_1784463460_w160.jpg"
+      "https://media.bunjang.co.kr/product/420901438_1_1784463460_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -3051,7 +3047,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/380533478_1_1767660952_w160.jpg"
+      "https://media.bunjang.co.kr/product/380533478_1_1767660952_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -3114,10 +3110,10 @@
     "price": 278000,
     "url": "https://m.bunjang.co.kr/products/449353974",
     "image": "https://media.bunjang.co.kr/product/449353974_1_1794802807_w160.jpg",
-    "postedAt": "2026-12-10T22:55:45.899Z",
-    "postedAtText": "13시간 전",
+    "postedAt": "2026-12-11T04:50:22.296Z",
+    "postedAtText": "1일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/449353974_1_1794802807_w900.jpg"
+      "https://media.bunjang.co.kr/product/449353974_1_1794802807_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -3182,10 +3178,10 @@
     "price": 278900,
     "url": "https://m.bunjang.co.kr/products/449018993",
     "image": "https://media.bunjang.co.kr/product/449018993_1_1794955274_w160.jpg",
-    "postedAt": "2026-12-02T11:55:57.826Z",
-    "postedAtText": "9일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/449018993_1_1794955274_w900.jpg"
+      "https://media.bunjang.co.kr/product/449018993_1_1794955274_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -3205,10 +3201,10 @@
     "price": 258900,
     "url": "https://m.bunjang.co.kr/products/449024419",
     "image": "https://media.bunjang.co.kr/product/449024419_1_1794722179_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-11-29T04:50:35.963Z",
+    "postedAtText": "13일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/449024419_1_1794722179_w160.jpg"
+      "https://media.bunjang.co.kr/product/449024419_1_1794722179_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -3228,10 +3224,15 @@
     "price": 268900,
     "url": "https://m.bunjang.co.kr/products/451260711",
     "image": "https://media.bunjang.co.kr/product/451260711_1_1795326863_w160.jpg",
-    "postedAt": "2026-11-22T11:56:05.549Z",
+    "postedAt": "2026-11-23T04:50:41.305Z",
     "postedAtText": "19일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/451260711_1_1795326863_w900.jpg"
+      "https://media.bunjang.co.kr/product/451260711_1_1795326863_w480.jpg",
+      "https://media.bunjang.co.kr/product/451260711_2_1795326863_w480.jpg",
+      "https://media.bunjang.co.kr/product/451260711_3_1795326863_w480.jpg",
+      "https://media.bunjang.co.kr/product/451260711_4_1795326863_w480.jpg",
+      "https://media.bunjang.co.kr/product/451260711_5_1795326863_w480.jpg",
+      "https://media.bunjang.co.kr/product/451260711_6_1795326863_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6033,10 +6034,10 @@
     "price": 450000,
     "url": "https://m.bunjang.co.kr/products/458800780",
     "image": "https://media.bunjang.co.kr/product/458800780_1_1796749348_w160.jpg",
-    "postedAt": "2026-12-09T11:55:32.251Z",
-    "postedAtText": "2일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/458800780_1_1796749348_w900.jpg"
+      "https://media.bunjang.co.kr/product/458800780_1_1796749348_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6055,12 +6056,12 @@
     "price": 310000,
     "url": "https://m.bunjang.co.kr/products/458627055",
     "image": "https://media.bunjang.co.kr/product/458627055_1_1796905630_w160.jpg",
-    "postedAt": "2026-12-11T10:55:43.753Z",
+    "postedAt": "2026-12-12T03:50:18.243Z",
     "postedAtText": "1시간 전",
     "images": [
       "https://media.bunjang.co.kr/product/458627055_1_1796905630_w480.jpg",
-      "https://media.bunjang.co.kr/product/458627055_2_1796905630_w480.jpg",
-      "https://media.bunjang.co.kr/product/458627055_3_1796905630_w480.jpg"
+      "https://media.bunjang.co.kr/product/458627055_2_1796905630_w900.jpg",
+      "https://media.bunjang.co.kr/product/458627055_3_1796905630_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6101,10 +6102,15 @@
     "price": 289800,
     "url": "https://m.bunjang.co.kr/products/396159352",
     "image": "https://media.bunjang.co.kr/product/396159352_1_1788831343_w160.jpg",
-    "postedAt": "2026-12-07T11:56:14.527Z",
-    "postedAtText": "4일 전",
+    "postedAt": "2026-12-12T00:50:47.052Z",
+    "postedAtText": "4시간 전",
     "images": [
-      "https://media.bunjang.co.kr/product/396159352_1_1788831343_w900.jpg"
+      "https://media.bunjang.co.kr/product/396159352_1_1788831343_w480.jpg",
+      "https://media.bunjang.co.kr/product/396159352_2_1788831343_w900.jpg",
+      "https://media.bunjang.co.kr/product/396159352_3_1788831343_w900.jpg",
+      "https://media.bunjang.co.kr/product/396159352_4_1788831343_w900.jpg",
+      "https://media.bunjang.co.kr/product/396159352_5_1788831343_w900.jpg",
+      "https://media.bunjang.co.kr/product/396159352_6_1788831343_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6164,10 +6170,10 @@
     "price": 238900,
     "url": "https://m.bunjang.co.kr/products/449016337",
     "image": "https://media.bunjang.co.kr/product/449016337_1_1794720658_w160.jpg",
-    "postedAt": "2026-12-03T11:56:15.420Z",
-    "postedAtText": "8일 전",
+    "postedAt": "2026-12-03T04:50:50.227Z",
+    "postedAtText": "9일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/449016337_1_1794720658_w900.jpg"
+      "https://media.bunjang.co.kr/product/449016337_1_1794720658_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6185,10 +6191,10 @@
     "price": 75000,
     "url": "https://m.bunjang.co.kr/products/394874583",
     "image": "https://media.bunjang.co.kr/product/394874583_1_1774694864_w160.jpg",
-    "postedAt": "2026-12-02T11:56:15.894Z",
-    "postedAtText": "9일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/394874583_1_1774694864_w900.jpg"
+      "https://media.bunjang.co.kr/product/394874583_1_1774694864_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6206,10 +6212,10 @@
     "price": 278900,
     "url": "https://m.bunjang.co.kr/products/451248916",
     "image": "https://media.bunjang.co.kr/product/451248916_1_1795324033_w160.jpg",
-    "postedAt": "2026-12-02T11:56:16.297Z",
-    "postedAtText": "9일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/451248916_1_1795324033_w900.jpg"
+      "https://media.bunjang.co.kr/product/451248916_1_1795324033_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6248,10 +6254,10 @@
     "price": 45000,
     "url": "https://m.bunjang.co.kr/products/452105234",
     "image": "https://media.bunjang.co.kr/product/452105234_1_1795594683_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-11-26T04:50:51.999Z",
+    "postedAtText": "16일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/452105234_1_1795594683_w160.jpg"
+      "https://media.bunjang.co.kr/product/452105234_1_1795594683_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6269,8 +6275,8 @@
     "price": 228900,
     "url": "https://m.bunjang.co.kr/products/418189009",
     "image": "https://media.bunjang.co.kr/product/418189009_1_1784164901_w160.jpg",
-    "postedAt": "2026-11-25T11:56:17.583Z",
-    "postedAtText": "16일 전",
+    "postedAt": "2026-11-25T04:50:52.447Z",
+    "postedAtText": "17일 전",
     "images": [
       "https://media.bunjang.co.kr/product/418189009_1_1784164901_w900.jpg"
     ],
@@ -6290,8 +6296,8 @@
     "price": 308900,
     "url": "https://m.bunjang.co.kr/products/394897286",
     "image": "https://media.bunjang.co.kr/product/394897286_1_1790041499_w160.jpg",
-    "postedAt": "2026-12-10T11:56:13.632Z",
-    "postedAtText": "1일 전",
+    "postedAt": "2026-12-10T04:50:48.835Z",
+    "postedAtText": "2일 전",
     "images": [
       "https://media.bunjang.co.kr/product/394897286_1_1790041499_w900.jpg"
     ],
@@ -6332,12 +6338,12 @@
     "price": 81500,
     "url": "https://m.bunjang.co.kr/products/444580551",
     "image": "https://media.bunjang.co.kr/product/444580551_1_1794304771_w160.jpg",
-    "postedAt": "2026-12-10T22:56:12.231Z",
-    "postedAtText": "13시간 전",
+    "postedAt": "2026-12-11T04:50:47.547Z",
+    "postedAtText": "1일 전",
     "images": [
       "https://media.bunjang.co.kr/product/444580551_1_1794304771_w480.jpg",
-      "https://media.bunjang.co.kr/product/444580551_2_1794304771_w900.jpg",
-      "https://media.bunjang.co.kr/product/444580551_3_1794304771_w900.jpg"
+      "https://media.bunjang.co.kr/product/444580551_2_1794304771_w480.jpg",
+      "https://media.bunjang.co.kr/product/444580551_3_1794304771_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6355,7 +6361,7 @@
     "price": 178900,
     "url": "https://m.bunjang.co.kr/products/449028388",
     "image": "https://media.bunjang.co.kr/product/449028388_1_1794722868_w160.jpg",
-    "postedAt": "2026-11-15T11:56:18.463Z",
+    "postedAt": "2026-11-16T04:50:53.369Z",
     "postedAtText": "26일 전",
     "images": [
       "https://media.bunjang.co.kr/product/449028388_1_1794722868_w900.jpg"
@@ -6376,10 +6382,10 @@
     "price": 110000,
     "url": "https://m.bunjang.co.kr/products/440655724",
     "image": "https://media.bunjang.co.kr/product/440655724_1_1796130578_w160.jpg",
-    "postedAt": "2026-11-15T11:56:18.740Z",
-    "postedAtText": "26일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/440655724_1_1796130578_w900.jpg"
+      "https://media.bunjang.co.kr/product/440655724_1_1796130578_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6421,7 +6427,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/223316944_1_1718196317_w900.jpg"
+      "https://media.bunjang.co.kr/product/223316944_1_1718196317_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6442,7 +6448,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/361957993_1_1760204072_w160.jpg"
+      "https://media.bunjang.co.kr/product/361957993_1_1760204072_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6505,7 +6511,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/439165835_1_1791701471_w160.jpg"
+      "https://media.bunjang.co.kr/product/439165835_1_1791701471_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6526,7 +6532,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/423128351_1_1791501889_w900.jpg"
+      "https://media.bunjang.co.kr/product/423128351_1_1791501889_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6544,19 +6550,10 @@
     "price": 70000,
     "url": "https://m.bunjang.co.kr/products/437994153",
     "image": "https://media.bunjang.co.kr/product/437994153_1_1791701579_w160.jpg",
-    "postedAt": "2026-12-11T00:56:23.526Z",
-    "postedAtText": "11시간 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/437994153_1_1791701579_w480.jpg",
-      "https://media.bunjang.co.kr/product/437994153_2_1791701579_w480.jpg",
-      "https://media.bunjang.co.kr/product/437994153_3_1791701579_w480.jpg",
-      "https://media.bunjang.co.kr/product/437994153_4_1791701579_w480.jpg",
-      "https://media.bunjang.co.kr/product/437994153_5_1791701579_w480.jpg",
-      "https://media.bunjang.co.kr/product/437994153_6_1791701579_w480.jpg",
-      "https://media.bunjang.co.kr/product/437994153_7_1791701579_w480.jpg",
-      "https://media.bunjang.co.kr/product/437994153_8_1791701579_w480.jpg",
-      "https://media.bunjang.co.kr/product/437994153_9_1791701579_w480.jpg",
-      "https://media.bunjang.co.kr/product/437994153_10_1791701579_w480.jpg"
+      "https://media.bunjang.co.kr/product/437994153_1_1791701579_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6577,7 +6574,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/318770797_1_1740108698_w900.jpg"
+      "https://media.bunjang.co.kr/product/318770797_1_1740108698_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6619,7 +6616,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/423472528_1_1786368782_w900.jpg"
+      "https://media.bunjang.co.kr/product/423472528_1_1786368782_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6661,7 +6658,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/400305987_1_1775651959_w900.jpg"
+      "https://media.bunjang.co.kr/product/400305987_1_1775651959_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6703,7 +6700,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/319708706_1_1782258651_w900.jpg"
+      "https://media.bunjang.co.kr/product/319708706_1_1782258651_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6724,7 +6721,7 @@
     "postedAt": "",
     "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/378411078_1_1766747285_w160.jpg"
+      "https://media.bunjang.co.kr/product/378411078_1_1766747285_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6742,7 +6739,7 @@
     "price": 250000,
     "url": "https://m.bunjang.co.kr/products/458800703",
     "image": "https://media.bunjang.co.kr/product/458800703_1_1796805878_w160.jpg",
-    "postedAt": "2026-12-09T11:56:33.268Z",
+    "postedAt": "2026-12-10T04:51:07.943Z",
     "postedAtText": "2일 전",
     "images": [
       "https://media.bunjang.co.kr/product/458800703_1_1796805878_w900.jpg"
@@ -6763,10 +6760,10 @@
     "price": 80000,
     "url": "https://m.bunjang.co.kr/products/446998736",
     "image": "https://media.bunjang.co.kr/product/446998736_1_1794152359_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-11-14T04:51:09.826Z",
+    "postedAtText": "28일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/446998736_1_1794152359_w160.jpg"
+      "https://media.bunjang.co.kr/product/446998736_1_1794152359_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6784,10 +6781,10 @@
     "price": 22000,
     "url": "https://m.bunjang.co.kr/products/458280731",
     "image": "https://media.bunjang.co.kr/product/458280731_1_1796630828_w160.jpg",
-    "postedAt": "2026-12-07T11:56:37.137Z",
-    "postedAtText": "4일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/458280731_1_1796630828_w900.jpg"
+      "https://media.bunjang.co.kr/product/458280731_1_1796630828_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6805,7 +6802,7 @@
     "price": 15000,
     "url": "https://m.bunjang.co.kr/products/448774554",
     "image": "https://media.bunjang.co.kr/product/448774554_1_1794645299_w160.jpg",
-    "postedAt": "2026-11-14T11:56:51.661Z",
+    "postedAt": "2026-11-15T04:51:27.250Z",
     "postedAtText": "27일 전",
     "images": [
       "https://media.bunjang.co.kr/product/448774554_1_1794645299_w900.jpg"
@@ -6890,10 +6887,10 @@
     "price": 50000,
     "url": "https://m.bunjang.co.kr/products/458422911",
     "image": "https://media.bunjang.co.kr/product/458422911_1_1796656265_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-10T04:51:16.503Z",
+    "postedAtText": "2일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/458422911_1_1796656265_w160.jpg"
+      "https://media.bunjang.co.kr/product/458422911_1_1796656265_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -7158,8 +7155,8 @@
     "price": 50000,
     "url": "https://m.bunjang.co.kr/products/450865118",
     "image": "https://media.bunjang.co.kr/product/450865118_1_1795183897_w160.jpg",
-    "postedAt": "2026-11-21T11:56:53.466Z",
-    "postedAtText": "20일 전",
+    "postedAt": "2026-11-21T04:51:28.835Z",
+    "postedAtText": "21일 전",
     "images": [
       "https://media.bunjang.co.kr/product/450865118_1_1795183897_w900.jpg"
     ],
@@ -7200,10 +7197,10 @@
     "price": 43000,
     "url": "https://m.bunjang.co.kr/products/457710312",
     "image": "https://media.bunjang.co.kr/product/457710312_1_1796522784_w160.jpg",
-    "postedAt": "2026-12-09T11:56:56.811Z",
-    "postedAtText": "2일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/457710312_1_1796522784_w900.jpg"
+      "https://media.bunjang.co.kr/product/457710312_1_1796522784_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -7263,8 +7260,8 @@
     "price": 18900,
     "url": "https://m.bunjang.co.kr/products/452338353",
     "image": "https://media.bunjang.co.kr/product/452338353_1_1795670551_w160.jpg",
-    "postedAt": "2026-12-05T11:56:58.481Z",
-    "postedAtText": "6일 전",
+    "postedAt": "2026-12-05T04:51:33.373Z",
+    "postedAtText": "7일 전",
     "images": [
       "https://media.bunjang.co.kr/product/452338353_1_1795670551_w900.jpg"
     ],
@@ -7305,10 +7302,10 @@
     "price": 32000,
     "url": "https://m.bunjang.co.kr/products/457018011",
     "image": "https://media.bunjang.co.kr/product/457018011_1_1796384088_w160.jpg",
-    "postedAt": "2026-12-04T11:56:59.347Z",
+    "postedAt": "2026-12-05T04:51:34.307Z",
     "postedAtText": "7일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/457018011_1_1796384088_w900.jpg"
+      "https://media.bunjang.co.kr/product/457018011_1_1796384088_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -7326,10 +7323,10 @@
     "price": 15000,
     "url": "https://m.bunjang.co.kr/products/451855060",
     "image": "https://media.bunjang.co.kr/product/451855060_1_1795508533_w160.jpg",
-    "postedAt": "2026-11-24T20:32:14.899Z",
-    "postedAtText": "16일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/451855060_1_1795508533_w480.jpg"
+      "https://media.bunjang.co.kr/product/451855060_1_1795508533_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -7595,7 +7592,7 @@
     "price": 44000,
     "url": "https://m.bunjang.co.kr/products/458918923",
     "image": "https://media.bunjang.co.kr/product/458918923_1_1796800365_w160.jpg",
-    "postedAt": "2026-12-09T11:56:14.121Z",
+    "postedAt": "2026-12-10T04:50:49.282Z",
     "postedAtText": "2일 전",
     "images": [
       "https://media.bunjang.co.kr/product/458918923_1_1796800365_w900.jpg"
@@ -7827,10 +7824,10 @@
     "price": 300000,
     "url": "https://m.bunjang.co.kr/products/459022799",
     "image": "https://media.bunjang.co.kr/product/459022799_1_1796818706_w160.jpg",
-    "postedAt": "2026-12-10T11:55:51.031Z",
-    "postedAtText": "1일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/459022799_1_1796818706_w900.jpg"
+      "https://media.bunjang.co.kr/product/459022799_1_1796818706_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -7849,10 +7846,10 @@
     "price": 19000,
     "url": "https://m.bunjang.co.kr/products/458895010",
     "image": "https://media.bunjang.co.kr/product/458895010_1_1796883116_w160.jpg",
-    "postedAt": "2026-12-09T11:56:55.859Z",
+    "postedAt": "2026-12-10T04:51:30.681Z",
     "postedAtText": "2일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/458895010_1_1796883116_w900.jpg"
+      "https://media.bunjang.co.kr/product/458895010_1_1796883116_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -7889,14 +7886,13 @@
   },
   {
     "name": "(미개봉) 정품 로지텍 무선키보드 K375s",
-    "price": 45000,
+    "price": 40000,
     "url": "https://m.bunjang.co.kr/products/458932718",
-    "image": "https://media.bunjang.co.kr/product/458932718_1_1796801479_w160.jpg",
-    "postedAt": "2026-12-09T08:03:36.499Z",
-    "postedAtText": "18시간 전",
+    "image": "https://media.bunjang.co.kr/product/458932718_1_1796869315_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/458932718_1_1796801479_w480.jpg",
-      "https://media.bunjang.co.kr/product/458932718_2_1796801479_w480.jpg"
+      "https://media.bunjang.co.kr/product/458932718_1_1796869315_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -8374,10 +8370,10 @@
     "price": 213000,
     "url": "https://m.bunjang.co.kr/products/459268015",
     "image": "https://media.bunjang.co.kr/product/459268015_1_1796896211_w160.jpg",
-    "postedAt": "2026-12-10T11:55:48.499Z",
-    "postedAtText": "1일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/459268015_1_1796896211_w900.jpg"
+      "https://media.bunjang.co.kr/product/459268015_1_1796896211_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -8396,10 +8392,10 @@
     "price": 140000,
     "url": "https://m.bunjang.co.kr/products/459216295",
     "image": "https://media.bunjang.co.kr/product/459216295_1_1796884794_w160.jpg",
-    "postedAt": "2026-12-10T11:55:49.387Z",
-    "postedAtText": "1일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/459216295_1_1796884794_w900.jpg"
+      "https://media.bunjang.co.kr/product/459216295_1_1796884794_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -8418,13 +8414,10 @@
     "price": 50000,
     "url": "https://m.bunjang.co.kr/products/459325736",
     "image": "https://media.bunjang.co.kr/product/459325736_1_1796906401_w160.jpg",
-    "postedAt": "2026-12-10T12:56:12.761Z",
-    "postedAtText": "23시간 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/459325736_1_1796906401_w480.jpg",
-      "https://media.bunjang.co.kr/product/459325736_2_1796906401_w480.jpg",
-      "https://media.bunjang.co.kr/product/459325736_3_1796906401_w480.jpg",
-      "https://media.bunjang.co.kr/product/459325736_4_1796906401_w900.jpg"
+      "https://media.bunjang.co.kr/product/459325736_1_1796906401_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -8442,10 +8435,10 @@
     "price": 20000,
     "url": "https://m.bunjang.co.kr/products/458107278",
     "image": "https://media.bunjang.co.kr/product/458107278_1_1796570447_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-07T04:51:10.790Z",
+    "postedAtText": "5일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/458107278_1_1796570447_w160.jpg"
+      "https://media.bunjang.co.kr/product/458107278_1_1796570447_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -8463,10 +8456,10 @@
     "price": 10000,
     "url": "https://m.bunjang.co.kr/products/459259986",
     "image": "https://media.bunjang.co.kr/product/459259986_1_1796894342_w160.jpg",
-    "postedAt": "2026-12-10T11:56:36.951Z",
-    "postedAtText": "1일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/459259986_1_1796894342_w900.jpg"
+      "https://media.bunjang.co.kr/product/459259986_1_1796894342_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -8506,10 +8499,10 @@
     "price": 200000,
     "url": "https://m.bunjang.co.kr/products/459352700",
     "image": "https://media.bunjang.co.kr/product/459352700_1_1796910928_w160.jpg",
-    "postedAt": "2026-12-10T13:56:38.619Z",
-    "postedAtText": "22시간 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/459352700_1_1796910928_w900.jpg"
+      "https://media.bunjang.co.kr/product/459352700_1_1796910928_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -8714,8 +8707,8 @@
     "price": 13000,
     "url": "https://m.bunjang.co.kr/products/459335696",
     "image": "https://media.bunjang.co.kr/product/459335696_1_1796907993_w160.jpg",
-    "postedAt": "2026-12-10T13:56:54.832Z",
-    "postedAtText": "22시간 전",
+    "postedAt": "2026-12-11T04:51:29.768Z",
+    "postedAtText": "1일 전",
     "images": [
       "https://media.bunjang.co.kr/product/459335696_1_1796907993_w900.jpg"
     ],
@@ -9326,5 +9319,383 @@
       "kb03bt"
     ],
     "crawledAt": "2026-12-11T11:51:41.248Z"
+  },
+  {
+    "name": "태진B2 노래방 블루투스 반주기",
+    "price": 380000,
+    "url": "https://m.bunjang.co.kr/products/357420566",
+    "image": "https://media.bunjang.co.kr/product/357420566_1_1780875383_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/357420566_1_1780875383_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kn35bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "나루토 카드 하루노 사쿠라 NR-UR-113",
+    "price": 1200,
+    "url": "https://m.bunjang.co.kr/products/459205415",
+    "image": "https://media.bunjang.co.kr/product/459205415_1_1796882356_w160.jpg",
+    "postedAt": "2026-12-11T04:51:18.273Z",
+    "postedAtText": "1일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/459205415_1_1796882356_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kn35bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "후브스 헨리넥 롱슬리브 xl 차콜",
+    "price": 30000,
+    "url": "https://m.bunjang.co.kr/products/455332426",
+    "image": "https://media.bunjang.co.kr/product/455332426_1_1796903213_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/455332426_1_1796903213_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kn35bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "(새상품) 디올 미스디올 블루밍부케 향수30ml",
+    "price": 69000,
+    "url": "https://m.bunjang.co.kr/products/457764423",
+    "image": "https://media.bunjang.co.kr/product/457764423_1_1796981141_w160.jpg",
+    "postedAt": "2026-12-11T09:51:19.238Z",
+    "postedAtText": "19시간 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/457764423_1_1796981141_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kn35bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "MLB 샌프란시스코 자이언츠 이정후 야구 유니폼",
+    "price": 60000,
+    "url": "https://m.bunjang.co.kr/products/427984617",
+    "image": "https://media.bunjang.co.kr/product/427984617_1_1788269127_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/427984617_1_1788269127_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kn35bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "일본 90 미키하우스 핫비스킷 파랑 맨투맨 등원룩",
+    "price": 9000,
+    "url": "https://m.bunjang.co.kr/products/458196362",
+    "image": "https://media.bunjang.co.kr/product/458196362_1_1796612139_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/458196362_1_1796612139_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kn35bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "한섬 the CASHMERE 더캐시미어 캐시미어 100% 롱 로브 가디건 브라운",
+    "price": 350000,
+    "url": "https://m.bunjang.co.kr/products/458874037",
+    "image": "https://media.bunjang.co.kr/product/458874037_1_1796787946_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/458874037_1_1796787946_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kn35bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "키플링 백팩 네이비 + 원숭이 키링",
+    "price": 38000,
+    "url": "https://m.bunjang.co.kr/products/458522063",
+    "image": "https://media.bunjang.co.kr/product/458522063_1_1796694343_w160.jpg",
+    "postedAt": "2026-12-08T04:51:21.071Z",
+    "postedAtText": "4일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/458522063_1_1796694343_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kn35bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "[무료배송] 파사드패턴 캐시미어 싱글 코트 블랙 S사이즈",
+    "price": 360000,
+    "url": "https://m.bunjang.co.kr/products/442829641",
+    "image": "https://media.bunjang.co.kr/product/442829641_1_1796979625_w160.jpg",
+    "postedAt": "2026-12-11T04:51:35.270Z",
+    "postedAtText": "1일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/442829641_1_1796979625_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "클리오 킬커버 파운웨어 쿠션 리필 21 란제리",
+    "price": 15000,
+    "url": "https://m.bunjang.co.kr/products/459574744",
+    "image": "https://media.bunjang.co.kr/product/459574744_1_1796986611_w160.jpg",
+    "postedAt": "2026-12-11T11:51:36.143Z",
+    "postedAtText": "17시간 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/459574744_1_1796986611_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "비스크돌 키타가와 마린 Vivit 져지 메이드 피규어 미개봉",
+    "price": 19500,
+    "url": "https://m.bunjang.co.kr/products/459011208",
+    "image": "https://media.bunjang.co.kr/product/459011208_1_1796816826_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/459011208_1_1796816826_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "위치추적기 프리미엄 파인더스 차량용 gps",
+    "price": 850000,
+    "url": "https://m.bunjang.co.kr/products/403780065",
+    "image": "https://media.bunjang.co.kr/product/403780065_1_1797043475_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/403780065_1_1797043475_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "에르메스 실크인 클래식 Silk'In Classique 장지갑 누아 H084387CKAI",
+    "price": 2246000,
+    "url": "https://m.bunjang.co.kr/products/459146595",
+    "image": "https://media.bunjang.co.kr/product/459146595_1_1796867181_w160.jpg",
+    "postedAt": "2026-12-10T04:51:37.069Z",
+    "postedAtText": "2일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/459146595_1_1796867181_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "롱샷 믹스테이프2 앨범 개봉 렌티큘러 포카 포함",
+    "price": 10000,
+    "url": "https://m.bunjang.co.kr/products/459381743",
+    "image": "https://media.bunjang.co.kr/product/459381743_1_1796917506_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/459381743_1_1796917506_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "26fw막스마라 더 큐브 트레페 구스 패딩 블랙",
+    "price": 920000,
+    "url": "https://m.bunjang.co.kr/products/455449351",
+    "image": "https://media.bunjang.co.kr/product/455449351_1_1795999139_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/455449351_1_1795999139_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "리락쿠마 키티 일괄",
+    "price": 65000,
+    "url": "https://m.bunjang.co.kr/products/459304841",
+    "image": "https://media.bunjang.co.kr/product/459304841_1_1796902885_w160.jpg",
+    "postedAt": "2026-12-11T04:51:38.861Z",
+    "postedAtText": "1일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/459304841_1_1796902885_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "브론슨 리버시블 스카잔 그린 블랙 xxl",
+    "price": 125000,
+    "url": "https://m.bunjang.co.kr/products/459241583",
+    "image": "https://media.bunjang.co.kr/product/459241583_1_1796890207_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/459241583_1_1796890207_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "글로니 블루종자켓",
+    "price": 300000,
+    "url": "https://m.bunjang.co.kr/products/367300070",
+    "image": "https://media.bunjang.co.kr/product/367300070_1_1796080768_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/367300070_1_1796080768_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kb03bt"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
   }
 ]

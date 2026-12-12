@@ -430,7 +430,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/27/1795750444778M8V_2suBA.jpg"
     ],
-    "postedAt": "2026-12-11T01:39:34.000Z",
+    "postedAt": "2026-12-12T01:49:33.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -653,7 +653,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/11/30/1796009675222OCn_IyGZ4.jpg"
     ],
-    "postedAt": "2026-12-11T01:40:30.000Z",
+    "postedAt": "2026-12-12T01:50:40.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -816,7 +816,7 @@
       "https://img2.joongna.com/media/original/2026/11/17/1794919470385f7e_nQBpK.jpg",
       "https://img2.joongna.com/media/original/2026/11/17/17949194704602WD_g9g7L.jpg"
     ],
-    "postedAt": "2026-12-11T01:11:22.000Z",
+    "postedAt": "2026-12-12T02:09:18.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1047,7 +1047,7 @@
       "https://img2.joongna.com/media/original/2026/12/05/1796461839431YmF_O16rL.jpg",
       "https://img2.joongna.com/media/original/2026/12/05/1796461839511Ws8_RPPxm.jpg"
     ],
-    "postedAt": "2026-12-11T06:03:40.000Z",
+    "postedAt": "2026-12-11T12:45:46.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1211,7 +1211,7 @@
       "https://img2.joongna.com/media/original/2026/09/04/1788494268302M36_IzhY3.jpg",
       "https://img2.joongna.com/media/original/2026/09/04/1788494268354sTG_0sFV6.jpg"
     ],
-    "postedAt": "2026-12-07T03:06:58.000Z",
+    "postedAt": "2026-12-12T00:45:34.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1234,7 +1234,7 @@
       "https://img2.joongna.com/media/original/2026/10/19/17923597929810qb_aEUsg.jpg",
       "https://img2.joongna.com/media/original/2026/10/19/17923597931358kK_1e6Mu.jpg"
     ],
-    "postedAt": "2026-12-06T21:10:39.000Z",
+    "postedAt": "2026-12-12T00:23:05.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1306,7 +1306,7 @@
       "https://img2.joongna.com/media/original/2026/11/22/1795327729094s73_GiDc8.jpg",
       "https://img2.joongna.com/media/original/2026/11/22/1795326025649oR5_CrHUM.jpg"
     ],
-    "postedAt": "2026-12-10T03:47:26.000Z",
+    "postedAt": "2026-12-11T12:38:41.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -2331,7 +2331,7 @@
       "https://img2.joongna.com/media/original/2026/09/14/1789373028227pU7_qcStg.jpg",
       "https://img2.joongna.com/media/original/2026/09/14/1789373028284Pmc_GI8UY.jpg"
     ],
-    "postedAt": "2026-11-30T14:44:32.000Z",
+    "postedAt": "2026-12-12T00:45:28.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -2637,5 +2637,28 @@
       "리얼포스"
     ],
     "crawledAt": "2026-12-11T11:51:41.248Z"
+  },
+  {
+    "name": "리얼포스 r4 저소음 45g 영문 풀배열",
+    "price": 300000,
+    "url": "https://web.joongna.com/product/234787342",
+    "image": "https://img2.joongna.com/media/original/2026/12/12/1797005513013lyA_dOLws.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/12/1797005513013lyA_dOLws.jpg",
+      "https://img2.joongna.com/media/original/2026/12/12/1797005513216TxZ_QivZ7.jpg",
+      "https://img2.joongna.com/media/original/2026/12/12/1797005513340NVl_SqGge.jpg"
+    ],
+    "postedAt": "2026-12-11T23:26:57.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-12T04:45:58.119Z"
   }
 ]
