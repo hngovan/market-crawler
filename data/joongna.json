@@ -99,7 +99,7 @@
       "https://img2.joongna.com/media/original/2026/11/04/1793802871542kgx_F6U01.jpg",
       "https://img2.joongna.com/media/original/2026/11/04/1793802871658oGF_KEFnE.jpg"
     ],
-    "postedAt": "2026-11-30T06:01:36.000Z",
+    "postedAt": "2026-12-12T09:12:15.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -927,7 +927,7 @@
     "images": [
       "https://img2.joongna.com/media/original/2026/12/02/1796209032588xYf_Qh6Rl.jpg"
     ],
-    "postedAt": "2026-12-10T05:28:18.000Z",
+    "postedAt": "2026-12-12T05:14:01.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -1047,7 +1047,7 @@
       "https://img2.joongna.com/media/original/2026/12/05/1796461839431YmF_O16rL.jpg",
       "https://img2.joongna.com/media/original/2026/12/05/1796461839511Ws8_RPPxm.jpg"
     ],
-    "postedAt": "2026-12-11T12:45:46.000Z",
+    "postedAt": "2026-12-12T11:50:42.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -2648,7 +2648,7 @@
       "https://img2.joongna.com/media/original/2026/12/12/1797005513216TxZ_QivZ7.jpg",
       "https://img2.joongna.com/media/original/2026/12/12/1797005513340NVl_SqGge.jpg"
     ],
-    "postedAt": "2026-12-11T23:26:57.000Z",
+    "postedAt": "2026-12-12T05:59:46.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -2755,5 +2755,100 @@
       "KN02C"
     ],
     "crawledAt": "2026-12-12T13:32:09.830Z"
+  },
+  {
+    "name": "리얼포스R3 풀배열 화이트 45g 영문",
+    "price": 200000,
+    "url": "https://web.joongna.com/product/234796241",
+    "image": "https://img2.joongna.com/media/original/2026/12/12/1797051170231dTe_0fNzf.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/12/1797051170231dTe_0fNzf.jpg"
+    ],
+    "postedAt": "2026-12-12T14:58:38.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-12T20:16:43.199Z"
+  },
+  {
+    "name": "리얼포스 r3 BT 유/무선 저소음 45g 균등 토프레 무접점 키보드",
+    "price": 250000,
+    "url": "https://web.joongna.com/product/234085285",
+    "image": "https://img2.joongna.com/media/original/2026/11/15/1794722207451WR7_h8FrQ.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/11/15/1794722207451WR7_h8FrQ.jpg",
+      "https://img2.joongna.com/media/original/2026/11/15/1794722207550F1k_IOwWv.jpg",
+      "https://img2.joongna.com/media/original/2026/11/15/1794722207615frn_GejmA.jpg",
+      "https://img2.joongna.com/media/original/2026/11/15/1794722207667FoY_VHJkm.jpg",
+      "https://img2.joongna.com/media/original/2026/11/15/1794722207722vfK_Lvl3a.jpg",
+      "https://img2.joongna.com/media/original/2026/11/15/1794722207777bVz_1J1Qs.jpg"
+    ],
+    "postedAt": "2026-12-12T13:06:10.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-12T20:16:43.199Z"
+  },
+  {
+    "name": "리얼포스 R4 BT 블랙 저소음 APC 30g 균등 영문 풀사이즈",
+    "price": 330000,
+    "url": "https://web.joongna.com/product/234805213",
+    "image": "https://img2.joongna.com/media/original/2026/12/12/1797072880371r0T_Eg3nr.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/12/1797072880371r0T_Eg3nr.jpg"
+    ],
+    "postedAt": "2026-12-12T11:43:23.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-12T20:16:43.199Z"
+  },
+  {
+    "name": "(*풀윤활) 레오폴드 fc660c 토프레 45g 커스텀 무접점 키보드",
+    "price": 295000,
+    "url": "https://web.joongna.com/product/234808270",
+    "image": "https://img2.joongna.com/media/original/2026/12/12/1797080799902mwp_FuT2A.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/12/1797080799902mwp_FuT2A.jpg",
+      "https://img2.joongna.com/media/original/2026/12/12/1797080800005cj7_OgBvo.jpg",
+      "https://img2.joongna.com/media/original/2026/12/12/17970808000613RC_0RAmy.jpg",
+      "https://img2.joongna.com/media/original/2026/12/12/1797080800114RnB_vPWQg.jpg",
+      "https://img2.joongna.com/media/original/2026/12/12/1797080800167yOH_l7mQD.jpg",
+      "https://img2.joongna.com/media/original/2026/12/12/1797080800230fDQ_B8kdO.jpg",
+      "https://img2.joongna.com/media/original/2026/12/12/1797080800287wu5_pbaYr.jpg",
+      "https://img2.joongna.com/media/original/2026/12/12/1797080800338qWH_OeGSH.jpg"
+    ],
+    "postedAt": "2026-12-12T13:06:39.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "fc660c"
+    ],
+    "crawledAt": "2026-12-12T20:16:43.199Z"
   }
 ]
