@@ -2705,5 +2705,55 @@
       "GK868B"
     ],
     "crawledAt": "2026-12-12T11:45:00.665Z"
+  },
+  {
+    "name": "앱코 KN02C 무접점키보드 45g",
+    "price": 55000,
+    "url": "https://web.joongna.com/product/234766531",
+    "image": "https://img2.joongna.com/media/original/2026/12/11/1796951652019EW4_4Cxtg.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/11/1796951652019EW4_4Cxtg.jpg",
+      "https://img2.joongna.com/media/original/2026/12/11/1796951652205J6Q_4NxMG.jpg",
+      "https://img2.joongna.com/media/original/2026/12/11/17969516522644kx_ryRa4.jpg",
+      "https://img2.joongna.com/media/original/2026/12/11/1796951652327JlN_awDPC.jpg"
+    ],
+    "postedAt": "2026-12-12T02:08:07.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN02C"
+    ],
+    "crawledAt": "2026-12-12T13:32:09.830Z"
+  },
+  {
+    "name": "앱코 무접점 키보드 KN02C 텐키리스 화이트",
+    "price": 120000,
+    "url": "https://web.joongna.com/product/232118842",
+    "image": "https://img2.joongna.com/media/original/2026/09/03/1788441871377Ut2_LRI1i.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/09/03/1788441871377Ut2_LRI1i.jpg",
+      "https://img2.joongna.com/media/original/2026/09/03/1788441871434p4j_ENpAs.jpg",
+      "https://img2.joongna.com/media/original/2026/09/03/1788441871511ZeJ_sy8vD.jpg",
+      "https://img2.joongna.com/media/original/2026/09/03/1788441871574FoV_sXn6b.jpg",
+      "https://img2.joongna.com/media/original/2026/09/03/1788441871635V6T_hZ9Df.jpg",
+      "https://img2.joongna.com/media/original/2026/09/03/1788441871689vXc_teSHt.jpg",
+      "https://img2.joongna.com/media/original/2026/09/03/1788441871773zX9_3gi89.jpg",
+      "https://img2.joongna.com/media/original/2026/09/03/1788441871881L1c_3yjRz.jpg"
+    ],
+    "postedAt": "2026-09-03T13:24:31.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN02C"
+    ],
+    "crawledAt": "2026-12-12T13:32:09.830Z"
   }
 ]

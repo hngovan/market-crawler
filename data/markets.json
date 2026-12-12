@@ -7,13 +7,13 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 115,
+    "count": 117,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "GK868B",
+      "keyword": "KN02C",
       "keywords": [
-        "GK868B",
+        "KN02C",
         "realforce",
         "리얼포스",
         "realforce r4",
@@ -21,11 +21,12 @@
         "kn35bt",
         "fc660c",
         "pbs",
-        "kb03bt"
+        "kb03bt",
+        "GK868B"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T11:45:00.665Z"
+      "crawledAt": "2026-12-12T13:32:09.830Z"
     }
   },
   {
@@ -36,13 +37,13 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 447,
+    "count": 488,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "GK868B",
+      "keyword": "KN02C",
       "keywords": [
-        "GK868B",
+        "KN02C",
         "realforce",
         "리얼포스",
         "realforce r4",
@@ -54,11 +55,12 @@
         "pbs",
         "keyrative",
         "pbs blank",
-        "pbs granite"
+        "pbs granite",
+        "GK868B"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T11:45:00.665Z"
+      "crawledAt": "2026-12-12T13:32:09.830Z"
     }
   },
   {
@@ -68,14 +70,14 @@
     "regionName": "Hàn Quốc",
     "regionFlag": "🇰🇷",
     "currency": "KRW",
-    "status": "success",
+    "status": "skipped",
     "count": 228,
-    "error": "",
+    "error": "KN02C: Waiting for selector `a[href*=\"/offer/\"]` failed",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "GK868B",
+      "keyword": "KN02C",
       "keywords": [
-        "GK868B",
+        "KN02C",
         "리얼포스",
         "realforce",
         "KN35BT",
@@ -84,11 +86,12 @@
         "pbs",
         "pbs blank",
         "keyrative",
-        "fc660c"
+        "fc660c",
+        "GK868B"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T11:45:00.665Z"
+      "crawledAt": "2026-12-12T13:32:09.830Z"
     }
   },
   {
