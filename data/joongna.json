@@ -2660,5 +2660,50 @@
       "리얼포스"
     ],
     "crawledAt": "2026-12-12T04:45:58.119Z"
+  },
+  {
+    "name": "한성키보드 gk868b 한무무",
+    "price": 45000,
+    "url": "https://web.joongna.com/product/234639905",
+    "image": "https://img2.joongna.com/media/original/2026/12/06/1796535895749MbS_s3RCf.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/06/1796535895749MbS_s3RCf.jpg"
+    ],
+    "postedAt": "2026-12-06T05:44:55.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "GK868B"
+    ],
+    "crawledAt": "2026-12-12T11:45:00.665Z"
+  },
+  {
+    "name": "한성 무접점 키보드 gk868b 35g",
+    "price": 80000,
+    "url": "https://web.joongna.com/product/233220127",
+    "image": "https://img2.joongna.com/media/original/2026/10/14/1791967467852YUZ_lY322.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/10/14/1791967467852YUZ_lY322.jpg",
+      "https://img2.joongna.com/media/original/2026/10/14/17919674679590OQ_Xs6fH.jpg",
+      "https://img2.joongna.com/media/original/2026/10/14/17919674680590Ua_0YdZR.jpg",
+      "https://img2.joongna.com/media/original/2026/10/14/1791967468161lmQ_T549t.jpg",
+      "https://img2.joongna.com/media/original/2026/10/14/1791967468269bnY_8mcKn.jpg",
+      "https://img2.joongna.com/media/original/2026/10/14/17919674683778L1_ufXFj.jpg"
+    ],
+    "postedAt": "2026-11-05T22:37:25.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "GK868B"
+    ],
+    "crawledAt": "2026-12-12T11:45:00.665Z"
   }
 ]

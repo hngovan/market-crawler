@@ -7,24 +7,25 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 113,
+    "count": 115,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "GK868B",
       "keywords": [
+        "GK868B",
         "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
         "리얼포스",
         "realforce r4",
         "KN35BT",
-        "pbs"
+        "kn35bt",
+        "fc660c",
+        "pbs",
+        "kb03bt"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T04:45:58.119Z"
+      "crawledAt": "2026-12-12T11:45:00.665Z"
     }
   },
   {
@@ -35,20 +36,21 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 440,
+    "count": 447,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "GK868B",
       "keywords": [
+        "GK868B",
         "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
         "리얼포스",
         "realforce r4",
+        "fc660c",
         "kn03bt",
         "KN35BT",
+        "kn35bt",
+        "kb03bt",
         "pbs",
         "keyrative",
         "pbs blank",
@@ -56,7 +58,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T04:45:58.119Z"
+      "crawledAt": "2026-12-12T11:45:00.665Z"
     }
   },
   {
@@ -67,26 +69,26 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 222,
-    "error": "kb03bt: Waiting for selector `a[href*=\"/offer/\"]` failed",
+    "count": 228,
+    "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "GK868B",
       "keywords": [
-        "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
+        "GK868B",
         "리얼포스",
+        "realforce",
         "KN35BT",
+        "kn35bt",
         "realforce r4",
         "pbs",
         "pbs blank",
-        "keyrative"
+        "keyrative",
+        "fc660c"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T04:45:58.119Z"
+      "crawledAt": "2026-12-12T11:45:00.665Z"
     }
   },
   {
