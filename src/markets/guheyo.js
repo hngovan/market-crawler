@@ -22,6 +22,23 @@ async function collectVisibleProducts(page) {
   );
 }
 
+// Guheyo shows no "no results" message: an empty search just renders the
+// filter bar ("모든 날짜") with no offer cards. Returns false only when the
+// filter bar is up and no offers appeared within the grace period.
+async function waitForSearchResults(page, timeout = 45000, emptyGraceMs = 5000) {
+  const outcome = await page.waitForFunction(
+    (graceMs) => {
+      if (document.querySelector('a[href*="/offer/"]')) return "results";
+      if (!document.body?.innerText.includes("모든 날짜")) return false;
+      window.__guheyoFiltersAt ??= Date.now();
+      return Date.now() - window.__guheyoFiltersAt >= graceMs ? "empty" : false;
+    },
+    { timeout, polling: 500 },
+    emptyGraceMs,
+  );
+  return (await outcome.jsonValue()) === "results";
+}
+
 async function enrichDetailImages(browser, products, concurrency = 2) {
   const enriched = [...products];
   let nextIndex = 0;
@@ -75,7 +92,10 @@ export async function crawlGuheyo({ keyword, limit, sort }) {
     const searchUrl = buildGuheyoSearchUrl(keyword, sort);
     console.log(`Guheyo search page 1: ${searchUrl}`);
     await page.goto(searchUrl, { waitUntil: "networkidle2", timeout: 60000 });
-    await page.waitForSelector('a[href*="/offer/"]', { timeout: 45000 });
+    if (!(await waitForSearchResults(page))) {
+      console.log(`Guheyo: no results for "${keyword}"`);
+      return [];
+    }
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
     await new Promise((resolve) => setTimeout(resolve, 1500));
 
