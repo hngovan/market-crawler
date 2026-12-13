@@ -7,7 +7,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 121,
+    "count": 123,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
@@ -26,7 +26,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T20:16:43.199Z"
+      "crawledAt": "2026-12-13T01:30:38.218Z"
     }
   },
   {
@@ -37,7 +37,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 509,
+    "count": 522,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
@@ -60,7 +60,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T20:16:43.199Z"
+      "crawledAt": "2026-12-13T01:30:38.218Z"
     }
   },
   {
@@ -72,7 +72,7 @@
     "currency": "KRW",
     "status": "success",
     "count": 228,
-    "error": "kb03bt: Waiting for selector `a[href*=\"/offer/\"]` failed",
+    "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
       "keyword": "realforce",
@@ -91,7 +91,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T20:16:43.199Z"
+      "crawledAt": "2026-12-13T01:30:38.218Z"
     }
   },
   {
@@ -102,7 +102,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 455,
+    "count": 459,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
@@ -118,7 +118,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T20:16:43.199Z"
+      "crawledAt": "2026-12-13T01:30:38.218Z"
     }
   },
   {
@@ -129,7 +129,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 230,
+    "count": 229,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
@@ -143,7 +143,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-12T20:16:43.199Z"
+      "crawledAt": "2026-12-13T01:30:38.218Z"
     }
   }
 ]

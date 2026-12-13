@@ -2648,7 +2648,7 @@
       "https://img2.joongna.com/media/original/2026/12/12/1797005513216TxZ_QivZ7.jpg",
       "https://img2.joongna.com/media/original/2026/12/12/1797005513340NVl_SqGge.jpg"
     ],
-    "postedAt": "2026-12-12T05:59:46.000Z",
+    "postedAt": "2026-12-13T00:00:19.000Z",
     "market": "joongna",
     "marketName": "Joongna",
     "region": "korea",
@@ -2850,5 +2850,48 @@
       "fc660c"
     ],
     "crawledAt": "2026-12-12T20:16:43.199Z"
+  },
+  {
+    "name": "Topre 리얼포스 hipro 하이프로 그레이",
+    "price": 900000,
+    "url": "https://web.joongna.com/product/234814331",
+    "image": "https://img2.joongna.com/media/original/2026/12/13/17971204488597Zy_5Dgi2.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/13/17971204488597Zy_5Dgi2.jpg",
+      "https://img2.joongna.com/media/original/2026/12/13/1797120449050lYG_o2XeY.jpg"
+    ],
+    "postedAt": "2026-12-13T00:07:29.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-13T01:30:38.218Z"
+  },
+  {
+    "name": "리얼포스 R2 저소음 차등 영문 블랙 키보드 (R2S-USV-BK)",
+    "price": 140000,
+    "url": "https://web.joongna.com/product/234814158",
+    "image": "https://img2.joongna.com/media/original/2026/12/13/1797119612409jRC_5jDdK.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/12/13/1797119612409jRC_5jDdK.jpg?impolicy=thumb&size=150"
+    ],
+    "postedAt": "2026-12-12T23:53:32.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "realforce",
+      "리얼포스"
+    ],
+    "crawledAt": "2026-12-13T01:30:38.218Z"
   }
 ]
