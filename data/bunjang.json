@@ -11837,7 +11837,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn35bt"
+      "kn35bt",
+      "AKN10BT"
     ],
     "crawledAt": "2026-12-14T02:54:26.177Z"
   },
@@ -11858,7 +11859,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn35bt"
+      "kn35bt",
+      "AKN10BT"
     ],
     "crawledAt": "2026-12-14T02:54:26.177Z"
   },
@@ -11889,7 +11891,7 @@
     "price": 120000,
     "url": "https://m.bunjang.co.kr/products/356534161",
     "image": "https://media.bunjang.co.kr/product/356534161_1_1797095068_w160.jpg",
-    "postedAt": "2026-12-13T03:00:46.919Z",
+    "postedAt": "2026-12-13T06:48:47.799Z",
     "postedAtText": "1일 전",
     "images": [
       "https://media.bunjang.co.kr/product/356534161_1_1797095068_w900.jpg"
@@ -11902,7 +11904,8 @@
     "currency": "KRW",
     "keywords": [
       "kn35bt",
-      "kb03bt"
+      "kb03bt",
+      "AKN10BT"
     ],
     "crawledAt": "2026-12-14T02:54:26.177Z"
   },
@@ -12104,8 +12107,8 @@
     "price": 450000,
     "url": "https://m.bunjang.co.kr/products/302547925",
     "image": "https://media.bunjang.co.kr/product/302547925_1_1796300824_w160.jpg",
-    "postedAt": "2026-12-09T03:00:48.655Z",
-    "postedAtText": "5일 전",
+    "postedAt": "2026-12-08T06:48:46.024Z",
+    "postedAtText": "6일 전",
     "images": [
       "https://media.bunjang.co.kr/product/302547925_1_1796300824_w900.jpg"
     ],
@@ -12116,7 +12119,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kb03bt"
+      "kb03bt",
+      "AKN10BT"
     ],
     "crawledAt": "2026-12-14T02:54:26.177Z"
   },
@@ -12484,10 +12488,10 @@
     "price": 129000,
     "url": "https://m.bunjang.co.kr/products/448912445",
     "image": "https://media.bunjang.co.kr/product/448912445_1_1794676588_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-08T06:48:41.716Z",
+    "postedAtText": "6일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/448912445_1_1794676588_w160.jpg"
+      "https://media.bunjang.co.kr/product/448912445_1_1794676588_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -12496,7 +12500,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "KN30BT"
+      "KN30BT",
+      "AKN10BT"
     ],
     "crawledAt": "2026-12-14T06:14:53.633Z"
   },
@@ -12559,7 +12564,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "KN30BT"
+      "KN30BT",
+      "AKN10BT"
     ],
     "crawledAt": "2026-12-14T06:14:53.633Z"
   },
@@ -12646,5 +12652,558 @@
       "KN30BT"
     ],
     "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "앱코 AKN10BT 반알만한 무접점 키보드 45g 건메탈",
+    "price": 145000,
+    "url": "https://m.bunjang.co.kr/products/458497212",
+    "image": "https://media.bunjang.co.kr/product/458497212_1_1797117522_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/458497212_1_1797117522_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "앱코 AKN10BT 텐키리스 키보드 건메탈",
+    "price": 150000,
+    "url": "https://m.bunjang.co.kr/products/456338703",
+    "image": "https://media.bunjang.co.kr/product/456338703_1_1796219850_w160.jpg",
+    "postedAt": "2026-12-03T06:48:34.559Z",
+    "postedAtText": "11일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/456338703_1_1796219850_w480.jpg",
+      "https://media.bunjang.co.kr/product/456338703_2_1796219850_w900.jpg",
+      "https://media.bunjang.co.kr/product/456338703_3_1796219850_w900.jpg",
+      "https://media.bunjang.co.kr/product/456338703_4_1796219850_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "앱코 AKN10BT 무선 키보드 건메탈",
+    "price": 199500,
+    "url": "https://m.bunjang.co.kr/products/388938202",
+    "image": "https://media.bunjang.co.kr/product/388938202_1_1770965588_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/388938202_1_1770965588_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "AKN10BT 무접점 키보드 판매합니다",
+    "price": 175000,
+    "url": "https://m.bunjang.co.kr/products/392370135",
+    "image": "https://media.bunjang.co.kr/product/392370135_1_1772324215_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/392370135_1_1772324215_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "ACRO NE10pro 블루투스 무선 이어폰 화이트 1개",
+    "price": 30000,
+    "url": "https://m.bunjang.co.kr/products/445769958",
+    "image": "https://media.bunjang.co.kr/product/445769958_1_1793786755_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/445769958_1_1793786755_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "akg p420",
+    "price": 180000,
+    "url": "https://m.bunjang.co.kr/products/457391629",
+    "image": "https://media.bunjang.co.kr/product/457391629_1_1796456383_w160.jpg",
+    "postedAt": "2026-12-06T06:48:36.317Z",
+    "postedAtText": "8일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/457391629_1_1796456383_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "<판매> AKG 에이케이지 수신기 SR420 (WMS420시리즈)",
+    "price": 80000,
+    "url": "https://m.bunjang.co.kr/products/450042513",
+    "image": "https://media.bunjang.co.kr/product/450042513_1_1794918207_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/450042513_1_1794918207_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "AKG Y50BT 블루투스 헤드폰 블랙",
+    "price": 10900,
+    "url": "https://m.bunjang.co.kr/products/459104101",
+    "image": "https://media.bunjang.co.kr/product/459104101_1_1796839366_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/459104101_1_1796839366_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "AKG Y50BT 무선 블루투스 헤드폰",
+    "price": 45000,
+    "url": "https://m.bunjang.co.kr/products/459535405",
+    "image": "https://media.bunjang.co.kr/product/459535405_1_1796978395_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/459535405_1_1796978395_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "AKG N5 하이브리드 무선 이어폰 화이트 하만오디오 정품",
+    "price": 169000,
+    "url": "https://m.bunjang.co.kr/products/450678384",
+    "image": "https://media.bunjang.co.kr/product/450678384_1_1795138963_w160.jpg",
+    "postedAt": "2026-11-20T06:48:37.979Z",
+    "postedAtText": "24일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/450678384_1_1795138963_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "AKG C151 판매합니다",
+    "price": 180000,
+    "url": "https://m.bunjang.co.kr/products/450427508",
+    "image": "https://media.bunjang.co.kr/product/450427508_1_1795052258_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/450427508_1_1795052258_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "akg k612pro 팝니다",
+    "price": 84000,
+    "url": "https://m.bunjang.co.kr/products/457992047",
+    "image": "https://media.bunjang.co.kr/product/457992047_1_1797174479_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/457992047_1_1797174479_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "AKG 이어폰 EO-IG955 블랙 초기형 3.5잭",
+    "price": 13000,
+    "url": "https://m.bunjang.co.kr/products/459108143",
+    "image": "https://media.bunjang.co.kr/product/459108143_1_1796845001_w160.jpg",
+    "postedAt": "2026-12-10T06:48:38.942Z",
+    "postedAtText": "4일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/459108143_1_1796845001_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "AKG이어폰",
+    "price": 10000,
+    "url": "https://m.bunjang.co.kr/products/451683354",
+    "image": "https://media.bunjang.co.kr/product/451683354_1_1795441946_w160.jpg",
+    "postedAt": "2026-11-24T06:48:39.751Z",
+    "postedAtText": "20일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/451683354_1_1795441946_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "S급 AKG N5005 이어폰 7만번대 오공이",
+    "price": 240000,
+    "url": "https://m.bunjang.co.kr/products/459091413",
+    "image": "https://media.bunjang.co.kr/product/459091413_1_1796831815_w160.jpg",
+    "postedAt": "2026-12-12T06:48:40.648Z",
+    "postedAtText": "2일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/459091413_1_1796831815_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "fiio k9 akm",
+    "price": 650000,
+    "url": "https://m.bunjang.co.kr/products/452611700",
+    "image": "https://media.bunjang.co.kr/product/452611700_1_1795689676_w160.jpg",
+    "postedAt": "2026-11-27T06:48:40.900Z",
+    "postedAtText": "17일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/452611700_1_1795689676_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "AKG K702 레퍼런스 헤드폰 블랙",
+    "price": 160000,
+    "url": "https://m.bunjang.co.kr/products/459747215",
+    "image": "https://media.bunjang.co.kr/product/459747215_1_1797033283_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/459747215_1_1797033283_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "AKG usb 마이크 스탠드형",
+    "price": 80000,
+    "url": "https://m.bunjang.co.kr/products/450809663",
+    "image": "https://media.bunjang.co.kr/product/450809663_1_1795465819_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/450809663_1_1795465819_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "아이리버 아스텔앤컨 ACRO CA1000 헤드폰 앰프",
+    "price": 630000,
+    "url": "https://m.bunjang.co.kr/products/456555806",
+    "image": "https://media.bunjang.co.kr/product/456555806_1_1796285452_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/456555806_1_1796285452_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "삼성 akg 3.5 이어폰",
+    "price": 9000,
+    "url": "https://m.bunjang.co.kr/products/457891172",
+    "image": "https://media.bunjang.co.kr/product/457891172_1_1796546977_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/457891172_1_1796546977_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "삼성 akg 3.5 이어폰",
+    "price": 9000,
+    "url": "https://m.bunjang.co.kr/products/456207374",
+    "image": "https://media.bunjang.co.kr/product/456207374_1_1796201900_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/456207374_1_1796201900_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "빈티지 AKG K701 헤드",
+    "price": 250000,
+    "url": "https://m.bunjang.co.kr/products/456992215",
+    "image": "https://media.bunjang.co.kr/product/456992215_1_1796379797_w160.jpg",
+    "postedAt": "2026-12-05T06:48:44.297Z",
+    "postedAtText": "9일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/456992215_1_1796379797_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "버버리 10s 헤링본 울 래빗퍼 카라 클래식 자켓 그레이 (S) -FJ042-744",
+    "price": 90000,
+    "url": "https://m.bunjang.co.kr/products/437099426",
+    "image": "https://media.bunjang.co.kr/product/437099426_1_1793437547_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/437099426_1_1793437547_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "급처 / 2)캐피탈 벨베틴 설파이드 수베니어 레인 스컬 자켓 블랙",
+    "price": 720000,
+    "url": "https://m.bunjang.co.kr/products/435581231",
+    "image": "https://media.bunjang.co.kr/product/435581231_1_1796904705_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/435581231_1_1796904705_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "(새상품)나이키 ACG 폴라텍 플리스 후드 집업",
+    "price": 150000,
+    "url": "https://m.bunjang.co.kr/products/367070959",
+    "image": "https://media.bunjang.co.kr/product/367070959_1_1796470766_w160.jpg",
+    "postedAt": "2026-12-13T06:48:48.273Z",
+    "postedAtText": "1일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/367070959_1_1796470766_w480.jpg",
+      "https://media.bunjang.co.kr/product/367070959_2_1796470766_w480.jpg",
+      "https://media.bunjang.co.kr/product/367070959_3_1796470766_w480.jpg",
+      "https://media.bunjang.co.kr/product/367070959_4_1796470766_w480.jpg",
+      "https://media.bunjang.co.kr/product/367070959_5_1796470766_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
+  },
+  {
+    "name": "버버리 리버시블 빈티지 체크 후드 자켓",
+    "price": 630000,
+    "url": "https://m.bunjang.co.kr/products/438631847",
+    "image": "https://media.bunjang.co.kr/product/438631847_1_1792527824_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/438631847_1_1792527824_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "AKN10BT"
+    ],
+    "crawledAt": "2026-12-14T06:47:58.813Z"
   }
 ]

@@ -7,13 +7,13 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 126,
+    "count": 131,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "KN30BT",
+      "keyword": "AKN10BT",
       "keywords": [
-        "KN30BT",
+        "AKN10BT",
         "realforce",
         "리얼포스",
         "realforce r4",
@@ -23,11 +23,12 @@
         "pbs",
         "kb03bt",
         "GK868B",
-        "KN02C"
+        "KN02C",
+        "KN30BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T06:14:53.633Z"
+      "crawledAt": "2026-12-14T06:47:58.813Z"
     }
   },
   {
@@ -38,19 +39,20 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 575,
+    "count": 601,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "KN30BT",
+      "keyword": "AKN10BT",
       "keywords": [
-        "KN30BT",
+        "AKN10BT",
         "realforce",
         "리얼포스",
         "realforce r4",
         "fc660c",
         "kn03bt",
         "KN35BT",
+        "KN30BT",
         "kn35bt",
         "kb03bt",
         "pbs",
@@ -62,7 +64,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T06:14:53.633Z"
+      "crawledAt": "2026-12-14T06:47:58.813Z"
     }
   },
   {
@@ -73,13 +75,13 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 228,
+    "count": 231,
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "KN30BT",
+      "keyword": "AKN10BT",
       "keywords": [
-        "KN30BT",
+        "AKN10BT",
         "리얼포스",
         "realforce",
         "KN35BT",
@@ -93,7 +95,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T06:14:53.633Z"
+      "crawledAt": "2026-12-14T06:47:58.813Z"
     }
   },
   {
