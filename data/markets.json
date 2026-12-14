@@ -7,28 +7,28 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 131,
+    "count": 137,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "AKN10BT",
+      "keyword": "realforce",
       "keywords": [
-        "AKN10BT",
         "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
         "리얼포스",
         "realforce r4",
         "KN35BT",
-        "kn35bt",
-        "fc660c",
         "pbs",
-        "kb03bt",
         "GK868B",
         "KN02C",
-        "KN30BT"
+        "KN30BT",
+        "AKN10BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T06:47:58.813Z"
+      "crawledAt": "2026-12-14T21:50:18.824Z"
     }
   },
   {
@@ -39,32 +39,32 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 601,
+    "count": 625,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "AKN10BT",
+      "keyword": "realforce",
       "keywords": [
-        "AKN10BT",
         "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
         "리얼포스",
         "realforce r4",
-        "fc660c",
         "kn03bt",
         "KN35BT",
         "KN30BT",
-        "kn35bt",
-        "kb03bt",
         "pbs",
         "keyrative",
         "pbs blank",
         "pbs granite",
         "GK868B",
-        "KN02C"
+        "KN02C",
+        "AKN10BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T06:47:58.813Z"
+      "crawledAt": "2026-12-14T21:50:18.824Z"
     }
   },
   {
@@ -79,23 +79,24 @@
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "AKN10BT",
+      "keyword": "realforce",
       "keywords": [
-        "AKN10BT",
-        "리얼포스",
         "realforce",
-        "KN35BT",
+        "fc660c",
         "kn35bt",
+        "kb03bt",
+        "리얼포스",
+        "KN35BT",
         "realforce r4",
         "pbs",
         "pbs blank",
         "keyrative",
-        "fc660c",
-        "GK868B"
+        "GK868B",
+        "AKN10BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T06:47:58.813Z"
+      "crawledAt": "2026-12-14T21:50:18.824Z"
     }
   },
   {
@@ -106,7 +107,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 490,
+    "count": 499,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
@@ -122,7 +123,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T02:54:26.177Z"
+      "crawledAt": "2026-12-14T21:50:18.824Z"
     }
   },
   {
@@ -133,7 +134,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 222,
+    "count": 220,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
@@ -147,7 +148,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T02:54:26.177Z"
+      "crawledAt": "2026-12-14T21:50:18.824Z"
     }
   }
 ]
