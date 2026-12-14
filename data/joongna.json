@@ -2920,5 +2920,45 @@
       "리얼포스"
     ],
     "crawledAt": "2026-12-13T09:51:20.426Z"
+  },
+  {
+    "name": "앱코 kn30bt 키보드",
+    "price": 80000,
+    "url": "https://web.joongna.com/product/220055360",
+    "image": "https://img2.joongna.com/media/original/2025/09/24/1758723743599yhX_qpQOX.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2025/09/24/1758723743599yhX_qpQOX.jpg"
+    ],
+    "postedAt": "2026-09-08T11:00:57.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "앱코 KN30BT",
+    "price": 80000,
+    "url": "https://web.joongna.com/product/224257566",
+    "image": "https://img2.joongna.com/media/original/2026/01/18/1768726358924bQO_rhzIv.jpg?impolicy=thumb&size=150",
+    "images": [
+      "https://img2.joongna.com/media/original/2026/01/18/1768726358924bQO_rhzIv.jpg"
+    ],
+    "postedAt": "2026-01-29T15:28:33.000Z",
+    "market": "joongna",
+    "marketName": "Joongna",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
   }
 ]

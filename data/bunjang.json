@@ -1086,15 +1086,15 @@
     "price": 55000,
     "url": "https://m.bunjang.co.kr/products/441894915",
     "image": "https://media.bunjang.co.kr/product/441894915_1_1792569564_w160.jpg",
-    "postedAt": "2026-11-23T09:41:33.118Z",
-    "postedAtText": "9일 전",
+    "postedAt": "2026-11-24T06:15:30.584Z",
+    "postedAtText": "20일 전",
     "images": [
       "https://media.bunjang.co.kr/product/441894915_1_1792569564_w480.jpg",
       "https://media.bunjang.co.kr/product/441894915_2_1792569564_w480.jpg",
       "https://media.bunjang.co.kr/product/441894915_3_1792569564_w480.jpg",
-      "https://media.bunjang.co.kr/product/441894915_4_1792569564_w480.jpg",
-      "https://media.bunjang.co.kr/product/441894915_5_1792569564_w480.jpg",
-      "https://media.bunjang.co.kr/product/441894915_6_1792569564_w480.jpg"
+      "https://media.bunjang.co.kr/product/441894915_4_1792569564_w900.jpg",
+      "https://media.bunjang.co.kr/product/441894915_5_1792569564_w900.jpg",
+      "https://media.bunjang.co.kr/product/441894915_6_1792569564_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -1104,7 +1104,8 @@
     "currency": "KRW",
     "keywords": [
       "kn03bt",
-      "KN35BT"
+      "KN35BT",
+      "KN30BT"
     ],
     "crawledAt": "2026-12-02T03:14:36.470Z"
   },
@@ -1235,7 +1236,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn03bt"
+      "kn03bt",
+      "KN30BT"
     ],
     "crawledAt": "2026-12-02T03:14:36.470Z"
   },
@@ -2424,10 +2426,10 @@
     "price": 50000,
     "url": "https://m.bunjang.co.kr/products/455969858",
     "image": "https://media.bunjang.co.kr/product/455969858_1_1796165029_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-02T06:15:36.277Z",
+    "postedAtText": "12일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/455969858_1_1796165029_w160.jpg"
+      "https://media.bunjang.co.kr/product/455969858_1_1796165029_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -2437,7 +2439,8 @@
     "currency": "KRW",
     "keywords": [
       "KN35BT",
-      "kn35bt"
+      "kn35bt",
+      "KN30BT"
     ],
     "crawledAt": "2026-12-06T13:45:35.445Z"
   },
@@ -2504,7 +2507,8 @@
     "currency": "KRW",
     "keywords": [
       "KN35BT",
-      "kn35bt"
+      "kn35bt",
+      "KN30BT"
     ],
     "crawledAt": "2026-12-06T13:45:35.445Z"
   },
@@ -6777,31 +6781,10 @@
     "price": 18000,
     "url": "https://m.bunjang.co.kr/products/458280731",
     "image": "https://media.bunjang.co.kr/product/458280731_1_1797135878_w160.jpg",
-    "postedAt": "2026-12-13T05:00:19.655Z",
-    "postedAtText": "22시간 전",
+    "postedAt": "2026-12-13T06:15:38.089Z",
+    "postedAtText": "1일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/458280731_1_1797135878_w900.jpg"
-    ],
-    "market": "bunjang",
-    "marketName": "Bunjang",
-    "region": "korea",
-    "regionName": "Hàn Quốc",
-    "regionFlag": "🇰🇷",
-    "currency": "KRW",
-    "keywords": [
-      "kn35bt"
-    ],
-    "crawledAt": "2026-12-08T22:47:41.110Z"
-  },
-  {
-    "name": "코지 무선 블루투스 키보드 KB3059BT (화이트)",
-    "price": 15000,
-    "url": "https://m.bunjang.co.kr/products/448774554",
-    "image": "https://media.bunjang.co.kr/product/448774554_1_1794645299_w160.jpg",
-    "postedAt": "2026-11-15T03:00:36.764Z",
-    "postedAtText": "29일 전",
-    "images": [
-      "https://media.bunjang.co.kr/product/448774554_1_1794645299_w900.jpg"
+      "https://media.bunjang.co.kr/product/458280731_1_1797135878_w480.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -6811,7 +6794,30 @@
     "currency": "KRW",
     "keywords": [
       "kn35bt",
-      "kb03bt"
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-08T22:47:41.110Z"
+  },
+  {
+    "name": "코지 무선 블루투스 키보드 KB3059BT (화이트)",
+    "price": 15000,
+    "url": "https://m.bunjang.co.kr/products/448774554",
+    "image": "https://media.bunjang.co.kr/product/448774554_1_1794645299_w160.jpg",
+    "postedAt": "2026-11-15T06:15:39.063Z",
+    "postedAtText": "29일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/448774554_1_1794645299_w480.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "kn35bt",
+      "kb03bt",
+      "KN30BT"
     ],
     "crawledAt": "2026-12-08T22:47:41.110Z"
   },
@@ -6874,7 +6880,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn35bt"
+      "kn35bt",
+      "KN30BT"
     ],
     "crawledAt": "2026-12-08T22:47:41.110Z"
   },
@@ -8493,13 +8500,13 @@
   },
   {
     "name": "[미개봉 새제품] 로지텍 무선 숫자패드 N305 (블랙 / 유니파잉 수신기 포함)",
-    "price": 200000,
+    "price": 180000,
     "url": "https://m.bunjang.co.kr/products/459352700",
-    "image": "https://media.bunjang.co.kr/product/459352700_1_1796910928_w160.jpg",
-    "postedAt": "2026-12-11T03:00:20.703Z",
-    "postedAtText": "3일 전",
+    "image": "https://media.bunjang.co.kr/product/459352700_1_1797227313_w160.jpg",
+    "postedAt": "2026-12-14T05:48:33.681Z",
+    "postedAtText": "27분 전",
     "images": [
-      "https://media.bunjang.co.kr/product/459352700_1_1796910928_w480.jpg"
+      "https://media.bunjang.co.kr/product/459352700_1_1797227313_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -8508,7 +8515,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kn35bt"
+      "kn35bt",
+      "KN30BT"
     ],
     "crawledAt": "2026-12-10T20:25:49.886Z"
   },
@@ -11924,10 +11932,10 @@
     "price": 8000,
     "url": "https://m.bunjang.co.kr/products/459080590",
     "image": "https://media.bunjang.co.kr/product/459080590_1_1796990460_w160.jpg",
-    "postedAt": "",
-    "postedAtText": "",
+    "postedAt": "2026-12-10T06:15:44.499Z",
+    "postedAtText": "4일 전",
     "images": [
-      "https://media.bunjang.co.kr/product/459080590_1_1796990460_w160.jpg"
+      "https://media.bunjang.co.kr/product/459080590_1_1796990460_w900.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -11937,7 +11945,8 @@
     "currency": "KRW",
     "keywords": [
       "kn35bt",
-      "kb03bt"
+      "kb03bt",
+      "KN30BT"
     ],
     "crawledAt": "2026-12-14T02:54:26.177Z"
   },
@@ -12116,10 +12125,10 @@
     "price": 350000,
     "url": "https://m.bunjang.co.kr/products/427303393",
     "image": "https://media.bunjang.co.kr/product/427303393_1_1793185314_w160.jpg",
-    "postedAt": "2026-12-12T03:00:48.829Z",
-    "postedAtText": "2일 전",
+    "postedAt": "",
+    "postedAtText": "",
     "images": [
-      "https://media.bunjang.co.kr/product/427303393_1_1793185314_w900.jpg"
+      "https://media.bunjang.co.kr/product/427303393_1_1793185314_w160.jpg"
     ],
     "market": "bunjang",
     "marketName": "Bunjang",
@@ -12128,7 +12137,8 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "keywords": [
-      "kb03bt"
+      "kb03bt",
+      "KN30BT"
     ],
     "crawledAt": "2026-12-14T02:54:26.177Z"
   },
@@ -12152,5 +12162,489 @@
       "kb03bt"
     ],
     "crawledAt": "2026-12-14T02:54:26.177Z"
+  },
+  {
+    "name": "앱코 무접점 키보드 KN30BT",
+    "price": 69000,
+    "url": "https://m.bunjang.co.kr/products/433832136",
+    "image": "https://media.bunjang.co.kr/product/433832136_1_1796873365_w160.jpg",
+    "postedAt": "2026-12-10T06:15:30.036Z",
+    "postedAtText": "4일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/433832136_1_1796873365_w480.jpg",
+      "https://media.bunjang.co.kr/product/433832136_2_1796873365_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "앱코 KN30BT 무접점 키보드",
+    "price": 75000,
+    "url": "https://m.bunjang.co.kr/products/357170439",
+    "image": "https://media.bunjang.co.kr/product/357170439_1_1774482048_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/357170439_1_1774482048_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "브리츠 BA-MK30",
+    "price": 50000,
+    "url": "https://m.bunjang.co.kr/products/455247327",
+    "image": "https://media.bunjang.co.kr/product/455247327_1_1795950909_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/455247327_1_1795950909_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "엑스트라 GNI-306 ANC 노이즈캔슬링 블루투스 헤드폰",
+    "price": 20000,
+    "url": "https://m.bunjang.co.kr/products/456219003",
+    "image": "https://media.bunjang.co.kr/product/456219003_1_1796203819_w160.jpg",
+    "postedAt": "2026-12-03T06:15:31.747Z",
+    "postedAtText": "11일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/456219003_1_1796203819_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "엑스트라 gni-306 ANC 블루투스 헤드셋",
+    "price": 24000,
+    "url": "https://m.bunjang.co.kr/products/456574163",
+    "image": "https://media.bunjang.co.kr/product/456574163_1_1796288654_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/456574163_1_1796288654_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "JBL TUNE 230NC 블루투스 무선 이어폰 본체, 풀셋",
+    "price": 80000,
+    "url": "https://m.bunjang.co.kr/products/460275997",
+    "image": "https://media.bunjang.co.kr/product/460275997_1_1797148917_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/460275997_1_1797148917_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "[미사용] EZ-BT30 블루투스 키보드",
+    "price": 8000,
+    "url": "https://m.bunjang.co.kr/products/459456585",
+    "image": "https://media.bunjang.co.kr/product/459456585_1_1796959831_w160.jpg",
+    "postedAt": "2026-12-11T06:15:33.459Z",
+    "postedAtText": "3일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/459456585_1_1796959831_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "EZ-BT30 블루투스 키보드 블랙",
+    "price": 8000,
+    "url": "https://m.bunjang.co.kr/products/458016115",
+    "image": "https://media.bunjang.co.kr/product/458016115_1_1796561347_w160.jpg",
+    "postedAt": "2026-12-07T06:15:34.470Z",
+    "postedAtText": "7일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/458016115_1_1796561347_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "앤커 사운드코어 P30i 이어폰",
+    "price": 20000,
+    "url": "https://m.bunjang.co.kr/products/449799585",
+    "image": "https://media.bunjang.co.kr/product/449799585_1_1794893618_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/449799585_1_1794893618_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "아이리버 블루투스 헤드폰 BS-BT303",
+    "price": 40000,
+    "url": "https://m.bunjang.co.kr/products/445582950",
+    "image": "https://media.bunjang.co.kr/product/445582950_1_1793716557_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/445582950_1_1793716557_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "KBEAR Phoenix PT01 이어폰 블랙",
+    "price": 25000,
+    "url": "https://m.bunjang.co.kr/products/454389742",
+    "image": "https://media.bunjang.co.kr/product/454389742_1_1795887071_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/454389742_1_1795887071_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "매닉 KM630W 무선 키보드 마우스 세트 사무용",
+    "price": 29000,
+    "url": "https://m.bunjang.co.kr/products/451069271",
+    "image": "https://media.bunjang.co.kr/product/451069271_1_1795257347_w160.jpg",
+    "postedAt": "2026-11-22T06:15:37.443Z",
+    "postedAtText": "22일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/451069271_1_1795257347_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "Btd700",
+    "price": 55000,
+    "url": "https://m.bunjang.co.kr/products/456326953",
+    "image": "https://media.bunjang.co.kr/product/456326953_1_1797175238_w160.jpg",
+    "postedAt": "2026-12-03T06:15:38.350Z",
+    "postedAtText": "11일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/456326953_1_1797175238_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "토핑 1세대 e30 + l30 세트 팝니다.",
+    "price": 150000,
+    "url": "https://m.bunjang.co.kr/products/453237716",
+    "image": "https://media.bunjang.co.kr/product/453237716_1_1795776307_w160.jpg",
+    "postedAt": "2026-11-28T06:15:39.367Z",
+    "postedAtText": "16일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/453237716_1_1795776307_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "사운드코어 앤커 q30 헤드셋",
+    "price": 38000,
+    "url": "https://m.bunjang.co.kr/products/453212253",
+    "image": "https://media.bunjang.co.kr/product/453212253_1_1796289865_w160.jpg",
+    "postedAt": "2026-11-28T06:15:40.210Z",
+    "postedAtText": "16일 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/453212253_1_1796289865_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "삼성전자 하만카돈 AKG N70NC 블루투스 무선 노이즈 캔슬링 ANC 헤드폰",
+    "price": 129000,
+    "url": "https://m.bunjang.co.kr/products/448912445",
+    "image": "https://media.bunjang.co.kr/product/448912445_1_1794676588_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/448912445_1_1794676588_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "아이리버 IHBT-US30 블루투스 무선 이어폰 베이지",
+    "price": 13000,
+    "url": "https://m.bunjang.co.kr/products/449576674",
+    "image": "https://media.bunjang.co.kr/product/449576674_1_1794867662_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/449576674_1_1794867662_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "사운드 코어 라이프 Q30 헤드폰",
+    "price": 60000,
+    "url": "https://m.bunjang.co.kr/products/460254018",
+    "image": "https://media.bunjang.co.kr/product/460254018_1_1797145079_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/460254018_1_1797145079_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "AKG S30 블루투스 스피커",
+    "price": 60000,
+    "url": "https://m.bunjang.co.kr/products/458812232",
+    "image": "https://media.bunjang.co.kr/product/458812232_1_1796929440_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/458812232_1_1796929440_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "크리에이티브 T30 무선 스피커",
+    "price": 85000,
+    "url": "https://m.bunjang.co.kr/products/452723523",
+    "image": "https://media.bunjang.co.kr/product/452723523_1_1795702513_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/452723523_1_1795702513_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "한성컴퓨터 MKF30 갈축 기계식 키보드",
+    "price": 15000,
+    "url": "https://m.bunjang.co.kr/products/453141176",
+    "image": "https://media.bunjang.co.kr/product/453141176_1_1797221396_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/453141176_1_1797221396_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "홀리스터 Y2K 핑크 로고 슬림핏 후드집업 여성 44~날씬55",
+    "price": 29000,
+    "url": "https://m.bunjang.co.kr/products/460326063",
+    "image": "https://media.bunjang.co.kr/product/460326063_1_1797158022_w160.jpg",
+    "postedAt": "",
+    "postedAtText": "",
+    "images": [
+      "https://media.bunjang.co.kr/product/460326063_1_1797158022_w160.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
+  },
+  {
+    "name": "레드윙 엔지니어부츠 9d 8178",
+    "price": 500000,
+    "url": "https://m.bunjang.co.kr/products/460243990",
+    "image": "https://media.bunjang.co.kr/product/460243990_1_1797142963_w160.jpg",
+    "postedAt": "2026-12-13T07:15:44.936Z",
+    "postedAtText": "23시간 전",
+    "images": [
+      "https://media.bunjang.co.kr/product/460243990_1_1797142963_w900.jpg"
+    ],
+    "market": "bunjang",
+    "marketName": "Bunjang",
+    "region": "korea",
+    "regionName": "Hàn Quốc",
+    "regionFlag": "🇰🇷",
+    "currency": "KRW",
+    "keywords": [
+      "KN30BT"
+    ],
+    "crawledAt": "2026-12-14T06:14:53.633Z"
   }
 ]

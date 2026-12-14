@@ -7,26 +7,27 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 124,
+    "count": 126,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "KN30BT",
       "keywords": [
+        "KN30BT",
         "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
         "리얼포스",
         "realforce r4",
         "KN35BT",
+        "kn35bt",
+        "fc660c",
         "pbs",
+        "kb03bt",
         "GK868B",
         "KN02C"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T02:54:26.177Z"
+      "crawledAt": "2026-12-14T06:14:53.633Z"
     }
   },
   {
@@ -37,20 +38,21 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 552,
+    "count": 575,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "KN30BT",
       "keywords": [
+        "KN30BT",
         "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
         "리얼포스",
         "realforce r4",
+        "fc660c",
         "kn03bt",
         "KN35BT",
+        "kn35bt",
+        "kb03bt",
         "pbs",
         "keyrative",
         "pbs blank",
@@ -60,7 +62,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T02:54:26.177Z"
+      "crawledAt": "2026-12-14T06:14:53.633Z"
     }
   },
   {
@@ -75,23 +77,23 @@
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "KN30BT",
       "keywords": [
-        "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
+        "KN30BT",
         "리얼포스",
+        "realforce",
         "KN35BT",
+        "kn35bt",
         "realforce r4",
         "pbs",
         "pbs blank",
         "keyrative",
+        "fc660c",
         "GK868B"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-14T02:54:26.177Z"
+      "crawledAt": "2026-12-14T06:14:53.633Z"
     }
   },
   {
