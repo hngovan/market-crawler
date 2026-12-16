@@ -7,9 +7,23 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 0,
+    "count": 65,
     "error": "",
-    "dataFile": "data/joongna.json"
+    "dataFile": "data/joongna.json",
+    "crawl": {
+      "keyword": "realforce",
+      "keywords": [
+        "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
+        "kn01bt",
+        "리얼포스"
+      ],
+      "sort": "newest",
+      "limit": 50,
+      "crawledAt": "2026-12-16T03:27:54.693Z"
+    }
   },
   {
     "id": "bunjang",
@@ -19,9 +33,23 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 0,
+    "count": 98,
     "error": "",
-    "dataFile": "data/bunjang.json"
+    "dataFile": "data/bunjang.json",
+    "crawl": {
+      "keyword": "realforce",
+      "keywords": [
+        "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
+        "kn01bt",
+        "리얼포스"
+      ],
+      "sort": "newest",
+      "limit": 50,
+      "crawledAt": "2026-12-16T03:27:54.693Z"
+    }
   },
   {
     "id": "guheyo",
@@ -31,9 +59,23 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 0,
+    "count": 144,
     "error": "",
-    "dataFile": "data/guheyo.json"
+    "dataFile": "data/guheyo.json",
+    "crawl": {
+      "keyword": "realforce",
+      "keywords": [
+        "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
+        "kn01bt",
+        "리얼포스"
+      ],
+      "sort": "newest",
+      "limit": 50,
+      "crawledAt": "2026-12-16T03:27:54.693Z"
+    }
   },
   {
     "id": "mercari",
@@ -43,9 +85,23 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 0,
+    "count": 53,
     "error": "",
-    "dataFile": "data/mercari.json"
+    "dataFile": "data/mercari.json",
+    "crawl": {
+      "keyword": "realforce",
+      "keywords": [
+        "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
+        "kn01bt",
+        "리얼포스"
+      ],
+      "sort": "newest",
+      "limit": 50,
+      "crawledAt": "2026-12-16T03:27:54.693Z"
+    }
   },
   {
     "id": "yahoo-auctions",
@@ -55,8 +111,22 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 0,
+    "count": 225,
     "error": "",
-    "dataFile": "data/yahoo-auctions.json"
+    "dataFile": "data/yahoo-auctions.json",
+    "crawl": {
+      "keyword": "realforce",
+      "keywords": [
+        "realforce",
+        "fc660c",
+        "kn35bt",
+        "kb03bt",
+        "kn01bt",
+        "리얼포스"
+      ],
+      "sort": "newest",
+      "limit": 50,
+      "crawledAt": "2026-12-16T03:27:54.693Z"
+    }
   }
 ]
