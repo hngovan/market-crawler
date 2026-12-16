@@ -11,16 +11,17 @@
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "kn01bt",
       "keywords": [
+        "kn01bt",
         "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
         "리얼포스",
         "realforce r4",
         "KN35BT",
+        "kn35bt",
+        "fc660c",
         "pbs",
+        "kb03bt",
         "GK868B",
         "KN02C",
         "KN30BT",
@@ -28,7 +29,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-15T16:18:41.399Z"
+      "crawledAt": "2026-12-16T03:01:27.177Z"
     }
   },
   {
@@ -39,21 +40,22 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 643,
+    "count": 666,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "kn01bt",
       "keywords": [
+        "kn01bt",
         "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
         "리얼포스",
         "realforce r4",
+        "fc660c",
         "kn03bt",
         "KN35BT",
         "KN30BT",
+        "kn35bt",
+        "kb03bt",
         "pbs",
         "keyrative",
         "pbs blank",
@@ -64,7 +66,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-15T16:18:41.399Z"
+      "crawledAt": "2026-12-16T03:01:27.177Z"
     }
   },
   {
@@ -75,28 +77,28 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 231,
+    "count": 232,
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "kn01bt",
       "keywords": [
-        "realforce",
-        "fc660c",
-        "kn35bt",
-        "kb03bt",
+        "kn01bt",
         "리얼포스",
+        "realforce",
         "KN35BT",
+        "kn35bt",
         "realforce r4",
         "pbs",
         "pbs blank",
         "keyrative",
+        "fc660c",
         "GK868B",
         "AKN10BT"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-15T16:18:41.399Z"
+      "crawledAt": "2026-12-16T03:01:27.177Z"
     }
   },
   {
