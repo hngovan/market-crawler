@@ -51,7 +51,10 @@ export const defaultMarkets = ["joongna", "bunjang", "guheyo", "mercari", "yahoo
 export const supportedMarkets = Object.keys(marketDefinitions);
 export const supportedSorts = ["price-asc", "price-desc", "newest"];
 
+// Marketplace searches ignore case, so "KN35BT" and "kn35bt" are one keyword.
 export function normalizeKeywords(value) {
   const rawKeywords = Array.isArray(value) ? value : String(value ?? "").split(",");
-  return [...new Set(rawKeywords.map((keyword) => String(keyword).trim()).filter(Boolean))];
+  return [
+    ...new Set(rawKeywords.map((keyword) => String(keyword).trim().toLowerCase()).filter(Boolean)),
+  ];
 }

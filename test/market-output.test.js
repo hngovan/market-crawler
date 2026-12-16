@@ -194,7 +194,7 @@ test("merges products from previous and current keyword crawls", () => {
         url: "https://web.joongna.com/product/1",
         images: ["fresh.jpg"],
         keywords: ["realforce", "realforce 101"],
-        crawledAt: "2026-06-01T00:00:00.000Z",
+        crawledAt: "2026-06-18T00:00:00.000Z",
       },
       {
         name: "Realforce 101",
@@ -259,4 +259,19 @@ test("preserves keyword errors when retained products exist", () => {
 
   assert.equal(status.status, "skipped");
   assert.match(status.error, /三亩S80/);
+});
+
+test("merges keywords that differ only by case", () => {
+  const products = mergeCrawlProducts(
+    [
+      { url: "https://example.com/1", keywords: ["KN35BT", "kn35bt"] },
+      { url: "https://example.com/2", keywords: ["KN35BT"] },
+    ],
+    [{ url: "https://example.com/2", keywords: ["kn35bt"] }],
+  );
+  assert.deepEqual(
+    products.map((product) => product.keywords),
+    [["kn35bt"], ["kn35bt"]],
+  );
+  assert.deepEqual(extractProductKeywords(products), ["kn35bt"]);
 });

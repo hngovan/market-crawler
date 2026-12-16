@@ -1,5 +1,7 @@
 export function formatKeywordTags(keywords = []) {
-  return [...new Set(keywords.map((keyword) => String(keyword).trim()).filter(Boolean))];
+  return [
+    ...new Set(keywords.map((keyword) => String(keyword).trim().toLowerCase()).filter(Boolean)),
+  ];
 }
 
 export function formatSaleBadge(product = {}) {

@@ -11,7 +11,7 @@ export function parseOptions(args) {
 
   for (const arg of args) {
     if (arg.startsWith("--keyword=")) {
-      const keyword = arg.slice("--keyword=".length).trim();
+      const keyword = arg.slice("--keyword=".length).trim().toLowerCase();
       if (!keyword) {
         throw new Error("Keyword must not be empty");
       }

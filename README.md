@@ -50,7 +50,7 @@ Crawler sẽ:
 - Loại bỏ sản phẩm trùng URL hoặc thiếu dữ liệu cần thiết.
 - Hiển thị tên, giá và URL của từng sản phẩm trên terminal.
 - Gắn metadata khu vực, chợ và keyword để UI lọc lại sau khi crawl nhiều từ khóa.
-- Gắn `crawledAt` cho từng sản phẩm để job cleanup biết thời điểm dữ liệu được crawl về.
+- Gắn `crawledAt` (lần gần nhất crawl thấy sản phẩm) để job cleanup chỉ xoá sản phẩm không còn xuất hiện.
 - Mở trang chi tiết để lấy toàn bộ ảnh sản phẩm.
 - Lưu kết quả vào file JSON riêng của Joongna, Bunjang, Guheyo, Mercari,
   Yahoo! Auctions khi market được chọn.

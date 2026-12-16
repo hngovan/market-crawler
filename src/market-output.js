@@ -1,3 +1,5 @@
+import { normalizeKeywords } from "./markets/registry.js";
+
 export function addMarketMetadata(products, market, keyword = "", crawledAt = "") {
   return products.map((product) => ({
     ...product,
@@ -7,7 +9,7 @@ export function addMarketMetadata(products, market, keyword = "", crawledAt = ""
     regionName: market.regionName ?? "",
     regionFlag: market.regionFlag ?? "",
     currency: market.currency,
-    keywords: [...new Set([...(product.keywords ?? []), ...[keyword].flat()].filter(Boolean))],
+    keywords: normalizeKeywords([...(product.keywords ?? []), ...[keyword].flat()]),
     ...(crawledAt ? { crawledAt } : {}),
   }));
 }
@@ -21,16 +23,20 @@ export function mergeProductsByUrl(products) {
   for (const product of products) {
     const existing = byUrl.get(product.url);
     if (!existing) {
-      byUrl.set(product.url, product);
+      byUrl.set(
+        product.url,
+        product.keywords ? { ...product, keywords: normalizeKeywords(product.keywords) } : product,
+      );
       continue;
     }
     byUrl.set(product.url, {
       ...existing,
       ...product,
       ...(product.image || existing.image ? { image: product.image || existing.image } : {}),
-      keywords: [...new Set([...(existing.keywords ?? []), ...(product.keywords ?? [])])],
+      keywords: normalizeKeywords([...(existing.keywords ?? []), ...(product.keywords ?? [])]),
       images: product.images?.length ? product.images : existing.images,
-      crawledAt: existing.crawledAt ?? product.crawledAt,
+      // Last time the listing was seen, so cleanup only drops listings no crawl finds anymore.
+      crawledAt: product.crawledAt ?? existing.crawledAt,
     });
   }
   return [...byUrl.values()];
@@ -53,7 +59,7 @@ export function resolveCrawlProducts(existingProducts, currentProducts, options 
 }
 
 export function extractProductKeywords(products) {
-  return [...new Set(products.flatMap((product) => product.keywords ?? []))];
+  return normalizeKeywords(products.flatMap((product) => product.keywords ?? []));
 }
 
 export function summarizeKeywordErrors(errors) {

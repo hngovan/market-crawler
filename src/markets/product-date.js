@@ -24,9 +24,11 @@ export function extractMercariPostedAt(text, now = new Date()) {
 
 export function extractKoreanRelativePostedAt(text, now = new Date()) {
   const source = String(text);
-  const wordedMatch = source.match(/(방금 전|하루 전|한 달 전)/);
-  const numericMatch = source.match(/(\d+)\s*(분 전|시간 전|일 전|개월 전|년 전)/);
-  const match = wordedMatch ?? numericMatch;
+  const worded = source.match(/(방금 전|하루 전|한 달 전)/);
+  const numeric = source.match(/(\d+)\s*(초 전|분 전|시간 전|일 전|주 전|달 전|개월 전|년 전)/);
+  // Use whichever comes first: later matches belong to descriptions or related products.
+  const wordedMatch = worded && (!numeric || worded.index < numeric.index) ? worded : null;
+  const match = wordedMatch ?? numeric;
   if (!match) return { postedAt: "", postedAtText: "" };
 
   const date = new Date(now);
@@ -36,10 +38,12 @@ export function extractKoreanRelativePostedAt(text, now = new Date()) {
   } else {
     const value = Number(match[1]);
     const unit = match[2];
+    if (unit === "초 전") date.setSeconds(date.getSeconds() - value);
     if (unit === "분 전") date.setMinutes(date.getMinutes() - value);
     if (unit === "시간 전") date.setHours(date.getHours() - value);
     if (unit === "일 전") date.setDate(date.getDate() - value);
-    if (unit === "개월 전") date.setMonth(date.getMonth() - value);
+    if (unit === "주 전") date.setDate(date.getDate() - value * 7);
+    if (unit === "달 전" || unit === "개월 전") date.setMonth(date.getMonth() - value);
     if (unit === "년 전") date.setFullYear(date.getFullYear() - value);
   }
 

@@ -67,7 +67,7 @@ test("Vercel crawl API dispatches the entered keyword without a separate China k
     inputs: {
       request_id: payload.requestId,
       keyword: "三亩s58m",
-      keywords: "三亩s58m,MetaKeebs",
+      keywords: "三亩s58m,metakeebs",
       limit: "50",
       markets: "mercari",
       sort: "newest",

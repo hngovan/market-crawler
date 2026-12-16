@@ -58,3 +58,7 @@ test("rejects unsupported sort", () => {
 test("rejects an invalid limit", () => {
   assert.throws(() => parseOptions(["--limit=0"]), /positive integer/);
 });
+
+test("keywords that differ only by case are crawled once", () => {
+  assert.deepEqual(parseOptions(["--keywords=KN35BT,kn35bt"]).keywords, ["kn35bt"]);
+});

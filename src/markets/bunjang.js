@@ -43,7 +43,7 @@ export function normalizeBunjangDetailImages(productUrl, imageUrls) {
   });
 }
 
-function extractBunjangCard(card) {
+export function extractBunjangCard(card) {
   const lines = String(card.text ?? "")
     .split("\n")
     .map((line) => line.trim())
@@ -65,10 +65,23 @@ function extractBunjangCard(card) {
   };
 }
 
+// When a search has few or no matches, Bunjang appends unrelated products under
+// an "이 상품은 어때요?" ("How about these?") heading. Only cards above it match.
 async function collectVisibleProducts(page) {
-  return page.evaluate(() =>
-    [...document.querySelectorAll('a[href*="/products/"]')]
+  return page.evaluate(() => {
+    const suggestionHeading = [...document.querySelectorAll("span, p, h1, h2, h3, h4, div")].find(
+      (element) =>
+        element.childElementCount === 0 &&
+        element.textContent.trim() === "이 상품은 어때요?" &&
+        !element.closest("a"),
+    );
+    return [...document.querySelectorAll('a[href*="/products/"]')]
       .filter((anchor) => /\/products\/\d+/.test(anchor.href))
+      .filter(
+        (anchor) =>
+          !suggestionHeading ||
+          anchor.compareDocumentPosition(suggestionHeading) & Node.DOCUMENT_POSITION_FOLLOWING,
+      )
       .map((anchor) => {
         const image = anchor.querySelector("img");
         return {
@@ -77,8 +90,8 @@ async function collectVisibleProducts(page) {
           url: anchor.href,
           image: image?.currentSrc || image?.src || "",
         };
-      }),
-  );
+      });
+  });
 }
 
 async function enrichDetailImages(browser, products, concurrency = 2) {
@@ -103,7 +116,8 @@ async function enrichDetailImages(browser, products, concurrency = 2) {
           const images = normalizeBunjangDetailImages(product.url, detail.imageUrls);
           enriched[index] = {
             ...product,
-            ...extractKoreanRelativePostedAt(detail.text),
+            // The search card's date is reliable; the detail page also lists related products.
+            ...(product.postedAt ? {} : extractKoreanRelativePostedAt(detail.text)),
             images: images.length > 0 ? images : [product.image].filter(Boolean),
           };
           console.log(
@@ -135,12 +149,22 @@ export async function crawlBunjang({ keyword, limit, sort }) {
     const searchUrl = buildBunjangSearchUrl(keyword, sort);
     console.log(`Bunjang search page 1: ${searchUrl}`);
     await page.goto(searchUrl, { waitUntil: "networkidle2", timeout: 60000 });
-    await page.waitForSelector('a[href*="/products/"]', { timeout: 45000 });
+    await page.waitForFunction(
+      () =>
+        document.querySelector('a[href*="/products/"]') ||
+        document.body?.innerText.includes("검색 결과가 없어요"),
+      { timeout: 45000 },
+    );
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
     await new Promise((resolve) => setTimeout(resolve, 1500));
 
     const uniqueProducts = new Map();
-    for (const card of await collectVisibleProducts(page)) {
+    const cards = await collectVisibleProducts(page);
+    if (cards.length === 0) {
+      console.log(`Bunjang: no results for "${keyword}"`);
+      return [];
+    }
+    for (const card of cards) {
       const product = extractBunjangCard(card);
       if (product && !uniqueProducts.has(product.url)) uniqueProducts.set(product.url, product);
       if (uniqueProducts.size >= limit) break;

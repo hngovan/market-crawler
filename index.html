@@ -2251,7 +2251,9 @@
               ...productLists.flatMap((products) =>
                 products.flatMap((product) => (product.keywords?.length ? product.keywords : [])),
               ),
-            ].filter(Boolean),
+            ]
+              .filter(Boolean)
+              .map((keyword) => String(keyword).trim().toLowerCase()),
           ),
         ].sort((a, b) => a.localeCompare(b));
         keywordFilterElement.replaceChildren(
