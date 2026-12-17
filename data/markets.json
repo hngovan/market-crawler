@@ -11,18 +11,17 @@
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "kn35bt",
       "keywords": [
-        "realforce",
-        "fc660c",
         "kn35bt",
-        "kb03bt",
-        "kn01bt",
-        "리얼포스"
+        "realforce",
+        "리얼포스",
+        "fc660c",
+        "kb03bt"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-17T02:55:38.918Z"
+      "crawledAt": "2026-12-17T09:21:33.702Z"
     }
   },
   {
@@ -37,18 +36,17 @@
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "kn35bt",
       "keywords": [
-        "realforce",
-        "fc660c",
         "kn35bt",
-        "kb03bt",
-        "kn01bt",
-        "리얼포스"
+        "realforce",
+        "리얼포스",
+        "fc660c",
+        "kn01bt"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-17T02:55:38.918Z"
+      "crawledAt": "2026-12-17T09:21:33.702Z"
     }
   },
   {
@@ -63,18 +61,17 @@
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
-      "keyword": "realforce",
+      "keyword": "kn35bt",
       "keywords": [
-        "realforce",
-        "fc660c",
         "kn35bt",
-        "kb03bt",
-        "kn01bt",
-        "리얼포스"
+        "realforce",
+        "리얼포스",
+        "fc660c",
+        "kn01bt"
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-17T02:55:38.918Z"
+      "crawledAt": "2026-12-17T09:21:33.702Z"
     }
   },
   {
