@@ -22,7 +22,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-17T17:26:29.536Z"
+      "crawledAt": "2026-12-18T01:51:28.428Z"
     }
   },
   {
@@ -48,7 +48,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-17T17:26:29.536Z"
+      "crawledAt": "2026-12-18T01:51:28.428Z"
     }
   },
   {
@@ -74,7 +74,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-17T17:26:29.536Z"
+      "crawledAt": "2026-12-18T01:51:28.428Z"
     }
   },
   {
@@ -85,8 +85,8 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 76,
-    "error": "",
+    "count": 77,
+    "error": "realforce: No valid Mercari products found",
     "dataFile": "data/mercari.json",
     "crawl": {
       "keyword": "realforce",
@@ -100,7 +100,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-17T17:26:29.536Z"
+      "crawledAt": "2026-12-18T01:51:28.428Z"
     }
   },
   {
@@ -126,7 +126,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-17T17:26:29.536Z"
+      "crawledAt": "2026-12-18T01:51:28.428Z"
     }
   }
 ]
