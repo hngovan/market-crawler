@@ -22,7 +22,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-18T17:05:20.869Z"
+      "crawledAt": "2026-12-19T01:47:07.164Z"
     }
   },
   {
@@ -48,7 +48,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-18T17:05:20.869Z"
+      "crawledAt": "2026-12-19T01:47:07.164Z"
     }
   },
   {
@@ -74,7 +74,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-18T17:05:20.869Z"
+      "crawledAt": "2026-12-19T01:47:07.164Z"
     }
   },
   {
@@ -85,7 +85,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 84,
+    "count": 85,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
@@ -100,7 +100,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-18T17:05:20.869Z"
+      "crawledAt": "2026-12-19T01:47:07.164Z"
     }
   },
   {
@@ -126,7 +126,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-18T17:05:20.869Z"
+      "crawledAt": "2026-12-19T01:47:07.164Z"
     }
   }
 ]
