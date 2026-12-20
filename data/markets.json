@@ -6,9 +6,9 @@
     "regionName": "Hàn Quốc",
     "regionFlag": "🇰🇷",
     "currency": "KRW",
-    "status": "success",
+    "status": "skipped",
     "count": 79,
-    "error": "",
+    "error": "realforce: Waiting for selector `a[href*=\"/product/\"]` failed | 리얼포스: Waiting for selector `a[href*=\"/product/\"]` failed | fc660c: Waiting for selector `a[href*=\"/product/\"]` failed | kn35bt: Waiting for selector `a[href*=\"/product/\"]` failed | kb03bt: Waiting for selector `a[href*=\"/product/\"]` failed | kn01bt: Waiting for selector `a[href*=\"/product/\"]` failed",
     "dataFile": "data/joongna.json",
     "crawl": {
       "keyword": "realforce",
@@ -22,7 +22,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-20T10:29:54.944Z"
+      "crawledAt": "2026-12-20T16:30:32.203Z"
     }
   },
   {
@@ -33,7 +33,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 106,
+    "count": 108,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
@@ -48,7 +48,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-20T10:29:54.944Z"
+      "crawledAt": "2026-12-20T16:30:32.203Z"
     }
   },
   {
@@ -74,7 +74,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-20T10:29:54.944Z"
+      "crawledAt": "2026-12-20T16:30:32.203Z"
     }
   },
   {
@@ -85,7 +85,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 127,
+    "count": 136,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
@@ -100,7 +100,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-20T10:29:54.944Z"
+      "crawledAt": "2026-12-20T16:30:32.203Z"
     }
   },
   {
@@ -111,7 +111,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 278,
+    "count": 274,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
@@ -126,7 +126,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-20T10:29:54.944Z"
+      "crawledAt": "2026-12-20T16:30:32.203Z"
     }
   }
 ]
