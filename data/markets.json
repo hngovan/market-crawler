@@ -7,7 +7,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 140,
+    "count": 141,
     "error": "",
     "dataFile": "data/joongna.json",
     "crawl": {
@@ -22,7 +22,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-31T12:47:52.201Z"
+      "crawledAt": "2027-01-01T03:24:35.845Z"
     }
   },
   {
@@ -48,7 +48,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-31T12:47:52.201Z"
+      "crawledAt": "2027-01-01T03:24:35.845Z"
     }
   },
   {
@@ -74,7 +74,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-31T12:47:52.201Z"
+      "crawledAt": "2027-01-01T03:24:35.845Z"
     }
   },
   {
@@ -85,7 +85,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 319,
+    "count": 323,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
@@ -100,7 +100,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-31T12:47:52.201Z"
+      "crawledAt": "2027-01-01T03:24:35.845Z"
     }
   },
   {
@@ -126,7 +126,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2026-12-31T12:47:52.201Z"
+      "crawledAt": "2027-01-01T03:24:35.845Z"
     }
   }
 ]
