@@ -22,7 +22,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2027-01-02T11:50:23.164Z"
+      "crawledAt": "2027-01-02T17:40:29.130Z"
     }
   },
   {
@@ -33,7 +33,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 139,
+    "count": 140,
     "error": "",
     "dataFile": "data/bunjang.json",
     "crawl": {
@@ -48,7 +48,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2027-01-02T11:50:23.164Z"
+      "crawledAt": "2027-01-02T17:40:29.130Z"
     }
   },
   {
@@ -59,7 +59,7 @@
     "regionFlag": "🇰🇷",
     "currency": "KRW",
     "status": "success",
-    "count": 297,
+    "count": 322,
     "error": "",
     "dataFile": "data/guheyo.json",
     "crawl": {
@@ -74,7 +74,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2027-01-02T11:50:23.164Z"
+      "crawledAt": "2027-01-02T17:40:29.130Z"
     }
   },
   {
@@ -85,7 +85,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 351,
+    "count": 352,
     "error": "",
     "dataFile": "data/mercari.json",
     "crawl": {
@@ -100,7 +100,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2027-01-02T11:50:23.164Z"
+      "crawledAt": "2027-01-02T17:40:29.130Z"
     }
   },
   {
@@ -111,7 +111,7 @@
     "regionFlag": "🇯🇵",
     "currency": "JPY",
     "status": "success",
-    "count": 276,
+    "count": 275,
     "error": "",
     "dataFile": "data/yahoo-auctions.json",
     "crawl": {
@@ -126,7 +126,7 @@
       ],
       "sort": "newest",
       "limit": 50,
-      "crawledAt": "2027-01-02T11:50:23.164Z"
+      "crawledAt": "2027-01-02T17:40:29.130Z"
     }
   }
 ]
